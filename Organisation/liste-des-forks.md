@@ -6,13 +6,12 @@ Les modifications liées à l'organisation globale du projet sont à réaliser d
 Projet principal:
 https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/
 
-Listes de forks thématiques:
-
- - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
+## Listes de forks thématiques:
  - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
  - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
  - à compléter !
-
+## Autres forks
+ - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
 ## Comment contribuer à animer les forks principaux ? 
 
 Vous pouvez soit aider le responsable d'un fork, soit créer un fork sur un thème et en devenir de fait responsable.
