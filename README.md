@@ -19,9 +19,7 @@ git clone https://moule.informatique.u-paris.fr/votreusername/l2-conduite-projet
 > [!WARNING]
 > Vous devez mettre le lien vers VOTRE fork
 
-Quand vous aurez fini de réaliser les commits sur votre fork, rendez vous dans `Requêtes de fusion` et réalisez une MR depuis la branche sur laquelle vous avez travaillé, sur la bonne branche (`jeux-mobiles`, `jeux-pc`, ou `jeux-consoles` selon la plateforme sur laquelle votre jeu se joue. (si c'est cross-platform, choisissez celle que vous voulez)).
-
-Lorsqu'il faudra merge ce fork au dépôt [upstream](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/), on fusionnera toutes les branches `jeux-...` à la branche `main`. Les jeux ont été catégorisé sur différentes branches car le responsable du fork l'a demandé. Cela facilitera la maintenance.
+Pensez bien à écrire votre synthèse du jeu choisi dans le dossier approprié (voir `Jeux-Videos`) pour garder une mise en place structurée et propre. Si votre jeu se trouve sur plusieurs plateformes, vous pouvez choisir dans quel dossier vous voulez le mettre.
 
 ### Aider le responsable du Fork
 
