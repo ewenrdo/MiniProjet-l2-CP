@@ -31,6 +31,6 @@ Vous pouvez soit aider le responsable d'un fork, soit créer un fork sur un thè
   https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/work_items/2
 3. Si la réaction est positive, proposer une pull request sur ce fichier pour ajouter votre fork à la liste, ainsi que le répertoire qui va contenir les fichiers .rst, en suivant la conventions (utiliser une majuscule et le pluriel):
   Example: Livres, Musiques, ...
-4. Editer le fichier README.md de votre fork pour indiquer le thème qui sera traité dans ce fork, attention cette modification du README ne doit pas être envoyée upstream.
+4. Mettre un commentaire sur votre fork pour indiquer le thème qui sera traité dans ce fork, attention cette modification ne doit pas être envoyée upstream mais être simplement un commentaire sur le projet.
 
 
