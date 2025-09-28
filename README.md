@@ -8,16 +8,9 @@ Vous pouvez si vous le souhaitez contribuer en ajoutant des jeux que vous aimez/
 
 ### Comment contribuer ? 🤔
 
-Sur l'interface GitLab créer un fork du dépôt sur votre compte en appuyant sur `Créer une biffurcation`, vous pouvez conserver le même nom et identifiant de projet. Pensez bien à inclure toutes les branches cela vous sera utile si vous souhaitez conserver la même structure de travail que nous.
+Voir `Contributing.md`
 
-Ensuite vous pourrez cloner le dépôt de votre compte comme ceci sur votre machine :
-
-```sh
-git clone https://moule.informatique.u-paris.fr/votreusername/l2-conduite-projet-mini-projet-guide-jeux-videos
-```
-
-> [!WARNING]
-> Vous devez mettre le lien vers VOTRE fork
+Si vous voulez ajouter un jeu à ce dépôt, s'il vous plaît, créer un ticket dans la section `Tickets` doté du label `Proposition De Jeu Vidéo` (vérifier que votre jeu n'a pas déjà été pris par quelqu'un d'autre).
 
 Pensez bien à écrire votre synthèse du jeu choisi dans le dossier approprié (voir `Jeux-Videos`) pour garder une mise en place structurée et propre. Si votre jeu se trouve sur plusieurs plateformes, vous pouvez choisir dans quel dossier vous voulez le mettre.
 
