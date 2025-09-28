@@ -16,4 +16,6 @@ documentation for details.
    :caption: Contents:
 
    preface
+   livres/1984-orwell
+   livres/dowek-prejuges
  
