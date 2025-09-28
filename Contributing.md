@@ -98,8 +98,49 @@ Maintenant, rendez vous à [localhost:8000](http://localhost:8000) sur votre nav
 - [**à compléter**]
 ---
 ## Processus de relecture et validation
+====================================
 
-[**à compléter**]
+Pour garantir la qualité et la cohérence des contributions, chaque **Merge Request (MR)** suit le processus suivant :
+
+1. Relecture initiale
+   ------------------
+   - Dès qu’une MR est soumise, elle est assignée à un ou plusieurs relecteurs désignés.
+   - Les relecteurs vérifient :
+     - La conformité avec les **règles d’écriture et de format** du projet.
+     - L’exactitude des **informations et contenus techniques**.
+     - La qualité et la pertinence des **images, illustrations ou exemples** ajoutés.
+
+2. Critères d’approbation
+   ----------------------
+   Une MR ne peut être fusionnée que si :
+   - Tous les relecteurs ont approuvé la MR.
+   - Les modifications respectent les **contraintes techniques** et les **standards du projet**.
+   - Les éventuels **commentaires ou demandes de modification** ont été pris en compte et corrigés.
+
+3. Fusion (merge)
+   ----------------
+   - Une fois approuvée, la MR peut être fusionnée dans la branche ``main`` du dépôt principal ou du fork approprié.
+   - La personne qui fusionne la MR doit vérifier que **tous les tests ou vérifications locales passent** avant de finaliser le merge.
+
+4. Délais de relecture
+   -------------------
+   - Chaque MR doit idéalement être revue dans un délai de **48 heures** après sa soumission.
+   - Les contributions urgentes ou critiques peuvent bénéficier d’un traitement accéléré.
+
+5. Communication
+   ---------------
+   - Les relecteurs doivent **laisser des commentaires constructifs** et clairs.
+   - En cas de désaccord, une **discussion sur la MR** permet de trouver un consensus avant la fusion.
+
+.. code-block:: text
+
+   MR soumise → Relecteur assigné → Relecture & commentaires
+           ↓
+        Validée ?
+          ↙      ↘
+       Non        Oui
+    Commentaires  Merge dans main
+
 
 
 ## J'ai une question
