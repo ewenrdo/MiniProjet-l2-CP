@@ -12,6 +12,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
  - [Films](https://moule.informatique.univ-paris-diderot.fr/pottier/l-2-conduite-projet-mini-projet-guide-films)
  - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
  - [Musiques](https://moule.informatique.univ-paris-diderot.fr/mazri/l-2-conduite-projet-mini-projet-guide-musiques)
+ - [Musées & Expos](https://moule.informatique.univ-paris-diderot.fr/loriot/l2-conduite-projet-mini-projet-guide-musees-expos)
  - à compléter !
 ## Autres forks
  - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
