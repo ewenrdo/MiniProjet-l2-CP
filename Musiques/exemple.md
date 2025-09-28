@@ -1,7 +1,7 @@
 # 📝 Présentation  
 
 **Titre :** < Titre du contenu> 
-<img src="https://u-paris.fr/wp-content/uploads/2022/01/UniversiteParis_monogramme_couleur_CMJN.jpg" alt="Cover" align="right" width="180" />
+
 **Artiste :** < Artiste / Groupe >
 
 **Type :** < Single / EP / Album >
