@@ -10,9 +10,11 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
  - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
  - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
  - [Films](https://moule.informatique.univ-paris-diderot.fr/pottier/l-2-conduite-projet-mini-projet-guide-films)
+ - [Restaurants](https://moule.informatique.univ-paris-diderot.fr/naitmoul/l-2-conduite-projet-mini-projet-guide-restaurants)
  - à compléter !
 ## Autres forks
  - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
+ 
 ## Comment contribuer à animer les forks principaux ? 
 
 Vous pouvez soit aider le responsable d'un fork, soit créer un fork sur un thème et en devenir de fait responsable.
