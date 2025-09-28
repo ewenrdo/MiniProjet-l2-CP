@@ -87,15 +87,16 @@ Maintenant, rendez vous à [localhost:8000](http://localhost:8000) sur votre nav
 ## Contraintes techniques
 
 - **Images** :
-  - **spécifier la licence**
-  - [**A compléter**]
+   - **Spécifier la licence** : Toutes les images ajoutées doivent être sous licence compatible avec le projet, idéalement [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+   - Indiquez clairement la licence et la source de chaque image dans la documentation.
 - **Structure** : Respectez l'arborescence du projet et les noms de fichiers existants.
 
 ## Droits d'auteur et copyright
 
-- En contribuant, vous acceptez que votre travail soit publié sous la licence du projet (**spécifier la licence du projet**).
-- **Contenu externe** : Assurez-vous que tout matériel utilisé (textes, images, etc.) respecte les droits d'auteur. Citez toujours vos sources.
-- [**à compléter**]
+- En contribuant, vous acceptez que votre travail soit publié sous la licence [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Contenu externe** : Assurez-vous que tout matériel utilisé (textes, images, etc.) respecte les droits d'auteur. Citez toujours vos sources et indiquez la licence correspondante.
+- Les contributions ne respectant pas ces règles pourront être refusées.
+
 ## Processus de relecture et validation
 
 Pour garantir la qualité et la cohérence des contributions, chaque **Merge Request (MR)** suit le processus suivant :
