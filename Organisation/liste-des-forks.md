@@ -10,6 +10,9 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
  - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
  - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
  - [Films](https://moule.informatique.univ-paris-diderot.fr/pottier/l-2-conduite-projet-mini-projet-guide-films)
+ - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
+ - [Musiques](https://moule.informatique.univ-paris-diderot.fr/mazri/l-2-conduite-projet-mini-projet-guide-musiques)
+ - [Musées & Expos](https://moule.informatique.univ-paris-diderot.fr/loriot/l2-conduite-projet-mini-projet-guide-musees-expos)
  - à compléter !
 ## Autres forks
  - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
@@ -27,7 +30,8 @@ Vous pouvez soit aider le responsable d'un fork, soit créer un fork sur un thè
 1. Discuter du thème et vérifier que le fork n'existe pas déjà.
 2. Proposer la création du fork sur ce ticket:
   https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/work_items/2
-3. Si la réaction est positive, proposer une pull request sur ce fichier pour ajouter votre fork à la liste.
-4. Editer le fichier README.md de votre fork pour indiquer le thème qui sera traité dans ce fork.
+3. Si la réaction est positive, proposer une pull request sur ce fichier pour ajouter votre fork à la liste, ainsi que le répertoire qui va contenir les fichiers .rst, en suivant la conventions (utiliser une majuscule et le pluriel):
+  Example: Livres, Musiques, ...
+4. Mettre un commentaire sur votre fork pour indiquer le thème qui sera traité dans ce fork, attention cette modification ne doit pas être envoyée upstream mais être simplement un commentaire sur le projet.
 
 
