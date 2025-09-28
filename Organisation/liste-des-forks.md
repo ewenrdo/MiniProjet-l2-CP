@@ -10,7 +10,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
  - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
  - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
  - [Films](https://moule.informatique.univ-paris-diderot.fr/pottier/l-2-conduite-projet-mini-projet-guide-films)
- - [Anime/Manga](https://moule.informatique.univ-paris-diderot.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
+ - [Animes/Mangas](https://moule.informatique.univ-paris-diderot.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
  - à compléter !
 ## Autres forks
  - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
