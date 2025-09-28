@@ -31,7 +31,7 @@ Nous encourageons tous types de contributions, notamment :
 
 1. **Forkez** le dépôt principal sur GitLab via le bouton `Créer une bifurcation`.
 
-2. Clonez votre fork en local    :
+2. Clonez votre fork en local :
 
    ```bash
    git clone https://moule.informatique.univ-paris-diderot.fr/nom/l2-conduite-projet-mini-projet-guide
@@ -44,11 +44,11 @@ Nous encourageons tous types de contributions, notamment :
    ```
 4. Après avoir apporté vos modifications, commitez-les avec un message clair et poussez votre branche sur votre fork.
 
-5. Ouvrez une **Merge Request** vers la branche `main` du dépôt principal ou du [fork approprié]**ajouter la référence** depuis la section `Requêtes de fusion`.
+5. Ouvrez une **Merge Request** vers la branche `main` du dépôt principal ou du [fork approprié] (**ajouter la référence**) depuis la section `Requêtes de fusion`.
 
 ### Choix du dépôt
 
-> [!IMPORTANT]
+> **Important**  
 > Consultez la liste des forks disponible dans la documentation du projet pour identifier le dépôt correspondant à votre contribution (ex : critiques, code, documentation).
 
 
@@ -68,7 +68,7 @@ Nous encourageons tous types de contributions, notamment :
    sphinx-build -b html source build/html
    ```
 
-> [!TIP]
+> **NB**  
 > Pour générer la documentation à l'aide de sphinx vous aurez impérativement besoin du paquet python `sphinx` !
 
    ```bash
@@ -87,7 +87,7 @@ Maintenant, rendez vous à [localhost:8000](http://localhost:8000) sur votre nav
 ## Contraintes techniques
 
 - **Images** :
-  - **spécifier la licence** 
+  - **spécifier la licence**
   - [**A compléter**]
 - **Structure** : Respectez l'arborescence du projet et les noms de fichiers existants.
 
@@ -96,52 +96,44 @@ Maintenant, rendez vous à [localhost:8000](http://localhost:8000) sur votre nav
 - En contribuant, vous acceptez que votre travail soit publié sous la licence du projet (**spécifier la licence du projet**).
 - **Contenu externe** : Assurez-vous que tout matériel utilisé (textes, images, etc.) respecte les droits d'auteur. Citez toujours vos sources.
 - [**à compléter**]
----
 ## Processus de relecture et validation
-====================================
 
 Pour garantir la qualité et la cohérence des contributions, chaque **Merge Request (MR)** suit le processus suivant :
 
-1. Relecture initiale
-   ------------------
+1. **Relecture initiale**
    - Dès qu’une MR est soumise, elle est assignée à un ou plusieurs relecteurs désignés.
    - Les relecteurs vérifient :
      - La conformité avec les **règles d’écriture et de format** du projet.
      - L’exactitude des **informations et contenus techniques**.
      - La qualité et la pertinence des **images, illustrations ou exemples** ajoutés.
 
-2. Critères d’approbation
-   ----------------------
+2. **Critères d’approbation**
+
    Une MR ne peut être fusionnée que si :
    - Tous les relecteurs ont approuvé la MR.
    - Les modifications respectent les **contraintes techniques** et les **standards du projet**.
    - Les éventuels **commentaires ou demandes de modification** ont été pris en compte et corrigés.
 
-3. Fusion (merge)
-   ----------------
-   - Une fois approuvée, la MR peut être fusionnée dans la branche ``main`` du dépôt principal ou du fork approprié.
-   - La personne qui fusionne la MR doit vérifier que **tous les tests ou vérifications locales passent** avant de finaliser le merge.
+3. **Fusion (merge)**
+    - Une fois approuvée, la MR peut être fusionnée dans la branche `main` du dépôt principal ou du fork approprié.
+    - La personne qui fusionne la MR doit vérifier que **tous les tests ou vérifications locales passent** avant de finaliser le merge.
 
-4. Délais de relecture
-   -------------------
-   - Chaque MR doit idéalement être revue dans un délai de **48 heures** après sa soumission.
-   - Les contributions urgentes ou critiques peuvent bénéficier d’un traitement accéléré.
+4. **Délais de relecture**
+    - Chaque MR doit idéalement être revue dans un délai de **48 heures** après sa soumission.
+    - Les contributions urgentes ou critiques peuvent bénéficier d’un traitement accéléré.
 
-5. Communication
-   ---------------
-   - Les relecteurs doivent **laisser des commentaires constructifs** et clairs.
-   - En cas de désaccord, une **discussion sur la MR** permet de trouver un consensus avant la fusion.
+5. **Communication**
+    - Les relecteurs doivent **laisser des commentaires constructifs** et clairs.
+    - En cas de désaccord, une **discussion sur la MR** permet de trouver un consensus avant la fusion.
 
-.. code-block:: text
-
-   MR soumise → Relecteur assigné → Relecture & commentaires
-           ↓
-        Validée ?
-          ↙      ↘
-       Non        Oui
-    Commentaires  Merge dans main
-
-
+```
+MR soumise → Relecteur assigné → Relecture & commentaires
+            ↓
+       Validée ?
+         ↙      ↘
+    Non        Oui
+Commentaires  Merge dans main
+```
 
 ## J'ai une question
 
