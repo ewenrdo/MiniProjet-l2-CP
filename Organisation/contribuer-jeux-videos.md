@@ -1,4 +1,4 @@
-# Section Jeux-Vidéos
+# Contribution Jeux-Vidéos
 
 ## Comment j'ajoute un jeu ? 🤔
 
