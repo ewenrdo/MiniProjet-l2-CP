@@ -7,6 +7,6 @@ Ce ne sont encore que des enfants : Patrocle est aussi chétif et maladroit qu'A
 
 Edition: Pocket
 Prix: 9,30€
-ISBN:
+ISBN: 9782266252430
 
 GIALLO Mattéo
