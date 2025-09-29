@@ -1,10 +1,10 @@
-Autrice:
-Titre :
+Autrice: Madeline Miller
+Titre : LE Chant d'Achille
 
 Description:
 
-Edition:
-Prix:
+Edition: Pocket
+Prix: 9,30€
 ISBN:
 
 GIALLO Mattéo
