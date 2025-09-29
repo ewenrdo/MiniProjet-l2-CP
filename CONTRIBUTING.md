@@ -44,19 +44,19 @@ Nous encourageons tous types de contributions, notamment :
    ```
 4. Après avoir apporté vos modifications, commitez-les avec un message clair et poussez votre branche sur votre fork.
 
-5. Ouvrez une **Merge Request** vers la branche `main` du dépôt principal ou du [fork approprié] (**ajouter la référence**) depuis la section `Requêtes de fusion`.
+5. Ouvrez une **Merge Request** vers la branche `main` du dépôt principal ou du [fork approprié] (consultez la [liste des forks officiels](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads) pour identifier la référence) depuis la section `Requêtes de fusion`.
 
 ### Choix du dépôt
 
 > **Important**  
-> Consultez la liste des forks disponible dans la documentation du projet pour identifier le dépôt correspondant à votre contribution (ex : critiques, code, documentation).
+> Consultez la [liste des forks](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads)  disponible dans la documentation du projet pour identifier le dépôt correspondant à votre contribution (ex : critiques, code, documentation).
 
 
-## Règles d'écriture et de format
+## Rédaction
 
-- **Style** : A compléter
+Avant décrire vos critiques, merci de vous référer [aux règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads).
+
 - **Syntaxe** : Respectez la syntaxe [Markdown](https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) et les conventions [Sphinx](https://www.sphinx-doc.org/fr/master/usage/restructuredtext/index.html) pour la documentation.
-- **Longueur des critiques** : Les contributions textuelles doivent comporter entre [x et y] **mots**.
 - **Vérification** : Générez la documentation localement pour vérifier le rendu avant soumission :
 
   ```bash
@@ -82,14 +82,7 @@ Après avoir généré la documentation localement, vous pouvez vous rendre dans
    python -m http.server
    ```
 
-Maintenant, rendez vous à [localhost:8000](http://localhost:8000) sur votre navigateur pour voir le rendu de la documentation.
-
-## Contraintes techniques
-
-- **Images** :
-   - **Spécifier la licence** : Toutes les images ajoutées doivent être sous licence compatible avec le projet, idéalement [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-   - Indiquez clairement la licence et la source de chaque image dans la documentation.
-- **Structure** : Respectez l'arborescence du projet et les noms de fichiers existants.
+Maintenant, rendez vous à [localhost:8000](http://localhost:8000) ou ouvrez le fichier html sur votre navigateur pour voir le rendu de la documentation.
 
 ## Droits d'auteur et copyright
 
@@ -102,9 +95,9 @@ Maintenant, rendez vous à [localhost:8000](http://localhost:8000) sur votre nav
 Pour garantir la qualité et la cohérence des contributions, chaque **Merge Request (MR)** suit le processus suivant :
 
 1. **Relecture initiale**
-   - Dès qu’une MR est soumise, elle est assignée à un ou plusieurs relecteurs désignés.
+   - Dès qu’une MR est soumise, elle est assignée à un ou plusieurs relecteurs.
    - Les relecteurs vérifient :
-     - La conformité avec les **règles d’écriture et de format** du projet.
+     - La conformité avec les **règles d’écriture et de format** du thème (cf[règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads)).
      - L’exactitude des **informations et contenus techniques**.
      - La qualité et la pertinence des **images, illustrations ou exemples** ajoutés.
 
