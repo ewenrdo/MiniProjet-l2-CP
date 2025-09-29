@@ -8,3 +8,14 @@ test:
   rules:
     - if: $CI_COMMIT_REF_NAME != $CI_DEFAULT_BRANCH
     
+compile_pdf:
+  script:
+    - pip install -U sphinx
+    - apk add --no-cache make texlive
+    - make latexpdf
+    - mv _build/latex/notre-petit-guide.pdf notre-petit-guide.pdf
+  artifacts:
+    paths:
+    - notre-petit-guide.pdf
+  only:
+    - main
