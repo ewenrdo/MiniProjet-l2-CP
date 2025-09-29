@@ -7,8 +7,8 @@
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
 project = 'notre-petit-guide'
-copyright = '2025, Julien Narboux'
-author = 'Julien Narboux'
+copyright = '2025'
+author = 'Collectif, Université Paris Cité'
 release = '0.1'
 
 # -- General configuration ---------------------------------------------------
