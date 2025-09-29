@@ -8,9 +8,13 @@ Vous pouvez participer à ce projet en faisant une demande de participation via 
 
 Toute contribution ne respectant pas le format suivant sera rejetée.
 
-nom-du-site.MD :
+Chaque site doit être attribué à une catégorie. Si la catégorie n'existe pas, il faut créer un fichier MD pour cette dernière.
 
-> # Nom du site
+Lors de l'ajout d'un site, il est important de le rajouter à la table des matières en début du fichier de la catégorie.
+
+Un site doit être ajouté de la façon suivante :
+
+> ### Nom du site
 >
-> _Lien vers le site_
-> Description expliquant son utilité
+> **URL :** _Lien vers le site_ \
+> **Description :** Description expliquant son utilité
