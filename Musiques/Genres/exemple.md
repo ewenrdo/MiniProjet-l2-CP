@@ -14,21 +14,13 @@
 🔗 Liens d'écoute
 ===================================
 
-**Apple Music** : `lien vers Apple Music <https://>`_
+**Apple Music** : `lien vers Apple Music <https://>`
 
-**Deezer** : `lien vers Deezer <https://>`_
+**Deezer** : `lien vers Deezer <https://>`
 
-**Spotify** : `lien vers Spotify <https://>`_
+**Spotify** : `lien vers Spotify <https://>`
 
-**SoundCloud** : `lien vers SoundCloud <https://>`_
+**SoundCloud** : `lien vers SoundCloud <https://>`
 
 **Ou toutes autres platformes !**
 
-🖼️ Illustration
-===================================
-
-.. image:: https://cdn-images.dzcdn.net/images/cover/56bdb7a86a27fadb96332c0c8f1b8e81/0x1900-000000-80-0-0.jpg
-   :width: 200px
-   :height: 200px
-   :scale: 150 %
-   :align: right
