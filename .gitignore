@@ -1,0 +1,6 @@
+#IGNORER DES REPERTOIRES
+_build/
+
+#IGNORER DES FICHIERS
+.vscode/settings.json
+
