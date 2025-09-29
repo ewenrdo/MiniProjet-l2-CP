@@ -1,3 +1,5 @@
+:orphan:
+
 Nom de l'application
 ====================
 
