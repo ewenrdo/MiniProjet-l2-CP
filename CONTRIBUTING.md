@@ -29,7 +29,11 @@ Nous encourageons tous types de contributions, notamment :
 
 ### Fork et Merge Request
 
-1. **Forkez** le dépôt principal sur GitLab via le bouton `Créer une bifurcation`.
+**Important**  
+ > Consultez la [liste des forks](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads)  disponible dans la documentation du projet pour identifier le dépôt correspondant à votre contribution (ex : critiques, code, documentation).
+
+
+1. Forkez **le dépôt concerné par la thème** à propos duquel vous voulez contribuer sur GitLab via le bouton `Créer une bifurcation`.
 
 2. Clonez votre fork en local :
 
@@ -45,11 +49,6 @@ Nous encourageons tous types de contributions, notamment :
 4. Après avoir apporté vos modifications, commitez-les avec un message clair et poussez votre branche sur votre fork.
 
 5. Ouvrez une **Merge Request** vers la branche `main` du dépôt principal ou du [fork approprié] (consultez la [liste des forks officiels](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads) pour identifier la référence) depuis la section `Requêtes de fusion`.
-
-### Choix du dépôt
-
-> **Important**  
-> Consultez la [liste des forks](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads)  disponible dans la documentation du projet pour identifier le dépôt correspondant à votre contribution (ex : critiques, code, documentation).
 
 
 ## Rédaction
