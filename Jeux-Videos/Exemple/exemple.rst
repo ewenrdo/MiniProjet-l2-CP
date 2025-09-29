@@ -1,3 +1,5 @@
+:orphan:
+
 Exemple
 ===========
 
@@ -34,7 +36,11 @@ Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapi
 Images
 ------
 
-.. image:: chemin/vers/image.png
+.. image:: https://jeu.exemple.com/image1.png
+   :alt: Exemple image 1
+   :width: 300px
+   :align: right
+
 
 Auteur
 -----------------------------
