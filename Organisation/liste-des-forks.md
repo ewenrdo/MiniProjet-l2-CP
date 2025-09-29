@@ -7,8 +7,8 @@ Les modifications liées à l'organisation globale du projet sont à réaliser d
 Projet principal:
 https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/
 
-## Listes de forks thématiques:
- - [Animes/Mangas](https://moule.informatique.univ-paris-diderot.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
+## Listes de forks thématiques (par ordre alphabétique):
+
  - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
  - [Films](https://moule.informatique.univ-paris-diderot.fr/pottier/l-2-conduite-projet-mini-projet-guide-films)
  - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
@@ -16,7 +16,9 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
  - [Musées & Expos](https://moule.informatique.univ-paris-diderot.fr/loriot/l2-conduite-projet-mini-projet-guide-musees-expos)
  - [Musiques](https://moule.informatique.univ-paris-diderot.fr/mazri/l-2-conduite-projet-mini-projet-guide-musiques)
  - à compléter !
-## Autres forks
+
+## Autres forks pour travailler sur l'organisation globale du projet:
+
  - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
 
 ## Comment contribuer à animer les forks principaux ? 
