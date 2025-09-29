@@ -4,7 +4,7 @@ test:
   stage: test
   script:
   - pip install -U sphinx
-  - sphinx-build -b html . public
+  - sphinx-build -W -b html . public
   rules:
     - if: $CI_COMMIT_REF_NAME != $CI_DEFAULT_BRANCH
     
