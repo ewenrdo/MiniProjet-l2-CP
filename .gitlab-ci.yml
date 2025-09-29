@@ -11,6 +11,7 @@ test:
 compile_pdf:
   script:
     - pip install -U sphinx
+    - apk add --no-cache make
     - make latexpdf
     - mv _build/latex/notre-petit-guide.pdf notre-petit-guide.pdf
   artifacts:
