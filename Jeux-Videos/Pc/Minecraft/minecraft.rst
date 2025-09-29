@@ -43,7 +43,7 @@ Minecraft a aussi bien bercé mon enfance que celle de millions de personnes et 
 Images
 ------
 
-.. image:: Jeux-Videos/Pc/Minecraft/minecraft-154749_1280.png
+.. image:: minecraft.png
 
 
 
