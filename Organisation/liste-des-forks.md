@@ -8,7 +8,7 @@ Projet principal:
 https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/
 
 ## Listes de forks thématiques (par ordre alphabétique):
-
+ - [Animes/Mangas](https://moule.informatique.u-paris.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
  - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
  - [Films](https://moule.informatique.univ-paris-diderot.fr/pottier/l-2-conduite-projet-mini-projet-guide-films)
  - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
