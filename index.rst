@@ -16,6 +16,14 @@ documentation for details.
    :caption: Contents:
 
    preface
-   livres/1984-orwell
-   livres/dowek-prejuges
+   livres/Roman/1984-orwell
+   livres/Roman/aslongasthelemontreesgrow-katouh-zoulfa
+   livres/Roman/camus-etranger
+   livres/Roman/gaude-soleil-scorta
+   livres/Roman/Hunger-games
+   livres/Roman/letellier-anomalie
+   livres/Philosophie/dowek-prejuges
+   livres/Poésie/baudelaire-fleurs-du-mal
+   livres/Science-fiction/1984-orwell
+   livres/Science-fiction/letellier-anomalie
  

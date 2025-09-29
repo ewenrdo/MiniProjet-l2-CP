@@ -1,3 +1,4 @@
+
 # Organisation des forks thématiques
 
 Ce fichier contient la liste des forks du projet principal, la ou les personnes en charge de ces forks doivent gérer les MR sur le thème en question et uniquement ces MR. 
@@ -7,7 +8,7 @@ Projet principal:
 https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/
 
 ## Listes de forks thématiques (par ordre alphabétique):
-
+ - [Animes/Mangas](https://moule.informatique.u-paris.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
  - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
  - [Films](https://moule.informatique.univ-paris-diderot.fr/pottier/l-2-conduite-projet-mini-projet-guide-films)
  - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
@@ -19,6 +20,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 ## Autres forks pour travailler sur l'organisation globale du projet:
 
  - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
+ - [EtudesBoost](https://moule.informatique.univ-paris-diderot.fr/boulaich/l2-conduite-projet-mini-projet-guide-etudesboost)
 
 ## Comment contribuer à animer les forks principaux ? 
 
@@ -41,5 +43,7 @@ Attention il serait bon que chaque fork thématique ait plusieurs membres et év
  - l'ajout d'un répertoire qui va contenir les fichiers .rst de votre thème et un exemple de suggestion, en suivant la convention d'utiliser une majuscule et le pluriel:
   Example: Livres, Musiques, ...
  - l'ajout d'un fichier contribuer-theme.md dans le répertoire Organisation, ce fichier aura vocation à préciser les régles de contribution à ce thème, par exemple pour les livres on peut décider qu'il est obligatoire de faire figurer le numéro ISBN, pour la musique définir une norme pour les champs Album, etc.
+ 
 
 
+ 
