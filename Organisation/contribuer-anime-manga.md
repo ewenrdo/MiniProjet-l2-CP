@@ -11,7 +11,7 @@ Ici, vous pouvez partager vos coups de cœur avec la communauté en suivant un p
 |-------|--------|---------|
 | 1 | **Créer un ticket** | Proposez un anime/manga via l’onglet `Tickets` avec le label **Proposition Anime/Manga**.<br>Vérifiez avant qu’il n’existe pas déjà. |
 | 2 | **Attendre la validation** | L’équipe de modération passe en revue votre idée et vous donne le feu vert. |
-| 3 | **Préparer votre fiche** | Rédigez un fichier `.md` en suivant le format proposé (voir plus bas). |
+| 3 | **Préparer votre fiche** | Rédigez un fichier `.rst` en suivant le format proposé (voir plus bas). |
 | 4 | **Ouvrir une branche** | Créez une branche au nom de votre œuvre, puis ajoutez-y votre fiche. |
 | 5 | **Merge Request** | Soumettez une MR pour fusionner votre travail sur `main`. |
 
