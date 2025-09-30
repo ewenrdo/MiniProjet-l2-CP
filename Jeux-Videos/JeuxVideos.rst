@@ -36,6 +36,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/league-of-legends
    Pc/geometry-dash
    Pc/Dead-by-Daylight/dead-by-daylight.rst
+   Pc/Stardew-Valley
 
    Mobile/candy-crush
    Mobile/clash-royale
