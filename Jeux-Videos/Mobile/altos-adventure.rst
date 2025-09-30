@@ -23,10 +23,6 @@ Critique personnelle
 Le jeu est très agréable visuellement et immersif grâce à sa musique et ses paysages.  
 Cependant, certains niveaux peuvent sembler répétitifs après plusieurs heures de jeu.
 
-Auteur
-------
-
-Rédigé par Nabil Lahmer
 
 Références
 -----------
