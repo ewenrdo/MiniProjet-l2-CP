@@ -1,30 +1,30 @@
-# 📖 Guide de Contribution : Anime & Manga
+# Guide de Contribution : Anime & Manga
 
 Bienvenue dans l’espace dédié aux passionnés d’anime et de manga !  
 Ici, vous pouvez partager vos coups de cœur avec la communauté en suivant un processus simple.
 
 ---
 
-## 🚀 Étapes pour contribuer
+## Étapes pour contribuer
 
 | Étape | Action | Détails |
 |-------|--------|---------|
-| 1️⃣ | **Créer un ticket** | Proposez un anime/manga via l’onglet `Tickets` avec le label **Proposition Anime/Manga**.<br>💡 Vérifiez avant qu’il n’existe pas déjà. |
-| 2️⃣ | **Attendre la validation** | L’équipe de modération passe en revue votre idée et vous donne le feu vert. |
-| 3️⃣ | **Préparer votre fiche** | Rédigez un fichier `.md` en suivant le format proposé (voir plus bas). |
-| 4️⃣ | **Ouvrir une branche** | Créez une branche au nom de votre œuvre, puis ajoutez-y votre fiche. |
-| 5️⃣ | **Merge Request** | Soumettez une MR pour fusionner votre travail sur `main`. |
+| 1 | **Créer un ticket** | Proposez un anime/manga via l’onglet `Tickets` avec le label **Proposition Anime/Manga**.<br>Vérifiez avant qu’il n’existe pas déjà. |
+| 2 | **Attendre la validation** | L’équipe de modération passe en revue votre idée et vous donne le feu vert. |
+| 3 | **Préparer votre fiche** | Rédigez un fichier `.md` en suivant le format proposé (voir plus bas). |
+| 4 | **Ouvrir une branche** | Créez une branche au nom de votre œuvre, puis ajoutez-y votre fiche. |
+| 5 | **Merge Request** | Soumettez une MR pour fusionner votre travail sur `main`. |
 
-> ⚠️ **Important** : Toutes les MR doivent être faites sur le **fork Anime/Manga**, jamais sur le dépôt upstream.
+> Important : Toutes les MR doivent être faites sur le **fork Anime/Manga**, jamais sur le dépôt upstream.
 
 ---
 
-## 📝 Format de votre fiche
+## Format de votre fiche
 
 Utilisez ce modèle Markdown (copiez-collez puis remplissez) :
 
 ```markdown
-# 📺 Titre de l'œuvre
+# Titre de l'œuvre
 **Genre/Thème** : Shonen, Shojo, Seinen, Isekai...  
 **Date de publication** : AAAA-MM-JJ  
 **Épisodes/Chapitres** : Nombre total  
@@ -32,57 +32,55 @@ Utilisez ce modèle Markdown (copiez-collez puis remplissez) :
 
 ---
 
-## ⭐ Ma note
+## ★ Ma note
 Exemple : 4.5 / 5  
 
 ---
 
-## 📚 Synopsis
+## Synopsis
 > Résumé court et accrocheur (3 à 5 lignes max)
 
 ---
 
-## 💭 Mon avis
-- ✅ Points forts  
-- ❌ Points faibles  
-- 🤔 Pourquoi je le recommande
+## Mon avis
+- Points forts  
+- Points faibles  
+- Pourquoi je le recommande
 
 ---
 
-## 👥 Public conseillé
-*Exemple : “Si vous avez aimé **Naruto**, vous adorerez **My Hero Academia** !”*
+## Public conseillé
+Exemple : “Si vous avez aimé Naruto, vous adorerez My Hero Academia !”
 
 ---
 
-## 🔗 Références
+## Références
 - [Lien MyAnimeList](https://myanimelist.net/)
 - [Anime-Planet](https://www.anime-planet.com/)
 
 ---
 
-✍️ **Signé** : Votre prénom/pseudo
+Signé : Votre prénom/pseudo
 ```
 
 ---
 
-## 📂 Où ranger votre contribution ?
+## Où ranger votre contribution ?
 
 - `Anime-Manga/Shonen/`
 - `Anime-Manga/Shojo/`
 - `Anime-Manga/Seinen/`
-- `Anime-Manga/Isekai/`
-- `Anime-Manga/Autres/`
+- ...
 
 Choisissez le dossier correspondant au genre principal de l’œuvre.  
 Si elle mélange plusieurs genres, sélectionnez celui qui vous semble le plus représentatif.
 
 ---
 
-<details>
-<summary>💡 Exemple rempli (cliquez pour voir)</summary>
+### Exemple rempli
 
 ```markdown
-# 📺 Fullmetal Alchemist: Brotherhood
+# Fullmetal Alchemist: Brotherhood
 **Genre/Thème** : Shonen, Fantasy  
 **Date de publication** : 2009  
 **Épisodes/Chapitres** : 64 épisodes  
@@ -90,45 +88,43 @@ Si elle mélange plusieurs genres, sélectionnez celui qui vous semble le plus r
 
 ---
 
-## ⭐ Ma note
+## ★ Ma note
 5 / 5  
 
 ---
 
-## 📚 Synopsis
+## Synopsis
 Deux frères alchimistes tentent de restaurer leur corps après une expérience interdite.  
 Ils découvrent alors un complot menaçant l’humanité tout entière.  
 
 ---
 
-## 💭 Mon avis
-- ✅ Narration parfaitement maîtrisée  
-- ✅ Personnages attachants et profonds  
-- ❌ Quelques épisodes de transition plus lents  
-- 🤔 Un incontournable pour découvrir l’anime moderne  
+## Mon avis
+- Narration parfaitement maîtrisée  
+- Personnages attachants et profonds  
+- Quelques épisodes de transition plus lents  
+- Un incontournable pour découvrir l’anime moderne  
 
 ---
 
-## 👥 Public conseillé
-Si vous avez aimé **Naruto** ou **Hunter x Hunter**, vous adorerez **FMA:B** !
+## Public conseillé
+Si vous avez aimé Naruto ou Hunter x Hunter, vous adorerez FMA:B !
 
 ---
 
-## 🔗 Références
+## Références
 - [MyAnimeList](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood)
 
 ---
 
-✍️ **Signé** : Alice
+Signé : Alice
 ```
 
-</details>
-
 ---
 
-## 🎯 Objectif
-Créer une **bibliothèque collaborative** d’anime et manga notés, critiqués et recommandés par la communauté.
+## À éviter :
 
----
-
-✨ Bon visionnage et bonne contribution !
+- Utiliser des émojis (⭐) — utiliser ★ à la place  
+- Images avec droits d'auteur  
+- Caractères Unicode spéciaux  
+- Fichiers manquants  
