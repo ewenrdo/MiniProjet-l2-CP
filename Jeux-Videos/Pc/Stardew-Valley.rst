@@ -22,13 +22,13 @@ Présentation
 Histoire
 --------
 
-Dans Stardew Valley, le joueur incarne un personnage qui quitte sa vie stressante en ville pour aller vivre dans une ferme que lui a légue son grand père. La bas, il va redonner vie a la ferme de son grand père en construisant des batiments, cultivant des récoltes et en élevant des animaux, ainsi que participer a la vie du village de Pélican Town et former des relations avec ses habitants.
+Dans Stardew Valley, le joueur incarne un personnage qui quitte sa vie stressante en ville pour aller vivre dans une ferme que lui a légué son grand-père. Là-bas, il va redonner vie a la ferme de son grand-père en construisant des batiments, en cultivant des récoltes et en élevant des animaux, mais aussi participer à la vie du village de Pélican Town et former des relations avec ses habitants.
 
 
 Gameplay
 --------
 
-D'un point de vue gameplay, Stardew Valley est principalement un jeu de rôle et de simulation. Le jeu se centre autour de cultiver des plantes selon les saison, élever des animaux divers, former des relation et suivre l'histoire des habitants de Pelican Town. Il y a aussi divers autre activités telles que pécher, miner et construire, mais aussi des évènement et festivals saisonniers auquels participer.
+D'un point de vue gameplay, Stardew Valley est principalement un jeu de rôle et de simulation. Le jeu se centre autour de cultiver des plantes selon les saison, élever des animaux divers, former des relation et suivre l'histoire des habitants de Pelican Town. Il y a aussi divers autre activités telles que pécher, miner et construire, mais aussi des évènement et festivals saisonniers auquels le joueur peut participer.
 
 
 Critique personnelle
