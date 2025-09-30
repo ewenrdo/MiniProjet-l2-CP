@@ -1,5 +1,3 @@
-:orphan:
-
 Hollow Knight
 =============
 

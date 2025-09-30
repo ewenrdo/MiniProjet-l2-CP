@@ -37,4 +37,3 @@ Conclusion
 
 Les restaurants italiens de Paris racontent une histoire
 faite d’immigration, de partage culinaire et d’évolution gastronomique.
-Ils restent aujourd’hui un pont culturel et gourmand entre la France et l’Italie.
