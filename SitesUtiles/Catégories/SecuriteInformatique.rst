@@ -1,16 +1,16 @@
 Sécurite Informatique
 ===================================
 
-## Table des matières
+Table des matières
+-----------------------------------
+`VirusTotal <VirusTotal_>`_
 
-- [VirusTotal](#virustotal)
+VirusTotal
+-----------------------------------
+**URL :** https://virustotal.com
 
-<div id="virustotal">
-<h3>VirusTotal</h3>
-
-**URL :** [virustotal.com](https://virustotal.com) <br>
 **Description :** VirusTotal permet d'analyser un fichier avec différents antivirus en même temps
-**Compte :** Oui (facultatif)
-**Payant :** Non
 
-</div>
+**Compte :** Oui (facultatif)
+
+**Payant :** Non

@@ -8,7 +8,5 @@ Sites Utiles
    :numbered:
    :maxdepth: 2
 
-   LISTE
-
    Catégories/SecuriteInformatique
    Catégories/Transports
