@@ -12,6 +12,7 @@ Cette section présente des suggestions de livres, classées par genre.
    :maxdepth: 2
 
    Romance/LaFemmeDeMénage
+   Romance/Valentina
    Roman/1984-orwell
    Roman/aslongasthelemontreesgrow-katouh-zoulfa
    Roman/camus-etranger
@@ -23,3 +24,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Drame/gaude-soleil-scorta
    Science-fiction/letellier-anomalie
    Science-fiction/1984-orwell
+   Fantasy/HarryPotter1
+   Policier/Letrangecasdu DocteurJekyllEtMisterHyde
