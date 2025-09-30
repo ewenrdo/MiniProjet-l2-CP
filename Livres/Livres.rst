@@ -15,12 +15,15 @@ Cette section présente des suggestions de livres, classées par genre.
    Drame/gaude-soleil-scorta
    Drame/les-miserables
    Fantaisie/harry-potter-1
+   Fantaisie/le-seigneur-des-anneaux
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
+   Policier/le-crime-de-l-orient-express
    Roman/1984-orwell
    Roman/as-long-as-the-lemon-trees-grow
    Roman/camus-etranger
+   Roman/crime-et-chatiment
    Roman/gaude-soleil-scorta
    Roman/hunger-games
    Roman/le-chant-d-achille
@@ -29,6 +32,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Romance/la-femme-de-menage
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
-   Théâtre/un-chapeau-de-paille-d-italie
    Théâtre/antigone
    Théâtre/incendies
+   Théâtre/un-chapeau-de-paille-d-italie
+   
