@@ -40,7 +40,7 @@ Stardew Valley est un jeu très complet rempli de contenu. Les personnages sont 
 Images
 ------
 
-.. image:: https://upload.wikimedia.org/wikipedia/en/f/fd/Logo_of_Stardew_Valley.png
+#.. image:: https://upload.wikimedia.org/wikipedia/en/f/fd/Logo_of_Stardew_Valley.png
    :alt: Image
 
 
