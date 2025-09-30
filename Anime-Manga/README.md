@@ -1,25 +1,48 @@
-# Thème : Anime/Manga
+# Thème : Anime & Manga
 
-Ce fork est dédié aux œuvres japonaises d’animation (anime) et de bande dessinée (manga).
-On y trouvera des critiques, recommandations et analyses de différents titres et genres.
+Bienvenue dans l'univers des œuvres japonaises ! Ce fork est dédié à la découverte et au partage autour des animes et mangas qui nous passionnent.
 
-## Comment vous pouvez ajouter votre anime ou manga 
+## Ce que vous trouverez ici
+- Critiques approfondies de séries et livres
+- Recommandations coup de cœur 
+- Analyses thématiques par genre et style
+- Découvertes de œuvres méconnues
 
-- Proposer une critique ou une recommandation sur un anime ou un manga.
-- Formuler ce que vous voulez ajouter sous la forme ci-dessous dans un ticket.
-- Faire une merge request si c'est validé !
+---
 
-## Format d'un ticket
+## Comment contribuer ?
 
-**nom de l'anime/manga**  
-**thème**  
-**date de publication**  
-**nombre d'épisodes ou chapitres**  
-**auteur/e**  
-(optionnel)**Si tu as apprécié ...(nom d'un anime)... tu pourrais aimer cet oeuvres**  
-résumé , avis , notes sur 5  etc..  
+### 1. Créer un ticket
+Proposez votre anime/manga préféré en suivant le format ci-dessous
 
-**signer votre nom // écris par ...**   
+### 2. Attendre la validation
+Votre proposition sera revue par l'équipe
 
+### 3. Faire une Merge Request
+Une fois validé, soumettez votre contribution !
 
+---
 
+## Format de contribution
+
+**Titre de l'œuvre** : Nom de l'anime/manga  
+**Genre/Thème** : Shonen, Shojo, Seinen, Isekai, etc.  
+**Date de publication** : Date de sortie  
+**Épisodes/Chapitres** : Nombre total  
+**Auteur/Réalisateur** : Créateur de l'œuvre  
+
+**Ma note** : 5/5  
+
+**Synopsis** :  
+Résumé court et accrocheur
+
+**Mon avis** :  
+Critique personnelle - ce qui vous a plu, les points forts, les défauts
+
+**Public conseillé** :  
+Si vous avez aimé [autre anime], vous adorerez celui-ci !
+
+**Références** :  
+Lien MyAnimeList, Anime-Planet ou site officiel
+
+**Signé** : Votre prénom/nom
