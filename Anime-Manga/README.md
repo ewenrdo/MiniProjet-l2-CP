@@ -24,6 +24,9 @@ Une fois validé, soumettez votre contribution !
 ---
 
 ## Format de contribution
+ **IMPORTANT : ** ne pas mettre d'émojis !
+ 
+
 
 **Titre de l'œuvre** : Nom de l'anime/manga  
 **Genre/Thème** : Shonen, Shojo, Seinen, Isekai, etc.  
