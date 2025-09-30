@@ -11,6 +11,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    :numbered:
    :maxdepth: 2
 
+   Exemple/exemple
+
    Console/expedition-33
    Console/Resident-Evil-Village/resident-evil-village
    Console/paper-mario-ttyd
@@ -19,6 +21,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/mario-kart
    Console/F1-25/f1-25
    Console/God-Of-War-2005/god-of-war.rst
+   Console/forza-motorsport.rst
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
