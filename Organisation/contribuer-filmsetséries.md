@@ -7,7 +7,7 @@ Créez un **ticket (issue)** et présentez votre **film ou série préféré(e)*
 L’équipe de relecture 🎯 vérifiera votre proposition et vous donnera un retour si nécessaire.  
 
 ### 3️⃣ Soumettre votre contribution  
-Une fois approuvée ✅, ouvrez une **Merge Request (Pull Request)** pour intégrer votre fichier `.rst` au projet.  
+Une fois approuvée ✅, ouvrez une **Merge Request** pour intégrer votre fichier `.rst` au projet.  
 
 ---
 
