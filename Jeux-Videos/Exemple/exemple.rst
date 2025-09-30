@@ -1,4 +1,4 @@
-.. Supprimer ce ':orphan:' dans votre article
+.. Supprimer ce :orphan: dans votre article
 
 :orphan:
 
@@ -107,11 +107,16 @@ Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapi
 Images
 ------
 
+<<<<<<< HEAD
 .. image:: https://jeu.exemple.com/image1.png
    :alt: Exemple image 1
 <<<<<<< HEAD
    :width: 300px
    :align: right  
+=======
+..  https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg
+   :alt: Exemple image
+>>>>>>> 1b8d941814005bfc91595105e1284b33631ca242
 
 =======
 >>>>>>> e2c49333d1cc88eb297978cb15aacf7283112ed5
