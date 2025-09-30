@@ -34,7 +34,7 @@ Critique personnelle
 ###  Verdict :
 *F1 25* améliore les bases sans tout bouleverser. Les fans de F1 y trouveront de quoi s’investir, surtout s’ils aiment autant la course que la gestion.
 
-.. image:: f1-25.jpg
+.. f1-25.jpg
 
 
 Auteur
