@@ -1,4 +1,3 @@
-```rst
 Sites et plateformes d’apprentissage
 ====================================
 
