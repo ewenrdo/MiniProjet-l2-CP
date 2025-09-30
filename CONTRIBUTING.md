@@ -6,9 +6,7 @@ Avant de commencer, veuillez lire attentivement les consignes ci-dessous et cons
 ## Table des matières
 - [Types de contributions](#types-de-contributions)
 - [Comment contribuer ?](#comment-contribuer)
-  - [Fork et Merge Request](#fork-et-merge-request)
-  - [Choix du dépôt](#choix-du-dépôt)
-- [Règles d'écriture et de format](#règles-décriture-et-de-format)
+- [Rédaction](#rédaction)
 - [Contraintes techniques](#contraintes-techniques)
 - [Droits d'auteur et copyright](#droits-dauteur-et-copyright)
 - [Processus de relecture et validation](#processus-de-relecture-et-validation)
@@ -22,7 +20,6 @@ Nous encourageons tous types de contributions, notamment :
 - Relectures de *Merge Requests*
 - Critiques et analyses
 - Ajouts d'images libres de droits
-- ...
 
 
 ## Comment contribuer ?
@@ -56,7 +53,7 @@ Nous encourageons tous types de contributions, notamment :
 
 ## Rédaction
 
-Avant décrire vos critiques, merci de vous référer [aux règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads).
+Avant d'écrire vos critiques et articles, merci de vous référer [aux règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads).
 
 - **Syntaxe** : Respectez la syntaxe [Markdown](https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) et les conventions [Sphinx](https://www.sphinx-doc.org/fr/master/usage/restructuredtext/index.html) pour la documentation.
 
@@ -68,7 +65,7 @@ Avant décrire vos critiques, merci de vous référer [aux règles de contributi
    ou
 
    ```bash
-   sphinx-build -b html source build/html
+   sphinx-build -b html . build/html
    ```
 Votre contribution ne doit pas produire d'erreur ni de Warning.
 
@@ -104,7 +101,7 @@ Pour garantir la qualité et la cohérence des contributions, chaque **Merge Req
    Une MR ne peut être fusionnée que si :
    - Tous les relecteurs ont approuvé la MR.
    - La MR passe les tests d'intégration (ne produit ni erreur ni warning).
-   - Les modifications respectent les **contraintes techniques** et les **standards du projet**.
+   - Les    difications respectent les **contraintes techniques** et les **standards du projet**.
    - Les éventuels **commentaires ou demandes de modification** ont été pris en compte et corrigés.
 
 3. **Fusion (merge)**
@@ -130,4 +127,8 @@ Commentaires  Merge dans main
 
 ## J'ai une question
 
-[**à compléter**]
+Si vous avez une question, vérifiez d’abord que la réponse ne se trouve pas dans le [README.md](/README.md) la documentation du projet ou dans un ticket.
+
+Si vous n'avez pas de réponse à votre question, ouvrez un ticket sur le dépôt ou fork concerné en décrivant clairement votre problème ou demande.
+
+N’hésitez pas à participer aux discussions pour clarifier ou enrichir les réponses.
