@@ -13,7 +13,7 @@ Cette section présente des suggestions de livres, classées par genre.
 
    Exemple/exemple
    Drame/gaude-soleil-scorta
-   Drame/les-miserables
+   Drame/les-miserables   
    Fantaisie/harry-potter-1
    Fantaisie/le-seigneur-des-anneaux
    Philosophie/dowek-prejuges
@@ -28,6 +28,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/hunger-games
    Roman/le-chant-d-achille
    Roman/letellier-anomalie
+   Roman/frigiel-et-fluffy
    Romance/je-te-retrouverai
    Romance/la-femme-de-menage
    Romance/Valentina
@@ -35,4 +36,4 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/antigone
    Théâtre/incendies
    Théâtre/un-chapeau-de-paille-d-italie
-   
+   Spiritualité/confident_woman
