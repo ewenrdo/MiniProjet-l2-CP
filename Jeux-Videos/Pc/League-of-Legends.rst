@@ -32,13 +32,14 @@ Je joue à League of Legends depuis 5 ans, et j'adore le fait que le jeu est en 
 Négatif:
 La communauté du jeu est malheureusement réputée pour être "toxique", ce qui peut causer certaines parties où l'on ne se débrouille pas très bien à devenir un réel enfer à vivre. Le système de communication principal étant des marqueurs utilisés par les joueurs et qui apparaissent sur l'écran de toute l'équipe, beaucoup de gens en abusent pour exprimer qu'ils ne sont pas satisfait de nous, résultant en des spams de marqueurs.
 
-## Auteur
+Auteur
+------
 
 Rédigé par: Stefan Zvonkovski
 
-## Références
-
-[Site officiel](https://www.leagueoflegends.com/fr-fr/)
-[Page Wikipédia](https://fr.wikipedia.org/wiki/League_of_Legends)
-[Page Fandom](https://lol.fandom.com/wiki/Faker#Tournament_Results)
+Références
+---------
+- Site officiel: https://www.leagueoflegends.com/fr-fr/
+- Page Wikipédia: https://fr.wikipedia.org/wiki/League_of_Legends
+- Page Fandom: https://lol.fandom.com/wiki/Faker#Tournament_Results
 
