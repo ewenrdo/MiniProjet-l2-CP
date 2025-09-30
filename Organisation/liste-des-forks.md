@@ -16,6 +16,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
  - [Musées & Expos](https://moule.informatique.univ-paris-diderot.fr/loriot/l2-conduite-projet-mini-projet-guide-musees-expos)
  - [Musiques](https://moule.informatique.univ-paris-diderot.fr/mazri/l-2-conduite-projet-mini-projet-guide-musiques)
  - [Restaurants](https://moule.informatique.univ-paris-diderot.fr/naitmoul/l-2-conduite-projet-mini-projet-guide-restaurants)
+ - [Structures E-Sport](https://moule.informatique.univ-paris-diderot.fr/nesi/l-2-conduite-projet-mini-projet-guide-structure-e-sport)
  
  - à compléter !
 
