@@ -1,5 +1,5 @@
-Jeux PC
-=======
+Jeux Console
+============
 
 .. toctree::
    :maxdepth: 1
