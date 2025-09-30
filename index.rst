@@ -7,21 +7,9 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
 =========================================================================================== 
 
 
-
 .. toctree::
    :maxdepth: 2
    :caption: Contents:
 
    preface
-   Livres/Roman/1984-orwell
-   Livres/Roman/aslongasthelemontreesgrow-katouh-zoulfa
-   Livres/Roman/camus-etranger
-   Livres/Roman/gaude-soleil-scorta
-   Livres/Roman/Hunger-games
-   Livres/Roman/letellier-anomalie
-   Livres/Philosophie/dowek-prejuges
-   Livres/Poésie/baudelaire-fleurs-du-mal
-   Livres/Science-fiction/1984-orwell
-   Livres/Science-fiction/letellier-anomalie
-   Livres/Drame/gaude-soleil-scorta
-   Livres/Romance/LaFemmeDeMénage
+   Livres/Livres
