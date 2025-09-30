@@ -1,5 +1,5 @@
 Dead by Daylight
-===========
+================
 
 Présentation
 ------------
