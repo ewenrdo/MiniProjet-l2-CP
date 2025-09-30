@@ -1,5 +1,5 @@
-# Contribution Films et Séries
-_**🚀 Comment contribuer ?**_
+#_🚀 Comment contribuer ?_
+---------
 **1️⃣ Proposer un film ou une série
 **
 
@@ -15,11 +15,13 @@ L’équipe de relecture vérifiera votre proposition 🎯 et vous donnera un re
 
 Une fois approuvée ✅, ouvrez une Merge Request pour intégrer votre fichier .rst au projet.
 
-_**Format de contribution**_
+#_**Format de contribution**_
+--------
 
-==========================
-Titre du film ou de la série
-==========================
+
+**Titre du film ou de la série
+**
+
 
 :Type: Film / Série
 :Année: 2023
@@ -28,24 +30,27 @@ Titre du film ou de la série
 :Durée: 2h15 (ou nombre de saisons/épisodes pour une série)
 :Langue originale: Anglais, Français, etc.
 
-Synopsis
---------
+**Synopsis**
+
 
 Un résumé concis (5–10 lignes maximum) qui présente l’histoire, les personnages principaux et le ton général sans spoiler.
 
-Distribution principale
------------------------
+**Distribution principale
+**
+
 
 Acteur/Actrice 1 — Rôle
 Acteur/Actrice 2 — Rôle
 Acteur/Actrice 3 — Rôle
 
-Avis personnel
---------------
+**Avis personnel
+**
+
 
 Un court paragraphe où le contributeur donne son avis (points forts, points faibles, pourquoi il/elle recommande ou non ce film/série).
 
----
 
-Image (facultatif)
---------------
+
+**Image (facultatif)
+**
+
