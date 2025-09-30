@@ -6,7 +6,7 @@
    :numbered:
    :maxdepth: 2
 
-    LISTE
+   LISTE
 
-    Catérogies/SecuriteInformatique
-    Catégories/Transports
+   Catégories/SecuriteInformatique
+   Catégories/Transports
