@@ -7,3 +7,4 @@ Jeux PC
    hollow-knight
    Minecraft/minecraft
    the-finals
+   doom-eternal.rst
