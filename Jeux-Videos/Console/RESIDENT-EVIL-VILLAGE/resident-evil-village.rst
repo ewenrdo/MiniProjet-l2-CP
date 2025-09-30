@@ -1,20 +1,20 @@
 Resident Evil Village 
-=====================
+========================
 
 Présentation
 ------------
 
-**Studio :**Capcom
+**Studio :** Capcom
 
 
-**Date de sortie :**7 mai 2021
+**Date de sortie :** 7 mai 2021
 
 
 **Moteur graphique / Langage de programmation :** RE Engine / C++
 
-**Plateformes :**Console / PC
+**Plateformes :** Console / PC
 
-**Prix :**69.99€ (prix a la sortie)
+**Prix :** 69.99€ (prix a la sortie)
 
 Histoire
 --------
