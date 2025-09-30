@@ -1,3 +1,4 @@
+:orphan:
 Victor Hugo - Les Miserables
 ============================
 Resume
