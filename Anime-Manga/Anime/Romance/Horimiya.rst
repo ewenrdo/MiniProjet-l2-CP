@@ -1,11 +1,6 @@
 Horimiya 
 ========
 
-.. image:: chemin/vers/image.png
-   :alt: texte alternatif
-   :width: 300px
-   :align: center
-
 © 2011 HERO (mangaka) / Hagiwara Daisuke (mangaka), Square Enix
 
 **Genre/Thème :** Shojo , Slice of life , School Life , Comédie
@@ -51,7 +46,7 @@ Si vous aimez Fruits basket, c'est sur que vous allez adorer cette anime !
 Références
 ----------
 
-- - `Fiche MyAnimeList <https://myanimelist.net/anime/41745/Horimiya>`_  
+- `Fiche MyAnimeList <https://myanimelist.net/anime/41745/Horimiya>`_  
 - `Fiche Anime-Planet <https://www.anime-planet.com/anime/horimiya>`_  
 
 
