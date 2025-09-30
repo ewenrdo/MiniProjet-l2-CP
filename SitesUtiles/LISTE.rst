@@ -1,4 +1,5 @@
-# Listes des sites par catégorie
+Listes des sites par catégorie
+===================================
 
 - [Transports](./Catégories/Transports.rst)
 - [Sécurite Informatique](./Catégories/SecuriteInformatique.rst)
