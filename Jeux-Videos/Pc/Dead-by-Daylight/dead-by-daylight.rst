@@ -8,9 +8,9 @@ Présentation
 
 **Date de sortie :** 14 mars 2016
 
-**Moteur graphique / Langage de programmation :** Unreal Engine 4
+**Moteur graphique :** Unreal Engine 4
 
-**Plateformes :** PC, Console, ~~Mobile~~
+**Plateformes :** PC, Console, anciennement Mobile
 
 **Prix :** 5.99-19.99€
 
@@ -33,9 +33,9 @@ C'est un très bon jeu, j'aime bien l'atmosphère que crée le jeu lorsqu'on est
 Images
 ------
 
-https://gamingbolt.com/wp-content/uploads/2020/05/Dead-by-Daylight-Silent-Hill-Chapter.jpg
-https://assets.deadbydaylight.com/dbd_screenshot_gamevideo_objective_chase_d2a492786c.jpg
-https://deadbydaylight.com/static/ba329474c2a982956abc32cc4b67a120/bb1c4/Screenshot_3_33879d7bc3.jpg
+.. image:: https://gamingbolt.com/wp-content/uploads/2020/05/Dead-by-Daylight-Silent-Hill-Chapter.jpg
+.. image:: https://assets.deadbydaylight.com/dbd_screenshot_gamevideo_objective_chase_d2a492786c.jpg
+.. image:: https://deadbydaylight.com/static/ba329474c2a982956abc32cc4b67a120/bb1c4/Screenshot_3_33879d7bc3.jpg
 
 Auteur
 ------
