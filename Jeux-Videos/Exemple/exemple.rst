@@ -1,3 +1,5 @@
+.. Supprimer ce ':orphan:' dans votre article
+
 :orphan:
 
 .. Ce fichier est un exemple de comment structurer un article pour votre jeu

@@ -5,5 +5,4 @@ Jeux Vidéos
    :maxdepth: 2
    :caption: Plateformes:
 
-   Exemple/exemple
    Pc/index
