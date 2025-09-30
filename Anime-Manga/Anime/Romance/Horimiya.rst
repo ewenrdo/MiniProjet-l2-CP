@@ -7,7 +7,7 @@ Horimiya
 **Date de publication :** 10/01/2021  
 **Épisodes :** 13 
 **Auteur/Réalisateur :** HERO 
-**Ma note :** ⭐⭐⭐⭐ (4/5)
+# **Ma note :** 4/5
 
 Synopsis
 --------
