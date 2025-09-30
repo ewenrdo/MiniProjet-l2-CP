@@ -12,6 +12,6 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    :caption: Contents:
 
    preface
+   Anime-Manga/Anime-Manga
    Livres/Livres
    Jeux-Videos/JeuxVideos
-   
