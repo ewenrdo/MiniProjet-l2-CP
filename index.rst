@@ -13,3 +13,4 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
 
    preface
    Livres/Livres
+   Jeux-Videos/index
