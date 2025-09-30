@@ -41,8 +41,10 @@ Ils restent aujourd’hui un pont culturel et gourmand entre la France et l’It
 
 Voici une sélection de quelques adresses incontournables :
 
+
 IL GRANO
 ========
+
 :Adresse: 212 bis boulevard Pereire, 75017 Paris  
 :Horaires: Ouvert 7j/7 en continu de 11h30 à 22h30  
 :Services: Livraison / Click & Collect / Deliveroo  
@@ -52,7 +54,8 @@ IL GRANO
 :Prix: 20–30 €  
 :Spécialité: Cuisine italienne  
 :Ambiance: Lieu accueillant, plats italiens simples  
-:Site web: http://restaurantilgrano.com
+:Site web: http://restaurantilgrano.com  
+
 
 Passerini
 =========
@@ -60,18 +63,18 @@ Passerini
 :Adresse: 65 rue Traversière, 75012 Paris  
 :Transport: Métro Ledru-Rollin  
 :Prix: Formule midi 34–52 € | Entrées 18–26 € | Plats 27–36 € | Desserts 12–14 €  
-:Horaires: Fermé dimanche et lundi  
-           Mardi : 19h30–22h30  
-           Mercredi–Samedi : 12h30–14h15 et 19h30–22h30  
-:Site web: https://www.timeout.fr/paris/restaurants/restaurant-passerini
+:Horaires:  
+   - Fermé dimanche et lundi  
+   - Mardi : 19h30–22h30  
+   - Mercredi–Samedi : 12h30–14h15 et 19h30–22h30  
+:Site web: https://www.timeout.fr/paris/restaurants/restaurant-passerini  
+
 
 Gran Caffè Convivium
-=========
+====================
 
-:Adresse: 28 Rue Marbeuf, 75008 Paris
-:Transport: Métro Franklin D. Roosevelt
+:Adresse: 28 Rue Marbeuf, 75008 Paris  
+:Transport: Métro Franklin D. Roosevelt  
 :Prix: Entrées 12–25 € | Plats 16–50 € | Desserts 9–20 €  
-:Horaires: Ouvert tous les jours, de 9h au lendemain 2h.
-:Site web: https://www.grancaffeconvivium.com/
-
-
+:Horaires: Ouvert tous les jours, de 9h au lendemain 2h.  
+:Site web: https://www.grancaffeconvivium.com/  
