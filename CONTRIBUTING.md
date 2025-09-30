@@ -101,7 +101,7 @@ Pour garantir la qualité et la cohérence des contributions, chaque **Merge Req
    Une MR ne peut être fusionnée que si :
    - Tous les relecteurs ont approuvé la MR.
    - La MR passe les tests d'intégration (ne produit ni erreur ni warning).
-   - Les    difications respectent les **contraintes techniques** et les **standards du projet**.
+   - Les modifications respectent les **contraintes techniques** et les **standards du projet**.
    - Les éventuels **commentaires ou demandes de modification** ont été pris en compte et corrigés.
 
 3. **Fusion (merge)**
