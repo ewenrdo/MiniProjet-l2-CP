@@ -34,7 +34,7 @@ J’ai trouvé Resident Evil Village très bien rythmé, avec une ambiance vraim
 Images
 ------
 
-.. image:: fb7b5fc9-a3ee-4d91-8295-1962a39c0a3e.avif
+.. image:: photo.jpg
 
 
 
