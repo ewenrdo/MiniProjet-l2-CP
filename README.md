@@ -11,6 +11,22 @@ Pour savoir comment contribuer à un fork en particulier, référez vous aux fic
 
 ## Générer la documentation localement
 
-1. Installer Sphinx : pip install sphinx
-2. Compiler la documentation HTML : make html
+1. Installer Sphinx :
+
+```bash
+pip install sphinx
+```
+
+ou
+
+```bash
+sudo apt install python3 python3-sphinx make
+```
+
+2. Compiler la documentation HTML :
+
+```bash
+make html
+```
+
 3. Ouvrir le fichier `_build/html/index.html` dans un navigateur
