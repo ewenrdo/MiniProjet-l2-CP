@@ -15,7 +15,10 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
  - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
  - [Musées & Expos](https://moule.informatique.univ-paris-diderot.fr/loriot/l2-conduite-projet-mini-projet-guide-musees-expos)
  - [Musiques](https://moule.informatique.univ-paris-diderot.fr/mazri/l-2-conduite-projet-mini-projet-guide-musiques)
+ - [Restaurants](https://moule.informatique.univ-paris-diderot.fr/naitmoul/l-2-conduite-projet-mini-projet-guide-restaurants)
+ 
  - à compléter !
+
 
 ## Autres forks pour travailler sur l'organisation globale du projet:
 
