@@ -1,5 +1,5 @@
 Clash Royale
-===========
+============
 
 Présentation
 ------------
@@ -39,11 +39,8 @@ Je crois que ce jeu est amusant et facile à commencer. Cependant, il est diffic
 Images
 ------
 
-#.. image:: https://i.pinimg.com/736x/81/eb/58/81eb5805e05379a46d5d2a590e9e05c0.jpg
+.. image:: https://i.pinimg.com/736x/81/eb/58/81eb5805e05379a46d5d2a590e9e05c0.jpg
    :alt: Exemple image 1
-   :width: 300px
-   :align: right
-
 
 Auteur
 ------

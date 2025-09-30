@@ -18,9 +18,13 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/tetris
    Console/mario-kart.rst
    Console/F1-25/f1-25.rst
+
    Pc/hollow-knight
    Pc/Minecraft/minecraft
    Pc/the-finals
    Pc/doom-eternal.rst
    Pc/Elden-Ring/elden-ring
+
    Mobile/candy-crush
+   Mobile/clash-royale.rst
+
