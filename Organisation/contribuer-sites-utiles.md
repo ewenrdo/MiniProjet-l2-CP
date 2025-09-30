@@ -1,4 +1,4 @@
-# Règles de contributions
+# Contribution Sites Utiles
 
 ## Comment participer ?
 
@@ -12,4 +12,4 @@ Chaque site doit être attribué à une catégorie. Si la catégorie n'existe pa
 
 Lors de l'ajout d'un site, il est important de le rajouter à la table des matières en début du fichier de la catégorie.
 
-La template d'un fichier peut-être trouvé dans [TEMPLATE.md](./TEMPLATE.md)
+La template d'un fichier peut-être trouvé dans [TEMPLATE.md](../SitesUtiles/TEMPLATE.md)

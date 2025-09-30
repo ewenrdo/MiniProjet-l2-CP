@@ -2,7 +2,7 @@
 
 # Règles de contribution
 
-Vous trouverez les règles de contributions dans le fichier [CONTRIBUTING.md](./CONTRIBUTING.md)
+Vous trouverez les règles de contributions dans le fichier [CONTRIBUTING.md](../Organisation/contribuer-sites-utiles.md)
 
 # Informations
 
