@@ -24,3 +24,4 @@ Bienvenue dans la section Réstaurant !
    turcs/turcs
    vegetariens/végétariens
    vietnamiens/vietnamiens
+   mexicains/mexicains
