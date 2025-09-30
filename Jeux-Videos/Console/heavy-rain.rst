@@ -1,15 +1,17 @@
-:orphan:
-
 Heavy Rain
 ==========
 
 Présentation
 ------------
 
-**Créateur/Studio** : Quantic Dream  
-**Date de sortie** : 23 février 2010 (PS3) ; remaster sur Windows (2019)  
-**Moteur graphique / Langage de programmation** : Havok Physics  
-**Plateformes** : PlayStation 3, PlayStation 4, Windows  
+**Créateur/Studio** : Quantic Dream
+
+**Date de sortie** : 23 février 2010 (PS3) ; remaster sur Windows (2019)
+
+**Moteur graphique / Langage de programmation** : Havok Physics
+
+**Plateformes** : PlayStation 3, PlayStation 4, Windows 
+
 **Prix (au lancement)** : 59,99 €
 
 Personnalité marquante / Contributeur clé
