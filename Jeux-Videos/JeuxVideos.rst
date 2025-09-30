@@ -20,14 +20,14 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/tetris
    Console/mario-kart
    Console/F1-25/f1-25
-   Console/God-Of-War-2005/god-of-war.rst
-   Console/forza-motorsport.rst
-   Console/Shadow-of-the-Colossus/shadow-of-the-colossus
+   Console/God-Of-War-2005/god-of-war
+   Console/forza-motorsport
+   Console/shadow-of-the-colossus
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
    Pc/the-finals
-   Pc/doom-eternal.rst
+   Pc/doom-eternal
    Pc/Elden-Ring/elden-ring
    Pc/league-of-legends
    Pc/geometry-dash
@@ -35,3 +35,5 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/candy-crush
    Mobile/clash-royale
    Mobile/altos-adventure
+   Mobile/subway-surfers
+
