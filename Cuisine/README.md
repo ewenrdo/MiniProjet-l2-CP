@@ -42,8 +42,6 @@ Liste des ingrédients nécessaires.
 **Astuce (facultatif):**  
 Conseil personnel pour améliorer la recette.
 
-**Signé :** Votre prénom/nom
-
 **Références :**  
 Lien du site où se trouve la recette.
 
