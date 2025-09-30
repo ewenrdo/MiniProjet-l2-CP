@@ -13,7 +13,7 @@ Cette section présente des suggestions de livres, classées par genre.
 
    Exemple/exemple
    Drame/gaude-soleil-scorta
-   Drame/les-miserables   
+   Drame/les-miserables
    Fantaisie/harry-potter-1
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
