@@ -19,12 +19,10 @@ Histoire
 
 Nous suivons l'histoire de Gustave, un habitant de Lumière qui va partir accompagné d'autres habitants de la ville pour une expédition ayant pour but de vaincre la peinteresse qui est à l'origine d'une malédiction faisant disparaitre les gens atteignants l'age inscrit sur le monolithe où se trouve cette peinteresse. Nous embarquons donc dans l'aventure de l'expedtion 33, remplie de rebondissements.
 
-
 Gameplay
 --------
 
 Clair Obscur est un RPG tour par tour dynamique avec des mécaniques de parades, d'attaques et d'esquives récompensées. C'est à dire qu'avoir des bon timings permet d'infliger des gros dégats aux ennemis. De plus, un système d'élément sur nos attaques permet de faire des coups qui peuvent être plus efficace ou inefficace en fonction de l'adversaire. Couplée à ça un arbre de compétences différentes pour chaque personnage jouable, des statistiques à attribuer, une panoplie d'armes avec chacune des bonus différents et la mécanique clé du jeu : les "pictos" qui sont des objets pouvant être récupérés un peu partout et qui donnent des bonus à nos personnages.
-
 
 Critique personnelle
 --------------------

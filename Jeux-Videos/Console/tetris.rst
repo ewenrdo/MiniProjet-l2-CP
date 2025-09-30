@@ -11,14 +11,7 @@ Présentation
 
 **Moteur graphique / Langage de programmation :** Java
 
-**Plateformes :** Principalement Console (
-         Game Boy Advance, Amstrad PCW, ZX Spectrum,
-         Acorn Electron, Amiga, Nintendo Entertainment System,
-         PC-98, WonderSwan Color, Mega Drive, CD-i, MSX,
-         Amstrad CPC, Commodore 64, Game Boy,
-         Thomson MO/TO, Atari ST, Atari Falcon030,
-         Nintendo Switch, Android
-   ) Mais aussi disponible sur Mobile et PC
+**Plateformes :** Principalement Console ( Game Boy Advance, Amstrad PCW, ZX Spectrum, Acorn Electron, Amiga, Nintendo Entertainment System, PC-98, WonderSwan Color, Mega Drive, CD-i, MSX, Amstrad CPC, Commodore 64, Game Boy, Thomson MO/TO, Atari ST, Atari Falcon030, Nintendo Switch, Android ) Mais aussi disponible sur Mobile et PC
 
 **Prix :** 15€ (dépend des plateformes)
 
@@ -44,7 +37,7 @@ Gameplay
 
 Le gameplay est très simple. Vous avez 6 pièces qui apparaissent aléatoirement en descendant. Vous pouvez les tourner. Remplir une ligne totalement, la supprime. Le but est de tenir le plus longtemps possible.  
 
-.. image:: https://media3.giphy.com/media/v1.Y2lkPTZjMDliOTUydDZiNXlwenduOWVlYTQzZHAwOWNub2MxdXB6NGNjeHd6NzJ1bWdyOCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MOSebUr4rvZS0/giphy.gif
+.. image:: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Typical_Tetris_Game.svg/640px-Typical_Tetris_Game.svg.png
    :alt: Tetris gameplay
    :align: center
 

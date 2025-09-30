@@ -77,9 +77,6 @@ Images
 
 #.. image:: https://jeu.exemple.com/image1.png
    :alt: Exemple image 1
-   :width: 300px
-   :align: right
-
 
 .. Fin de la section facultative
 

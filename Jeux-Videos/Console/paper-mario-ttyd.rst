@@ -1,6 +1,5 @@
-Paper Mario : La Porte Millénaire
-
-===========
+Paper Mario \: La Porte Millénaire
+==================================
 
 Présentation
 ------------
@@ -33,10 +32,8 @@ Le jeu brille par son Gameplay varié qui améliore ce qui a déjà été fait s
 Images
 ------
 
-#.. image:: https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousand-Year_Door_%28artwork%29.jpg
+.. image:: https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousand-Year_Door_%28artwork%29.jpg
    :alt: Exemple image 1
-   :width: 300px
-   :align: right
 
 Auteur
 ------
