@@ -11,6 +11,15 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    :numbered:
    :maxdepth: 2
 
+   Console/Expedition-33/expedition-33
+   Console/Resident-Evil-Village/resident-evil-village
+   Console/paper-mario-ttyd
+   Console/Spider-Man-Miles-Morales/spiderman-miles-morales
+   Console/tetris
+   Console/mario-kart.rst
+   Console/F1-25/f1-25.rst
    Pc/hollow-knight
-   Pc/the-finals
    Pc/Minecraft/minecraft
+   Pc/the-finals
+   Pc/doom-eternal.rst
+   Pc/Elden-Ring/elden-ring
