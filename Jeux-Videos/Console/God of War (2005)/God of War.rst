@@ -38,7 +38,5 @@ Auteur: Yanis Manseur
 
 Références :
  -https://fr.wikipedia.org/wiki/God_of_War_(jeu_vid%C3%A9o,_2005)
- -https://www.jeuxvideo.com/articles/0001/00013128-god-of-war-test.htm
+ -https://www.ign.com/games/god-of-war-2005
  -https://www.metacritic.com/game/playstation-2/god-of-war
- -https://www.ign.com/articles/2005/03/16/god-of-war-review
- -https://www.santamonicastudio.com/games/god-of-war/
