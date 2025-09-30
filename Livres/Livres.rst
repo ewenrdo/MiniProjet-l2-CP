@@ -28,7 +28,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Romance/je-te-retrouverai
    Romance/la-femme-de-menage
    Romance/Valentina
-   Science-fiction/1984-orwell
    Science-fiction/damasio-la-horde-du-contrevent
-   Science-fiction/letellier-anomalie
    Théâtre/un-chapeau-de-paille-d-italie

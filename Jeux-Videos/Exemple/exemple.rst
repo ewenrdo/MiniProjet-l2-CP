@@ -75,7 +75,7 @@ Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapi
 Images
 ------
 
-.. image:: https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg
+..  https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg
    :alt: Exemple image
 
 .. Fin de la section facultative
