@@ -35,4 +35,7 @@ Appareils & systèmes compatibles
 
 Images
 ------
-![Alt text](https://static0.srcdn.com/wordpress/wp-content/uploads/2020/02/MyFitnessPal-Logo.jpg?&fit=crop&w=1600&h=900 "my fitness pal")
+.. image:: https://static0.srcdn.com/wordpress/wp-content/uploads/2020/02/MyFitnessPal-Logo.jpg?&fit=crop&w=1600&h=900
+   :alt: My Fitness Pal
+   :width: 150px
+   :align: right
