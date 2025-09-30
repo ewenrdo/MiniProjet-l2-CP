@@ -1,4 +1,5 @@
 Azra Reed, Valentina
+====================
 
 On suit Valentina, une jeune femme qui pour protéger sa famille se retrouve plongée dans la violence des cartels mexicains. Peu à peu, elle découvre un monde dominé par la peur et le sang, où la survie exige des choix toujours plus difficiles. Alors qu'elle s'enfonce dans cette noirceur, sa seule lueur d'espoir devient Preto, le chef du cartel des Cruz. Ce choix celle son destin.
 
