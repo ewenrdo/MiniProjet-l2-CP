@@ -14,6 +14,7 @@ Plateforme: PC
 
 Personnalité marquante
 ------------------------
+
 Lee "Faker" Sang-hyeok: Joueur professionnel de l'équipe T1.
 
 Faker est certainement le joueur le plus populaire de League of Legends, mondialement connu pour ces nombreuses victoires aux coupes du monde (2013, 2015, 2016, 2023, 2024), dont il est la seul à en posséder autant.
@@ -38,7 +39,7 @@ Auteur
 Rédigé par: Stefan Zvonkovski
 
 Références
----------
+----------
 - Site officiel: https://www.leagueoflegends.com/fr-fr/
 - Page Wikipédia: https://fr.wikipedia.org/wiki/League_of_Legends
 - Page Fandom: https://lol.fandom.com/wiki/Faker#Tournament_Results
