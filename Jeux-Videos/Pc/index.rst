@@ -8,3 +8,4 @@ Jeux PC
    Minecraft/minecraft
    the-finals
    doom-eternal.rst
+   Elden-Ring/elden-ring

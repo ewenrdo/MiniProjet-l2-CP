@@ -11,14 +11,7 @@ Présentation
 
 **Moteur graphique / Langage de programmation :** Java
 
-**Plateformes :** Principalement Console (
-         Game Boy Advance, Amstrad PCW, ZX Spectrum,
-         Acorn Electron, Amiga, Nintendo Entertainment System,
-         PC-98, WonderSwan Color, Mega Drive, CD-i, MSX,
-         Amstrad CPC, Commodore 64, Game Boy,
-         Thomson MO/TO, Atari ST, Atari Falcon030,
-         Nintendo Switch, Android
-   ) Mais aussi disponible sur Mobile et PC
+**Plateformes :** Principalement Console ( Game Boy Advance, Amstrad PCW, ZX Spectrum, Acorn Electron, Amiga, Nintendo Entertainment System, PC-98, WonderSwan Color, Mega Drive, CD-i, MSX, Amstrad CPC, Commodore 64, Game Boy, Thomson MO/TO, Atari ST, Atari Falcon030, Nintendo Switch, Android ) Mais aussi disponible sur Mobile et PC
 
 **Prix :** 15€ (dépend des plateformes)
 
