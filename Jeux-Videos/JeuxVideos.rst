@@ -23,4 +23,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/the-finals
    Pc/doom-eternal.rst
    Pc/Elden-Ring/elden-ring
-   Mobile/CandyCrush.rst
+   Mobile/candy-crush
