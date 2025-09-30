@@ -26,8 +26,8 @@ Productivité / bien être
 
 Note moyenne (Stores)
 ---------------------
-- Google Play : ★★★★☆ (4.4/5)  
-- App Store : ★★★★☆ (4.7/5)
+- Google Play : 4.4/5
+- App Store : 4.7/5
 
 Appareils & systèmes compatibles
 --------------------------------
