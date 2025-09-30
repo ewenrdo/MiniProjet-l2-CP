@@ -1,11 +1,9 @@
-Titre De La Recette 
+Titre De La Recette
 ===================
-(attention le nombre d'égal de la mise en page doit être de la même longueur que le titre )
-
 
 **Temps de préparation :** XX min  
 **Temps de cuisson :** XX min  
-**Difficulté :** Facile/Moyen/Difficile 
+**Difficulté :** Facile / Moyen / Difficile  
 **Pour :** X personnes  
 
 ----
@@ -13,17 +11,19 @@ Titre De La Recette
 Ingrédients
 -----------
 
-- Les différents Ingrédients.
+- Les différents ingrédients
+- Bien séparés par des tirets
 
 ----
 
 Préparation
 -----------
 
-1. Préchauffer 
-2. Étaler  
-3. Couper 
-4. Ect ...
+1. Préchauffer
+2. Étaler
+3. Couper
+4. Etc...
+
 ----
 
 Astuces (facultatif)
@@ -33,9 +33,8 @@ Astuces (facultatif)
 
 ----
 
-
 Références
 ----------
 
 - `Recette Marmiton <https://www.marmiton.org>`_
-- ou simplement vous même :) 
+- ou simplement vous-même :)
