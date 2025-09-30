@@ -19,8 +19,6 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Spider-Man-Miles-Morales/spiderman-miles-morales
    Console/tetris
 
-   Console/mario-kart.rst
-   Console/F1-25/f1-25.rst
    Console/heavy-rain
 
    Console/mario-kart
