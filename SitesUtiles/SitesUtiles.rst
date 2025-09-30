@@ -1,7 +1,7 @@
 .. _SitesUtiles_main:
 
 Sites Utiles
-===========
+====================
 
 .. toctree::
    :caption: Contenu:
