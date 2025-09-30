@@ -22,7 +22,6 @@ Nous encourageons tous types de contributions, notamment :
 - Relectures de *Merge Requests*
 - Critiques et analyses
 - Ajouts d'images libres de droits
-- ...
 
 
 ## Comment contribuer ?
@@ -130,4 +129,8 @@ Commentaires  Merge dans main
 
 ## J'ai une question
 
-[**à compléter**]
+Si vous avez une question, vérifiez d’abord que la réponse ne se trouve pas dans le [README.md](/README.md) la documentation du projet ou dans un ticket.
+
+Si vous n'avez pas de réponse à votre question, ouvrez un ticket sur le dépôt ou fork concerné en décrivant clairement votre problème ou demande.
+
+N’hésitez pas à participer aux discussions pour clarifier ou enrichir les réponses.
