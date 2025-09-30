@@ -1,5 +1,3 @@
-.. Fix pipeline
-
 Incendies
 ===========
 

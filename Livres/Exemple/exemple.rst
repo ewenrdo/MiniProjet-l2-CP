@@ -43,6 +43,7 @@ Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapi
 Images
 ------
 .. Supprimez le "#" ci-dessous pour afficher l'image correctement
+
 #.. image:: https://livre.exemple.com/image1.png
    :alt: Exemple image 1
    :width: 300px
