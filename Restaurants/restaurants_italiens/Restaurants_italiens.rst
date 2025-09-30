@@ -36,4 +36,3 @@ Conclusion
 ----------
 
 Les restaurants italiens de Paris racontent une histoire
-faite d’immigration, de partage culinaire et d’évolution gastronomique.
