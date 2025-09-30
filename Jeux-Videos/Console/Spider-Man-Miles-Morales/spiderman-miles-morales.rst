@@ -45,10 +45,6 @@ Images
 
 .. image:: image-miles-morales.jpg
    :alt: Image Spider-Man Miles Morales
-   :width: 300px
-   :align: right
-
-
 
 Auteur
 ------

@@ -34,8 +34,6 @@ Images
 
 .. image:: https://upload.wikimedia.org/wikipedia/en/1/18/Paper_Mario_The_Thousand-Year_Door_%28artwork%29.jpg
    :alt: Exemple image 1
-   :width: 300px
-   :align: right
 
 Auteur
 ------

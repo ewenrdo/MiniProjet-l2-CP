@@ -46,9 +46,6 @@ Images
 
 .. image:: https://upload.wikimedia.org/wikipedia/fr/5/51/Super_Mario_Kart_Logo.png
    :alt: Logo officiel Super Mario Kart
-   :width: 300px
-   :align: right
-
 
 Auteur
 ------

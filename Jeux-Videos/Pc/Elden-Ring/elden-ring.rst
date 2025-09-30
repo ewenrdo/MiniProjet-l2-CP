@@ -25,9 +25,6 @@ Elden Ring est un jeu d'action-RPG en monde ouvert à la troisième personne se 
 
 .. image:: 7b54f5e4-0857-4ce3-8a18-2b8c431e8a9e.jpg
    :alt: Image Spider-Man Miles Morales
-   :width: 300px
-   :align: right
-
 
 
 Auteur
