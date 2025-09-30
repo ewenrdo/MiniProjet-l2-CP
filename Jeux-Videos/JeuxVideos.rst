@@ -18,6 +18,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/tetris
    Console/mario-kart.rst
    Console/F1-25/f1-25.rst
+   Console/heavy-rain
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
