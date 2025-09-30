@@ -1,3 +1,5 @@
+:orphan
+
 # Sécurité informatique
 
 ## Table des matières
