@@ -55,7 +55,7 @@ Nous encourageons tous types de contributions, notamment :
 
 ## Rédaction
 
-Avant décrire vos critiques, merci de vous référer [aux règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads).
+Avant d'écrire vos critiques et articles, merci de vous référer [aux règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads).
 
 - **Syntaxe** : Respectez la syntaxe [Markdown](https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) et les conventions [Sphinx](https://www.sphinx-doc.org/fr/master/usage/restructuredtext/index.html) pour la documentation.
 
