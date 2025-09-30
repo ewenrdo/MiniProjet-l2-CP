@@ -31,3 +31,5 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/candy-crush
    Mobile/clash-royale
    Mobile/altos-adventure
+   Mobile/subway-surfers
+
