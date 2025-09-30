@@ -26,3 +26,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Science-fiction/1984-orwell
    Fantasy/HarryPotter1
    Policier/Letrangecasdu DocteurJekyllEtMisterHyde
+   Roman/Le-chant-dAchille
+   Théâtre/UnChapeaudePailledItalie
