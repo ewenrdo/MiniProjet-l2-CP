@@ -11,15 +11,15 @@ On y trouvera des critiques, recommandations et analyses de différents titres e
 
 ## Format d'un ticket
 
-**nom de l'anime/manga** \n
-**thème** \n
-**date de publication** \n
-**nombre d'épisodes ou chapitres** \n
-**auteur/e** \n
-(optionnel)**Si tu as apprécié ...(nom d'un anime)... tu pourrais aimer cet oeuvres** \n
-résumé , avis , notes sur 5  etc.. \n
+**nom de l'anime/manga**  
+**thème**  
+**date de publication**  
+**nombre d'épisodes ou chapitres**  
+**auteur/e**  
+(optionnel)**Si tu as apprécié ...(nom d'un anime)... tu pourrais aimer cet oeuvres**  
+résumé , avis , notes sur 5  etc..  
 
-**signer votre nom // écris par ...** \n
+**signer votre nom // écris par ...**   
 
 
 
