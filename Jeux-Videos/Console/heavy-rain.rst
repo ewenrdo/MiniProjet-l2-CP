@@ -15,7 +15,7 @@ Présentation
 Personnalité marquante / Contributeur clé
 -----------------------------------------
 
-David Cage : Directeur créatif et fondateur de Quantic Dream
+David Cage : Directeur créatif et fondateur de Quantic Dream .
 
 Histoire
 --------
