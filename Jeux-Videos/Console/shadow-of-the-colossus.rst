@@ -60,7 +60,8 @@ Critique personnelle
 
 *Shadow of the Colossus* est une œuvre intemporelle qui a prouvé que le jeu vidéo pouvait être une forme d’art.  
 Chaque colosse représente un puzzle géant, alliant stratégie et adrénaline. L’ambiance poétique et mélancolique, renforcée par la musique, rend l’expérience inoubliable.  
-👉 Ma note personnelle : **19/20**  
+
+Ma note personnelle : **19/20**  
 
 ---
 
