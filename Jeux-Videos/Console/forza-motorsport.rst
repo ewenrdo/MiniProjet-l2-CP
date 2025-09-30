@@ -34,7 +34,7 @@ Le *Free Play* permet de piloter sans contrainte, avec des réglages météo et 
 ### Verdict :
 Comme toujours, Forza Motorsport dispose d'une panoplie d’options pour adapter la conduite à tous les profils. C'est une simulation soignée, riche en contenu, qui plaira aux amateurs de conduite réaliste.
 
-.. image:: https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.dlcompare.fr%2Fjeux%2F100014487%2Facheter-forza-motorsport&psig=AOvVaw1QiLuZxjcfhf8HVzEk2StA&ust=1759333246917000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNj-spvpgJADFQAAAAAdAAAAABAe
+..  https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.dlcompare.fr%2Fjeux%2F100014487%2Facheter-forza-motorsport&psig=AOvVaw1QiLuZxjcfhf8HVzEk2StA&ust=1759333246917000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCNj-spvpgJADFQAAAAAdAAAAABAe
 
 
 Auteur

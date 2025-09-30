@@ -30,8 +30,8 @@ Le Joueur incarne Kratos, un guerrier spartiate tourmenté par son passé et man
 Images
 ------
 
-.. image:: god-of-war-ps2-cover.jpeg
-.. image:: god-of-war-qte.jpg
+..  god-of-war-ps2-cover.jpeg
+..  god-of-war-qte.jpg
 
 Critique
 --------
@@ -56,8 +56,8 @@ Auteur:
 Références
 ----------
 
- -https://fr.wikipedia.org/wiki/God_of_War_(jeu_vid%C3%A9o,_2005)
+ - https://fr.wikipedia.org/wiki/God_of_War_(jeu_vid%C3%A9o,_2005)
 
- -https://www.ign.com/games/god-of-war-2005
+ - https://www.ign.com/games/god-of-war-2005
 
- -https://www.metacritic.com/game/playstation-2/god-of-war
+ - https://www.metacritic.com/game/playstation-2/god-of-war
