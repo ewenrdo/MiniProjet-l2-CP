@@ -8,6 +8,4 @@ Robert Louis Stevenson
 Éditions LGF prix 4.10 euros
 ISBN-13 : 978-2290075913
 
-
-\ No newline at end of file
 Proposé par : ABDELLAOUI Sana
