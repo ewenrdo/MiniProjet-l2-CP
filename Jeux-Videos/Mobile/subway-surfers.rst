@@ -5,15 +5,15 @@ Subway Surfers
 Présentation
 ------------
 
-Studio : Kiloo / SYBO Games  
+**Studio :** Kiloo / SYBO Games  
 
-Date de sortie : 24 mai 2012  
+**Date de sortie :** 24 mai 2012  
 
-Moteur graphique : Unity  
+**Moteur graphique :** Unity  
 
-Plateformes : Mobile  
+**Plateformes :** Mobile  
 
-Prix : free-to-play
+**Prix :** free-to-play
 
 
 Gameplay
@@ -27,7 +27,7 @@ Le jeu devient progressivement plus rapide et les obstacles plus variés, augmen
 
 
 Critique personnelle
--------------------
+--------------------
 
 Subway Surfers est très addictif et amusant, mais certaines mécaniques peuvent devenir répétitives après de longues sessions.  
 Le jeu reste cependant très accessible et offre un plaisir immédiat.
