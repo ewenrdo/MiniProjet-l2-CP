@@ -1,6 +1,6 @@
 # Section Livres
 
-## Comment j'ajoute un jeu ? 🤔
+## Comment j'ajoute un livre ? 🤔
 
 1. Tout d'abord lisez le ticket de règle de contribution.
 2. Pour soumettre un livre, créez un ticket dans la section `Tickets` et ajoutez y le label `Proposition de livre` (attention, vérifiez que votre livre n'a pas déjà été pris par quelqu'un d'autre).
