@@ -1,4 +1,4 @@
-Sites et plateformes d’apprentissage
+Sites et plateformes d'apprentissage
 ====================================
 
 Khan Academy
