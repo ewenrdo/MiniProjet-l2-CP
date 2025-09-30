@@ -61,4 +61,5 @@ Références
 ----------
 
 Page de Heavy Rain sur le site officiel de Quantic Dream --> https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.quanticdream.com/fr/heavy-rain
+
 Page steam --> https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://store.steampowered.com/app/960910/Heavy_Rain/
