@@ -1,6 +1,7 @@
 Titre De La Recette
 ===================
 
+**Auteur**: nom prénom
 **Temps de préparation :** XX min  
 **Temps de cuisson :** XX min  
 **Difficulté :** Facile / Moyen / Difficile  
