@@ -6,3 +6,4 @@ Jeux Vidéos
    :caption: Plateformes:
 
    Pc/index
+   Console/index
