@@ -27,7 +27,7 @@ League of Legends est un jeu MOBA (Multiplayer Online Battle Arena) où deux éq
 Critique personnelle:
 ----------------------
 
-Poisitif:
+Positif:
 Je joue à League of Legends depuis 5 ans, et j'adore le fait que le jeu est en constante évolution. Chaque année est une nouvelle saison, dans chaque saison est divisée en 3 parties, et il y a une mise à jour toutes les 2 à 4 semaines. Le gameplay est extrêmement diversifié, par le nombre de champions présents dans le jeu, ainsi que par des évènement semi-aléatoirs qui peuvent arriver au cours d'une partie, ce qui rend chaque partie unique.
 
 Négatif:
