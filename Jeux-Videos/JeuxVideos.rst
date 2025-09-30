@@ -35,6 +35,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Elden-Ring/elden-ring
    Pc/league-of-legends
    Pc/geometry-dash
+   Pc/Dead-by-Daylight/dead-by-daylight.rst
 
    Mobile/candy-crush
    Mobile/clash-royale
