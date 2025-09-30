@@ -1,0 +1,18 @@
+image: sphinxdoc/sphinx-latexpdf
+
+test:
+  stage: test
+  script:
+  - sphinx-build -W -b html . public
+#  rules:
+#    - if: $CI_COMMIT_REF_NAME != $CI_DEFAULT_BRANCH
+    
+compile_pdf:
+  script:
+    - make latexpdf
+    - mv _build/latex/notre-petit-guide.pdf notre-petit-guide.pdf
+  artifacts:
+    paths:
+    - notre-petit-guide.pdf
+  only:
+    - main
