@@ -17,7 +17,7 @@ Présentation
 Histoire
 --------
 
-Nous suivons l'histoire de Gustave, un habitant de Lumière qui va partir accompagné d'autres habitants de la ville pour une expédition ayant pour but de vaincre la peinteresse qui est à l'origine d'une malédiction faisant disparaitre les gens atteignants l'age inscrit sur le monolithe où se trouve cette peinteresse. Nous embarquons donc dans l'aventure de l'expedtion 33, remplit de rebondissements.
+Nous suivons l'histoire de Gustave, un habitant de Lumière qui va partir accompagné d'autres habitants de la ville pour une expédition ayant pour but de vaincre la peinteresse qui est à l'origine d'une malédiction faisant disparaitre les gens atteignants l'age inscrit sur le monolithe où se trouve cette peinteresse. Nous embarquons donc dans l'aventure de l'expedtion 33, remplie de rebondissements.
 
 
 Gameplay
