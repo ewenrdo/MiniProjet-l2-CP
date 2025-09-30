@@ -4,11 +4,11 @@ Clash Royale
 Présentation
 ------------
 
-**Créateur/Studio :** Supercell
+**Studio :** Supercell
 
 **Date de sortie :** 2 mars 2016
 
-**Moteur graphique / Langage de programmation :** C++
+**Langage de programmation :** C++
 
 **Plateformes :** Mobile
 
