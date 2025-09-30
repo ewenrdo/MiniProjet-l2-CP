@@ -1,3 +1,7 @@
+.. Supprimer ce :orphan: dans votre article
+
+:orphan:
+
 .. Ce fichier est un exemple de comment structurer un article pour votre jeu
 .. Vous pouvez copier ce fichier, modifier le nom et le contenu pour qu'il serve de base à votre article
 .. S'il vous plaît si vous copier coller ce fichier pour votre article, supprimer TOUT les commentaires qui proviennent d'ici.

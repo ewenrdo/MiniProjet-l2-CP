@@ -11,8 +11,6 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Exemple/exemple
-
    Console/expedition-33
    Console/Resident-Evil-Village/resident-evil-village
    Console/paper-mario-ttyd
