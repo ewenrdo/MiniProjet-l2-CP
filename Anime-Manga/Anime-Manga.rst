@@ -10,4 +10,4 @@ Bienvenue dans la section Anime et Manga !
    Anime/Anime
 
 
-    Manga/Manga.rst
+   Manga/Manga.rst
