@@ -18,3 +18,4 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    SitesUtiles/SitesUtiles
    Applications/Applications
    Films-et-Séries/Films-Séries
+   Structures-E-Sport/Structures
