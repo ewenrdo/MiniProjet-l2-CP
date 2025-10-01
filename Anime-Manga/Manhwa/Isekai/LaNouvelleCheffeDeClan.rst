@@ -9,6 +9,7 @@ Fiche technique
 **Dates de publication :**
  - 1er chapitre : 28 février 2021
  - 1er en France : 16 mai 2024
+
 .. 1er tome en Corée : je n'ai pas pu trouvé la date
 
 **Nombre de chapitres :** 203 (publication hebdomadaire)
