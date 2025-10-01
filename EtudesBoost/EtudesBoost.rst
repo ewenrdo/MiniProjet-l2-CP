@@ -7,5 +7,6 @@ EtudesBoost
 
    Outils_numeriques/outils_numeriques
    travail_en_groupe/travail_en_groupe
+   Ressources_Externes/sites_plateformes
    
    
