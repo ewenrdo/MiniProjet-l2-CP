@@ -5,6 +5,7 @@ Table des matières
 -----------------------------------
 `Lucidchart <Lucidchart_>`_
 `Google Fonts <Google Fonts_>`_
+`Undraw <Undraw_>`_
 
 Lucid
 -----------------------------------
