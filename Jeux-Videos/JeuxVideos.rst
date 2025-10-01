@@ -26,7 +26,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Shadow-of-the-Colossus/shadow-of-the-colossus
    Console/detroit-become-human
    Console/Street-Fighter-2/street-fighter-2
-
+   Console/The-Last-Of-Us/the-last-of-us-1
+   Console/The-Last-Of-Us/the-last-of-us-2
 
 
 
