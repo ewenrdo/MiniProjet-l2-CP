@@ -24,7 +24,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/God-Of-War-2005/god-of-war
    Console/forza-motorsport
    Console/Shadow-of-the-Colossus/shadow-of-the-colossus
-   Console/Street-Fighter-2/street-fighter-2
+   Console/detroit-become-human
 
 
 
@@ -35,6 +35,15 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Elden-Ring/elden-ring
    Pc/league-of-legends
    Pc/geometry-dash
+   Pc/Dead-by-Daylight/dead-by-daylight.rst
+   Pc/Stardew-Valley
+   Pc/Subnautica/Subnautica
+   Pc/Subnautica/Subnautica-Below-Zero
+   Pc/counter-strike/counter-strike-2
+   Pc/counter-strike/counter-strike-global-offensive
+   Pc/roblox
+   Pc/Rocket-League
+
 
    Mobile/candy-crush
    Mobile/clash-royale
@@ -42,3 +51,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/subway-surfers
    Mobile/block-craft
    Mobile/GenshinImpact/GenshinImpact.rst
+   Mobile/afk-arena
