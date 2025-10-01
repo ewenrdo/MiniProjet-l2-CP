@@ -1,38 +1,28 @@
-.. toctree::
-   :caption: Contenu:
-   :numbered:
-   :maxdepth: 2
+Réstaurants
+===========
 
-   restaurants-algeriens/restaurants-algeriens
-   restaurants_americains/restaurants_americains
-   
-   restaurants-chinois/restaurants-chinois
-   
-   restaurants-coreens/restaurants-coreens
-   
-   restaurants-espagnols/restaurants-espagnols
-   
-   restaurants-français/restaurants-français
-   
-   restaurants-grecs/restaurants-grecs
-   
-   restaurants-indiens/restaurants-indiens
-   
-   restaurants-italiens/restaurants-italiens
-   
-   restaurants-japonais/restaurants-japonais
-   
-   restaurants-libanais/restaurants-libanais
-   restaurants-marocains/restaurants-marocains
-   
-   restaurants-mexicains/restaurants-mexicains
-   
-   restaurants-thailandais/restaurants-thailandais
-   
-   restaurants-turcs/restaurants-turcs
-   
-   restaurants-vegetariens/restaurants-vegetariens
-   
-   restaurants-vietnamiens/restaurants-vietnamiens
-   
-   restaurants-à-volonté/restaurants-à-volonté
+Bienvenue dans la section Réstaurant !
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Catégories:
+
+   Exemple/exemple
+   algeriens/algeriens
+   americains/americains
+   chinois/chinois
+   coreens/coreens
+   espagnols/espagnols
+   francais/francais
+   grecs/grecs
+   indiens/indiens
+   italiens/italiens
+   japonais/japonais
+   libanais/libanais
+   marocains/marocains
+   thailandais/thailandais
+   turcs/turcs
+   vegetariens/végétariens
+   vietnamiens/vietnamiens
+   mexicains/mexicains
+   réstaurants à volonté/restaurants_a_volonte
