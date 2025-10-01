@@ -60,8 +60,8 @@ Disclaimer : Il s'agit d'une oeuvre assez sucrée (trop d'après certains)
 
 Références :
 ------------
- - Wiki de Bloom
+ - `Wiki de Bloom`_
 
-
+.. _Wiki de Bloom: https://fr.wikipedia.org/wiki/Bloom_(manga)
 
 Ecrit par Kiu Wai ABEMONTY (venez en DM pour savoir où lire les derniers chapitres, je suis pas sûr que le prof ait envie que l'on fasse publiquement la publicité de sites pirates)
