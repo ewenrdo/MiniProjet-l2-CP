@@ -25,6 +25,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/forza-motorsport
    Console/Shadow-of-the-Colossus/shadow-of-the-colossus
    Console/detroit-become-human
+   Console/Street-Fighter-2/street-fighter-2
+
 
 
 
