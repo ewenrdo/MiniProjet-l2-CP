@@ -6,7 +6,7 @@ Applications
 .. toctree::
    :caption: Contenu:
    :numbered:
-   :maxdepth: 3
+   :maxdepth: 4
 
    Divertissement/Memorizer
    Personnel/Santé/Développement_Personnel/myfitnesspal
@@ -14,7 +14,5 @@ Applications
    Personnel/Shopping/Tymo
    Utilité-Générale/Voyage-Transports/Bustrackr
    Professionel/Productivité/Trello
-   
    Personnel/Divertissement/Musique/Spotify
-
-   
+   Personnel/Divertissement/Plateforme_Streaming/netflix   
