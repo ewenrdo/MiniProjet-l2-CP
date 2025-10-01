@@ -1,5 +1,5 @@
 
-📝 Présentation
+Présentation
 ===================================
 
 **Titre** :  ..Baby One More Time 
@@ -12,7 +12,7 @@
 
 **Genre** :  Pop, Teen Pop 
 
-🔗 Liens d'écoute
+Liens d'écoute
 ===================================
 
 **Apple Music** : https://music.apple.com/fr/album/baby-one-more-time-deluxe-version/273143723
