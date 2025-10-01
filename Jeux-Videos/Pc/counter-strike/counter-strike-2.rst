@@ -17,7 +17,7 @@ Présentation
 Développement
 -------------
 
-*Counter-Strike 2* a été annoncé le 23 mars 2023 pour une sortie en l'été 2023. Finalement sortie en septemble 2023 sans campagne promotionnelle. Ce jeu fait suite et remplace le jeu *Counter-Strike: Global Offensive*(CS:GO) apportant pleins de nouveauté (Elle est annoncé comme une mise à jour gratuite de CS:GO).
+*Counter-Strike 2* a été annoncé le 23 mars 2023 pour une sortie en l'été 2023. Finalement sortie en septemble 2023 sans campagne promotionnelle. Ce jeu fait suite et remplace le jeu *Counter-Strike: Global Offensive (CS:GO)* apportant pleins de nouveauté (Elle est annoncé comme une mise à jour gratuite de CS:GO).
 
 Gameplay
 --------
