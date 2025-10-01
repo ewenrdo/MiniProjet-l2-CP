@@ -13,7 +13,7 @@ Une fois approuvée ✅, ouvrez une **Merge Request** pour intégrer votre fichi
 
 # 📝 Format de contribution  
 
-Vous pouvez copier le contenu du fichier Exemple.rst de ce répertoire et l'utiliser comme modèle pour votre proposition de film ou série. 
+Vous pouvez copier le contenu du fichier exemple.rst de ce répertoire et l'utiliser comme modèle pour votre proposition de film ou série. 
 
 **⚠️ Ne pas oublier ! :** Après avoir ajouté votre fichier rst dans le fork, n'oubliez pas de le référencer dans Films-Séries.rst (pour éviter une erreur de pipeline).
 Exemple : avengers.rst dans la catégorie "Action" -->  ajouter la ligne "Films/Action/avengers"

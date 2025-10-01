@@ -1,4 +1,4 @@
-🎬 Titre du film ou de la série
+Titre du film ou de la série
 ================================
 
 - **Type :** Film / Série  
@@ -13,7 +13,7 @@
 
 ---
 
-📖 Synopsis  
+Synopsis  
 ------------
 
 Un résumé concis (5–10 lignes maximum) qui présente :  
@@ -23,7 +23,7 @@ Un résumé concis (5–10 lignes maximum) qui présente :
 
 ---
 
-👥 Distribution principale  
+Distribution principale  
 ---------------------------
 
 - Acteur/Actrice 1 — Rôle  
@@ -32,7 +32,7 @@ Un résumé concis (5–10 lignes maximum) qui présente :
 
 ---
 
-⭐ Avis personnel
+Avis personnel
 ------------------
 
 Un court paragraphe où vous partagez votre ressenti :  
@@ -42,7 +42,7 @@ Un court paragraphe où vous partagez votre ressenti :
 
 ---
 
-🖼️ Image
+Image
 ---------
 .. Supprimez le "#" ci-dessous pour afficher l'image correctement
 
@@ -53,7 +53,7 @@ Un court paragraphe où vous partagez votre ressenti :
 
 ---
 
-🖊️ Proposé par 
+Proposé par 
 ---------------
 .. Mettez votre nom/prenom et si vous le souhaitez un lien vers votre profil Gitlab.
 
