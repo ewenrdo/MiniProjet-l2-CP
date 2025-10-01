@@ -1,3 +1,7 @@
+.. _Musique_main:
+
+Musiques
+====================
 
 
 .. toctree::
