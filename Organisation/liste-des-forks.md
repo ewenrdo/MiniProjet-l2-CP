@@ -13,6 +13,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
  - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
  - [Cafés](https://moule.informatique.univ-paris-diderot.fr/hajji/l-2-conduite-projet-mini-projet-guide-cafe)
  - [Films](https://moule.informatique.univ-paris-diderot.fr/pottier/l-2-conduite-projet-mini-projet-guide-films)
+ - [Films et Séries](https://moule.informatique.univ-paris-diderot.fr/bouajaj/l-2-conduite-projet-mini-projet-guide-series)
  - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
  - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
  - [Musées & Expos](https://moule.informatique.univ-paris-diderot.fr/loriot/l2-conduite-projet-mini-projet-guide-musees-expos)
