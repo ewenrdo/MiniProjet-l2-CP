@@ -6,3 +6,5 @@ Anime
    :caption: Genres:
 
    Romance/Romance
+   Shonen/Shonen
+   Isekai/Isekai
