@@ -10,3 +10,4 @@ Bienvenue dans la section Films et Séries !
    Films/Films
    Séries/Séries
    Exemple
+   Séries/Policier/Casa-de-papel
