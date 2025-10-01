@@ -1,5 +1,5 @@
 réstaurants à volonté
-===========
+======================
 
 .. toctree::
    :maxdepth: 2
