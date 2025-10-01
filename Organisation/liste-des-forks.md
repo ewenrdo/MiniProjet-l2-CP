@@ -21,6 +21,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Restaurants](https://moule.informatique.univ-paris-diderot.fr/naitmoul/l-2-conduite-projet-mini-projet-guide-restaurants)
 - [Sites Utiles](https://gitlab.informatique.univ-paris-diderot.fr/logan/l2-conduite-projet-mini-projet-guide)
 - [Structures E-Sport](https://moule.informatique.univ-paris-diderot.fr/nesi/l-2-conduite-projet-mini-projet-guide-structure-e-sport)
+- [Activites](https://moule.informatique.univ-paris-diderot.fr/vervisch/l-2-conduite-projet-mini-projet-guide-activites/)
 - à compléter !
 
 ## Autres forks pour travailler sur l'organisation globale du projet:
