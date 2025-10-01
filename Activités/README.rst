@@ -1,3 +1,5 @@
-:orphan:
+Section Activités
+===========================
 
-eeeeee
+#Comment j'ajoute une activité ?
+eeeee
