@@ -18,9 +18,8 @@ Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https
 
 ## Organisation des fichiers .rst  
 
-<div style="background-color:#ffdddd; border-left:6px solid #f44336; padding:10px; margin:10px 0;">
-⚠️ <strong>Attention :</strong> Respectez impérativement ces règles d’organisation pour éviter les erreurs et incohérences dans le projet.
-</div>
+> ⚠️ <span style="background-color:#f8d7da; color:#721c24; padding:4px 8px; border-radius:4px; display:inline-block;">Attention : Respectez impérativement ces règles d’organisation pour éviter les erreurs et incohérences dans le projet.</span>
+
 
 Lorsqu'une nouvelle contribution est ajoutée, respectez les règles suivantes :
 
