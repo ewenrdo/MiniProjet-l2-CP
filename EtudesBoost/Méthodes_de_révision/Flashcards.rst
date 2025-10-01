@@ -13,5 +13,5 @@ Cette méthode s’appuie sur l’*active recall* (se forcer à retrouver l’in
 - [Quizlet] : https://quizlet.com/ (simple d’utilisation, interface conviviale)  
 
  Ressource externe
-👉 [Guide complet sur l’utilisation des flashcards](https://magoosh.com/hs/the-ultimate-guide-to-flashcards/)  
+[Guide complet sur l’utilisation des flashcards](https://magoosh.com/hs/the-ultimate-guide-to-flashcards/)  
 
