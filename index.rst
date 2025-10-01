@@ -15,5 +15,7 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    Anime-Manga/Anime-Manga
    Livres/Livres
    Jeux-Videos/JeuxVideos
+   SitesUtiles/SitesUtiles
    Applications/Applications
    Films-et-Séries/Films-Séries
+   Structures-E-Sport/Structures
