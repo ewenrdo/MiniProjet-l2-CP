@@ -28,6 +28,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Shadow-of-the-Colossus/shadow-of-the-colossus
 
 
+
    Pc/hollow-knight
    Pc/Minecraft/minecraft
    Pc/the-finals
@@ -37,8 +38,11 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/geometry-dash
    Pc/Dead-by-Daylight/dead-by-daylight.rst
    Pc/Stardew-Valley
+   Pc/Subnautica/Subnautica
+   Pc/Subnautica/Subnautica-Below-Zero
    Pc/counter-strike/counter-strike-2
    Pc/counter-strike/counter-strike-global-offensive
+
 
    Mobile/candy-crush
    Mobile/clash-royale
