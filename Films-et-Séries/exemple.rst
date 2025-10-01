@@ -1,7 +1,7 @@
 # 📝 Format de contribution  
 
-### 🎬 Titre du film ou de la série  
-
+🎬 Titre du film ou de la série  
+------
 - **Type** : Film / Série  
 - **Année** : 2023  
 - **Réalisateur(s) / Créateur(s)** : Nom du réalisateur ou créateur  
@@ -11,7 +11,8 @@
 
 ---
 
-### 📖 Synopsis  
+📖 Synopsis  
+------
 Un résumé concis (5–10 lignes maximum) qui présente :  
 - le contexte de l’histoire,  
 - les personnages principaux,  
@@ -19,14 +20,16 @@ Un résumé concis (5–10 lignes maximum) qui présente :
 
 ---
 
-### 👥 Distribution principale  
+👥 Distribution principale  
+------
 - Acteur/Actrice 1 — Rôle  
 - Acteur/Actrice 2 — Rôle  
 - Acteur/Actrice 3 — Rôle  
 
 ---
 
-### ⭐ Avis personnel  
+⭐ Avis personnel  
+------
 Un court paragraphe où vous partagez votre ressenti :  
 - Points forts, points faibles,  
 - Ce qui vous a marqué,  
@@ -34,7 +37,7 @@ Un court paragraphe où vous partagez votre ressenti :
 
 ---
 
-### 🖼️ Image (facultatif)  
+🖼️ Image (facultatif)  
 ------
 
 ..  https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg
@@ -42,7 +45,7 @@ Un court paragraphe où vous partagez votre ressenti :
 
 .. Fin de la section facultative
 
-###Auteur
+Auteur
 ------
 
 Rédigé par NOM Prénom
