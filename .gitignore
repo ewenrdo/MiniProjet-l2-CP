@@ -1,7 +1,5 @@
 #IGNORER DES REPERTOIRES
-_build/
-_templates/
-# _static/
 
 #IGNORER DES FICHIERS
-.vscode/settings.json
+
+*.rst
