@@ -1,4 +1,4 @@
-.. _structuresesport_main:
+.. _Structures_main:
 
 Structures E-Sport
 ==================
