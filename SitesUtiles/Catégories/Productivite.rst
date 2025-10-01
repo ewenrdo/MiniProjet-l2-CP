@@ -5,6 +5,7 @@ Table des matières
 -----------------------------------
 `Lucidchart <Lucidchart_>`_
 `Coolors <Coolors_>`_
+`UI Colors <UI Colors_>`_
 `Google Fonts <Google Fonts_>`_
 `Undraw <Undraw_>`_
 
@@ -29,6 +30,15 @@ Coolors
 
 **Compte :** Non
 
+**Payant :** Non
+
+
+UI Colors
+-----------------------------------
+
+**URL :** https://www.iamsajid.com/ui-colors/
+**Description :** UI Colors permet de créer une palette de couleur.
+**Compte requis :** Non
 **Payant :** Non
 
 
