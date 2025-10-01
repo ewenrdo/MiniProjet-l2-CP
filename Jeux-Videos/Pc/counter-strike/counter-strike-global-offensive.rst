@@ -1,5 +1,5 @@
 Counter-Strike: Global Offensive (CS:GO)
-=============
+========================================
 
 Présentation
 ------------
