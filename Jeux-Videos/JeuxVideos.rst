@@ -37,6 +37,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/geometry-dash
    Pc/Dead-by-Daylight/dead-by-daylight.rst
    Pc/Stardew-Valley
+   Pc/counter-strike/counter-strike-2
+   Pc/counter-strike/counter-strike-global-offensive
 
    Mobile/candy-crush
    Mobile/clash-royale
