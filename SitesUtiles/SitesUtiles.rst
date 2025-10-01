@@ -12,3 +12,4 @@ Sites Utiles
    Catégories/Transports
    Catégories/Productivite
    Catégories/3D
+   Catégories/Voyages
