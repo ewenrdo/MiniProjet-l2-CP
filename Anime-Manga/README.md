@@ -12,40 +12,22 @@ Bienvenue dans l'univers des œuvres japonaises ! Ce fork est dédié à la déc
 
 ## Comment contribuer ?
 
-### 1. Créer un ticket
-Proposez votre anime/manga préféré en suivant le format ci-dessous
-
-### 2. Attendre la validation
-Votre proposition sera revue par l'équipe
-
-### 3. Faire une Merge Request
-Une fois validé, soumettez votre contribution !
+Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/contribuer-anime-manga.md?ref_type=heads)
 
 ---
 
-## Format de contribution
- **IMPORTANT : ** ne pas mettre d'émojis !
- 
+## Organisation des fichiers .rst  
+
+> ⚠️ <span style="background-color:#f8d7da; color:#721c24; padding:4px 8px; border-radius:4px; display:inline-block;">Attention : Respectez impérativement ces règles d’organisation pour éviter les erreurs et incohérences dans le projet.</span>
 
 
-**Titre de l'œuvre** : Nom de l'anime/manga  
-**Genre/Thème** : Shonen, Shojo, Seinen, Isekai, etc.  
-**Date de publication** : Date de sortie  
-**Épisodes/Chapitres** : Nombre total  
-**Auteur/Réalisateur** : Créateur de l'œuvre  
+Lorsqu'une nouvelle contribution est ajoutée, respectez les règles suivantes :
 
-**Ma note** : 5/5  
+### Si vous ajoutez un Anime/Manga dans une catégorie existante
+Placez votre fiche dans le fichier `.rst` correspondant à cette catégorie. Exemple : pour un shonen, insérez votre contenu dans `Shonen.rst`.
 
-**Synopsis** :  
-Résumé court et accrocheur
+### Si vous créez une nouvelle catégorie
+1. Créez un fichier `.rst` avec le nom de la nouvelle catégorie.  
+2. Mettez à jour de façon récursive les fichiers `.rst` parents pour référencer cette nouvelle catégorie.  
+3. Inspirez-vous des fichiers `.rst` déjà existants pour suivre la structure et le format attendus.
 
-**Mon avis** :  
-Critique personnelle - ce qui vous a plu, les points forts, les défauts
-
-**Public conseillé** :  
-Si vous avez aimé [autre anime], vous adorerez celui-ci !
-
-**Références** :  
-Lien MyAnimeList, Anime-Planet ou site officiel
-
-**Signé** : Votre prénom/nom
