@@ -5,9 +5,13 @@ Présentation
 --------------
 
 **Studio:** Unknown Worlds Entertainment
+
 **Date de sortie:** 30 janvier 2019 (accès anticipé), 14 mai 2021 (sortie officielle)
+
 **Moteur graphique:** Unity
+
 **Plateformes:** PC, Console
+
 **Prix:** 29,99€
 
 Histoire
@@ -29,8 +33,8 @@ Dans Below Zero, on est très guidés quant aux localisations importantes de la 
 Images
 --------
 
-.. image:: https://static.wikia.nocookie.net/subnautica/images/f/f4/BelowZeroHeroImage.jpg/revision/latest?cb=20241025192104
-.. image:: https://static.wikia.nocookie.net/subnautica-belowzero/images/c/cb/Baie_Glaciaire_Biome.jpg/revision/latest/scale-to-width-down/1200?cb=20210401165848&path-prefix=fr
+.. image:: https://static.wikia.nocookie.net/subnautica/images/f/f4/BelowZeroHeroImage.jpg
+.. image:: https://static.wikia.nocookie.net/subnautica-belowzero/images/c/cb/Baie_Glaciaire_Biome.jpg
 
 
 Auteur
