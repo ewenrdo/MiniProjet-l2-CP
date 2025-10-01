@@ -8,4 +8,4 @@ Cette section présente les pages de manhwas, classées par genres
     :numbered:
     :maxdepth: 2
 
-    Isekai/LaNouvelleCheffeDeClan.rst
+    RetourDansLeTemps/LaNouvelleCheffeDeClan.rst
