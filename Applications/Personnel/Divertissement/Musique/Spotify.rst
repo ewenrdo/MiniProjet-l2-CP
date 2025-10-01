@@ -35,7 +35,7 @@ Android, iOS
 
 Version webibles
 
-.. image:: https://www.google.com/imgres?q=spotify%20photo&imgurl=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F31B2Nyzd8XL.png&imgrefurl=https%3A%2F%2Fwww.amazon.fr%2FSpotify-Music-pour-Fire-TV%2Fdp%2FB00N1XIY5Q&docid=svZjrpWb5m-jrM&tbnid=TFUrLWC5j6aJZM&vet=12ahUKEwiB2oP1v4OQAxUdNfsDHbI7CDoQM3oECBcQAA..i&w=512&h=512&hcb=2&ved=2ahUKEwiB2oP1v4OQAxUdNfsDHbI7CDoQM3oECBcQAA
+.. image:: https://m.media-amazon.com/images/I/31B2Nyzd8XL.png
    :alt: Logo Spotify
    :width: 200px
    :align: center

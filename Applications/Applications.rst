@@ -15,3 +15,6 @@ Applications
    Utilité-Générale/Voyage-Transports/Bustrackr
    Professionel/Productivité/Trello
    
+   Personnel/Divertissement/Musique/Spotify
+
+   
