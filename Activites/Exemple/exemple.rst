@@ -6,7 +6,9 @@
 .. Vous pouvez copier ce fichier, modifier le nom et le contenu pour qu'il serve de base à votre article
 .. S'il vous plaît si vous copier coller ce fichier pour votre article, supprimer TOUT les commentaires qui proviennent d'ici.
 
-.. Le nom de l'activité
+.. Le nom de l'activité et pour éviter toutes erreurs de pipeline,
+.. merci de faire en sorte que les underlines soient au moins aussi longs que le mot au dessus
+
 
 Exemple
 ===========
@@ -14,7 +16,7 @@ Exemple
 Présentation
 ------------
 
-.. Choisissez parmi :
+.. Choisissez parmi ceci si vous avez pas d'idées :
 .. - "Culture & arts"
 .. - "Loisirs & divertissements"
 .. - "Sport & plein air"

@@ -10,5 +10,7 @@ Cette section présente des suggestions d'activités, classées par genre.
    :caption: Contenu:
    :numbered:
    :maxdepth: 2
+   
+   Loisirs-et-Divertissements/ocean-12
 
    Sport-et-plein-air/barques-lac-daumesnil
