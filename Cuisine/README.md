@@ -26,7 +26,7 @@ L’objectif est de partager nos **recettes** préférées, astuces et découver
 
 ## Format de contribution
 
-**IMPORTANT :** ne pas mettre d'émojis !  
+**regarder l'exemple.str sur le projet 
 
 * **Titre de la recette :** Nom de la recette  
 * **Type :** Entrée, Plat, Dessert, Boisson  
