@@ -10,3 +10,4 @@ Cette section présente des suggestions de structures e-sport, classées par ré
    :caption: Contenu:
    :numbered:
    :maxdepth: 2
+  Europe/Karmine-Corp
