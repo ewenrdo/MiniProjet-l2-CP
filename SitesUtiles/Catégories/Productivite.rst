@@ -4,6 +4,7 @@ Productivité
 Table des matières
 -----------------------------------
 `Lucidchart <Lucidchart_>`_
+`Coolors <Coolors_>`_
 `Google Fonts <Google Fonts_>`_
 `Undraw <Undraw_>`_
 
@@ -17,6 +18,18 @@ Lucidchart
 **Compte :** Oui (obligatoire)
 
 **Payant :** Non (mise à niveau payante possible)
+
+
+Coolors
+-----------------------------------
+
+**URL :** https://coolors.co/
+
+**Description :** Coolors est un outil en ligne qui permet de générer, explorer, sauvegarder et exporter facilement des palettes de couleurs.
+
+**Compte :** Non
+
+**Payant :** Non
 
 
 Google Fonts
