@@ -9,4 +9,4 @@ Musiques
    :caption: Contents
 
    Genres/Pop/one_more_time
-   exemple
+   Genres/exemple
