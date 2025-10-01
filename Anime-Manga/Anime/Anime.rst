@@ -6,3 +6,4 @@ Anime
    :caption: Genres:
 
    Romance/Romance
+   Shonen/Shonen
