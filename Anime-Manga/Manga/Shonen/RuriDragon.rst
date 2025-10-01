@@ -48,3 +48,5 @@ Références
 
 .. _Page Wikipédia: https://fr.wikipedia.org/wiki/Ruridragon
 .. _Page de Ruri Dragon sur MangaPlus: https://mangaplus.shueisha.co.jp/titles/700023
+
+Ecrit par Kiu Wai ABEMONTY (venez en MP pour savoir où lire les chapitres pas dispos sur MangaPlus)
