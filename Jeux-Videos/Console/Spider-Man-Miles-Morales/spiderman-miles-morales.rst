@@ -43,7 +43,7 @@ Pour finir, Miles Morales m’a rappelé pourquoi j’aime tant les jeux solo na
 Images
 ------
 
-.. image:: image-miles-morales.jpg
+.. image-miles-morales.jpg
    :alt: Image Spider-Man Miles Morales
 
 Auteur
