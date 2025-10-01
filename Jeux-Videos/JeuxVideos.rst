@@ -18,15 +18,15 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/paper-mario-ttyd
    Console/Spider-Man-Miles-Morales/spiderman-miles-morales
    Console/tetris
-
    Console/heavy-rain
-
    Console/mario-kart
    Console/F1-25/f1-25
    Console/God-Of-War-2005/god-of-war
    Console/forza-motorsport
    Console/Shadow-of-the-Colossus/shadow-of-the-colossus
    Console/detroit-become-human
+   Console/Street-Fighter-2/street-fighter-2
+
 
 
 
