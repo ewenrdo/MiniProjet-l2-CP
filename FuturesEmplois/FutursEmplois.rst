@@ -11,9 +11,3 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    :numbered:
    :maxdepth: 2
 
-
-   IA/  
-
-   Data/  
-
-   Cyber/  
