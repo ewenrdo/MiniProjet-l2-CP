@@ -8,7 +8,7 @@ Applications
    :numbered:
    :maxdepth: 4
 
-   Divertissement/Personnel/Divertissement/LifeStyle/Memorizer
+   Personnel/Divertissement/LifeStyle/Memorizer
    Personnel/Santé/Développement_Personnel/MyFitnessPal
    Personnel/Shopping/Unidays
    Personnel/Shopping/Tymo
