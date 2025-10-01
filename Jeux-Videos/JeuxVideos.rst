@@ -43,3 +43,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/altos-adventure
    Mobile/subway-surfers
    Mobile/block-craft
+   Mobile/GenshinImpact/GenshinImpact.rst
