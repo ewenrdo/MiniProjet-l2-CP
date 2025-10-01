@@ -41,9 +41,13 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Stardew-Valley
    Pc/Subnautica/Subnautica
    Pc/Subnautica/Subnautica-Below-Zero
+   Pc/counter-strike/counter-strike-2
+   Pc/counter-strike/counter-strike-global-offensive
+
 
    Mobile/candy-crush
    Mobile/clash-royale
    Mobile/altos-adventure
    Mobile/subway-surfers
    Mobile/block-craft
+   Mobile/GenshinImpact/GenshinImpact.rst
