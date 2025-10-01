@@ -14,6 +14,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Animes/Mangas](https://moule.informatique.u-paris.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
 - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
 - [Cafés](https://moule.informatique.univ-paris-diderot.fr/hajji/l-2-conduite-projet-mini-projet-guide-cafe)
+- [Cuisine](https://moule.informatique.univ-paris-diderot.fr/bilieserban/cuisine)
 - [Films et Séries](https://moule.informatique.univ-paris-diderot.fr/bouajaj/l-2-conduite-projet-mini-projet-guide-series)
 - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
 - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
@@ -22,6 +23,9 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Restaurants](https://moule.informatique.univ-paris-diderot.fr/naitmoul/l-2-conduite-projet-mini-projet-guide-restaurants)
 - [Sites Utiles](https://gitlab.informatique.univ-paris-diderot.fr/logan/l2-conduite-projet-mini-projet-guide)
 - [Structures E-Sport](https://moule.informatique.univ-paris-diderot.fr/nesi/l-2-conduite-projet-mini-projet-guide-structure-e-sport)
+- [Activites](https://moule.informatique.univ-paris-diderot.fr/vervisch/l-2-conduite-projet-mini-projet-guide-activites/)
+
+>>>>>>> b5d9efe1523884b8520f1d9ad24be6c8f65dcd3e
 
 ## Autres forks pour travailler sur l'organisation globale du projet:
 
