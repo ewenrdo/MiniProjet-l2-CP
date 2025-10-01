@@ -1,5 +1,5 @@
 Séries
-=====
+========
 
 .. toctree::
    :maxdepth: 2

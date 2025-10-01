@@ -1,5 +1,5 @@
 Films
-=====
+======
 
 .. toctree::
    :maxdepth: 2
