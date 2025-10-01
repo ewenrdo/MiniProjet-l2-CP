@@ -4,3 +4,6 @@ Films
 .. toctree::
    :maxdepth: 2
    :caption: Genres:
+
+   Action/fall-guy
+   Horreur/sinners
