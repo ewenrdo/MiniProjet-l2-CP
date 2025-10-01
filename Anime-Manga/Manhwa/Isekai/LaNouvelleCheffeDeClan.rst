@@ -4,14 +4,14 @@ La nouvelle cheffe de clan
 Fiche technique
 ---------------
 
-**Genres :** Isekai, Romance, Adaptation d'un light novel
+**Genres :** Isekai, Romance, Adaptation d'un light novel, Voyage dans le temps
 
 **Dates de publication :**
  - 1er chapitre : 28 février 2021
  - 1er en France : 16 mai 2024
 .. 1er tome en Corée : je n'ai pas pu trouvé la date
 
-**Nombre de chapitre :** 203 (publication hebdomadaire)
+**Nombre de chapitres :** 203 (publication hebdomadaire)
 
 **Auteur :** Kim Roah
 
@@ -21,17 +21,26 @@ Fiche technique
 Firentia est membre de l'une des plus prestigieuses et la plus riche des familles
 de l'empire, les Lombardi. Après la mort de son père et de son grand-père,
 ses cousins la maltraitent et dilapident l'immense héritage. Après avoir renconté
-Carriage-kun, elle retourne dans le passé et jure d'empêcher la chute de
+Carriage-kun, elle retourne dans le passé, jure d'empêcher la chute de
 sa famille, et d'en prendre la tête.
 
 Avis personnel
 --------------
 
-**Note :**
+**Note :** 5/5
 
 **Critique :**
+La trame principale est commune à la plupart des manhwas : le/la protagoniste
+retourne dans le passé et change les choses pour le mieux, grâce à aux informations
+à leur disposition.
+Cependant, Fia a un réel talent quelle utilise ingénieusement, pour entre autres
+se mettre les bonnes personnes dans la poche et développer
+des commerces inexistants pas dans sa vie antérieure.
+De plus, c'est toujours jouissif de voir les méchants s'enfoncer dans un bourbier
+sans nom sans le remarquer.
 
-
+On ne peut malheuresement pas échapper à certains quiproquos parce que bon,
+il y a un tag "Romance".
 
 Références
 ----------
