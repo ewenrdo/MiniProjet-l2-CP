@@ -1,3 +1,5 @@
+:orphan:
+
 Le travail en groupe
 ====================
 
