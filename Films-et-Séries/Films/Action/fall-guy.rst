@@ -1,16 +1,16 @@
-Fall Guy
-========
+The Fall Guy
+============
 
 
 Type : Film
 
-Année : 2025
+Année : 2024
 
-Réalisateur(s) : Nom du réalisateur
+Réalisateur(s) : David Leitch
 
-Genre(s) : Comédie | Action
+Genre(s) : Action | Comédie
 
-Durée : 1h45
+Durée : 2h06
 
 Langue originale : Anglais
 
@@ -18,23 +18,38 @@ Langue originale : Anglais
 Synopsis
 --------
 
-Fall Guy raconte l’histoire d’un cascadeur maladroit qui se retrouve malgré lui 
-dans une série de situations extravagantes lors du tournage d’un film hollywoodien. 
-Entouré de collègues excentriques et d’un réalisateur exigeant, il doit naviguer 
-entre les gaffes et les défis techniques tout en essayant de prouver sa valeur. 
-Le ton est humoristique et rythmé, avec des cascades spectaculaires et des quiproquos hilarants.
-
+Colt Seavers, un cascadeur chevronné, est sollicité pour remplacer un acteur principal disparu sur le tournage d'un film. 
+Il se retrouve plongé dans un complot complexe mêlant célébrités, trahisons et cascades spectaculaires. 
+Avec l'aide de la réalisatrice Jody, son ex-petite amie, Colt navigue entre les dangers du cinéma et une intrigue plus profonde qu'il n'y paraît.
 
 Distribution principale
 -----------------------
 
-John Doe — Fall Guy
-Jane Smith — La réalisatrice
-Mark Brown — Cascadeur collègue
+Ryan Gosling — Colt Seavers
+
+Emily Blunt — Jody
+
+Aaron Taylor-Johnson — Tom Ryder
+
+Teresa Palmer — [Rôle non spécifié]
+
+Hannah Waddingham — [Rôle non spécifié]
+
+Stephanie Hsu — [Rôle non spécifié]
+
+Winston Duke — [Rôle non spécifié]
 
 
 Avis personnel
 --------------
-Un film divertissant qui mélange humour et action avec efficacité. 
-Les cascades sont impressionnantes et les situations comiques fonctionnent très bien. 
-Idéal pour un public qui cherche un film léger et amusant.
+
+Un film divertissant qui mêle habilement action et comédie. 
+Les performances de Ryan Gosling et Emily Blunt apportent une dynamique intéressante, 
+et les cascades sont impressionnantes. 
+Recommandé pour ceux qui apprécient les films d'action avec une touche d'humour.
+
+
+Rédigé par
+----------
+
+Nabil Lahmer
