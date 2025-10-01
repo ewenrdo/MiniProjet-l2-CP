@@ -7,9 +7,10 @@ Table des matières
 
 VirusTotal
 -----------------------------------
+
 **URL :** https://virustotal.com
 
-**Description :** VirusTotal permet d'analyser un fichier avec différents antivirus en même temps
+**Description :** VirusTotal permet d'analyser un fichier avec différents antivirus en même temps.
 
 **Compte :** Oui (facultatif)
 
