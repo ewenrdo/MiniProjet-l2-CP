@@ -33,8 +33,8 @@ Images
 --------
 
 .. image:: https://www.nintendo.com/eu/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_Subnautica_image1600w.jpg
-.. image:: https://static.wikia.nocookie.net/subnautica/images/e/e5/SafeShallowsTrue.png/revision/latest?cb=20190313204711
-.. image:: https://static.wikia.nocookie.net/subnautica/images/7/76/BloodKelpCavesInfoboxTrue.png/revision/latest?cb=20170628173716
+.. image:: https://static.wikia.nocookie.net/subnautica/images/e/e5/SafeShallowsTrue.png
+.. image:: https://static.wikia.nocookie.net/subnautica/images/7/76/BloodKelpCavesInfoboxTrue.png
 
 
 Auteur

@@ -34,8 +34,6 @@ Images
 --------
 
 .. image:: https://static.wikia.nocookie.net/subnautica/images/f/f4/BelowZeroHeroImage.jpg
-.. image:: https://static.wikia.nocookie.net/subnautica-belowzero/images/c/cb/Baie_Glaciaire_Biome.jpg
-
 
 Auteur
 -------
