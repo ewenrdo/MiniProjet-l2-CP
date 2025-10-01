@@ -27,7 +27,7 @@ Contenu
 - Une approche narrative captivante pour les amateurs de true crime.
 
 Pourquoi le lire ?
------------------
+--------------------
 
 - Pour découvrir des histoires criminelles internationales.  
 - Approche documentée et factuelle.  
