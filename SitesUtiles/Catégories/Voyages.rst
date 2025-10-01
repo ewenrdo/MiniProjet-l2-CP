@@ -8,7 +8,7 @@ Table des matières
 `SkyScanner <SkyScanner_>`_
 `EveryTimezone <EveryTimezone_>`_
 `CountryCode <CountryCode_>`_
-`PassportIndex <PassportIndex_>`_
+`PassportIndex <Passport Index_>`_
 
 SeatGuru
 -----------------------------------
@@ -75,5 +75,3 @@ Passport Index
 **Compte :** Non
 
 **Payant :** Non
-
-
