@@ -22,7 +22,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/as-long-as-the-lemon-trees-grow
    Roman/camus-etranger
    Roman/gaude-soleil-scorta
-   Roman/hunger-games
+   Roman/Hunger-games
    Roman/le-chant-d-achille
    Roman/letellier-anomalie
    Romance/je-te-retrouverai
