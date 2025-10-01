@@ -9,7 +9,7 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
 
 .. toctree::
    :maxdepth: 2
-   :caption: Contents:
+   :caption: Contents
 
    preface
    Anime-Manga/Anime-Manga
