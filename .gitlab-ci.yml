@@ -3,7 +3,6 @@ image: sphinxdoc/sphinx-latexpdf
 test:
   stage: test
   script:
-  - pip install sphinx
   - sphinx-build -W -b html . public
     
 compile_pdf:
