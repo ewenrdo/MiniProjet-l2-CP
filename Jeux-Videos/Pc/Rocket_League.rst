@@ -1,7 +1,7 @@
 Rocket League
 ===========
 
-Petite présentation
+Présentation
 -------------------
 
 **Créateur/Studio :** Psyonix
