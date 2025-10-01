@@ -11,4 +11,4 @@ Cette section présente des suggestions d'activités, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   README.rst
+   README
