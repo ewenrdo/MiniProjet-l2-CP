@@ -38,11 +38,14 @@ Cependant, Fia a quand même un réel talent quelle utilise ingénieusement,
 pour entre autres se mettre les bonnes personnes dans la poche et développer
 des business n'existant pas dans sa vie antérieure.
 
-De plus, elle a une belle borchette d'ennemis etça fait toujours du bien
+De plus, elle a une belle borchette d'ennemis et ça fait toujours du bien
 de les voir s'enfoncer dans un bourbier sans nom sans le remarquer.
 
 On ne peut malheuresement pas échapper à certains quiproquos parce que bon,
 il y a un tag "Romance".
+
+
+ note : Je suis un peu faché avec la traduction française du titre et de certains noms.
 
 **Public conseillé :** Les gens qui n'ont rien contre les power couple.
 
