@@ -1,6 +1,6 @@
 .. _activites_main:
 
-Activités
+Activites
 ===========
 
 Cette section présente des suggestions d'activités, classées par genre.
