@@ -11,9 +11,9 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    :numbered:
    :maxdepth: 2
 
-   IA/développeur-ia
 
-   Data/data-engineer
-   Data/data-scientist
+   IA/  
 
-   Cyber/ingénieur-sécurité
+   Data/  
+
+   Cyber/  
