@@ -44,10 +44,3 @@ Note moyenne (Stores)
 Appareils & systèmes compatibles
 --------------------------------
 - Android, iOS   
-
-Images
-------
-.. image:: https://play-lh.googleusercontent.com/E7UjXzI5r0vCadAa2xYH1EedN9lFh9AgnqPyju6qcpgNzGTHPrNcXTd-T_AvcEyLOA=w240-h480-rw
-   :alt: Icône de l'application
-   :width: 150px
-   :align: right
