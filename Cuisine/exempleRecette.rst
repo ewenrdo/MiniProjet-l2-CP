@@ -1,13 +1,15 @@
-Titre De La Recette
+Titre de la recette 
 ===================
 
-**Auteur**: nom prénom
+
+
+**Auteur**: Nom Prénom
 **Temps de préparation :** XX min
 **Temps de cuisson :** XX min
 **Difficulté :** Facile / Moyen / Difficile
 **Pour :** X personnes
 
-----
+
 
 Ingrédients
 -----------
@@ -15,7 +17,7 @@ Ingrédients
 - Les différents ingrédients
 - Bien séparés par des tirets
 
-----
+
 
 Préparation
 -----------
@@ -25,14 +27,14 @@ Préparation
 3. Couper
 4. Etc...
 
-----
+
 
 Astuces (facultatif)
 --------------------
 
 - Conseil personnel pour améliorer la recette
 
-----
+
 
 Références
 ----------
