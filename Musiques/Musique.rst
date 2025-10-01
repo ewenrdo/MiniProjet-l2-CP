@@ -1,4 +1,4 @@
-.. _Musique_main:
+.. _Musiques_main:
 
 Musiques
 ====================
