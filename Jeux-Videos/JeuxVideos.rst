@@ -43,6 +43,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/counter-strike/counter-strike-2
    Pc/counter-strike/counter-strike-global-offensive
    Pc/roblox
+   Pc/Rocket-League
 
 
    Mobile/candy-crush
