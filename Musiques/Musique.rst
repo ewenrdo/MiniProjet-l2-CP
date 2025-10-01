@@ -8,4 +8,4 @@ Musiques
    :maxdepth: 2
    :caption: Contents
 
-Musique/Genres/Pop/one_more_time
+Musiques/Genres/Pop/one_more_time
