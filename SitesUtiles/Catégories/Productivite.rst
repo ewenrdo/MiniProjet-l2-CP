@@ -15,3 +15,15 @@ Lucid
 **Compte :** Oui (obligatoire)
 
 **Payant :** Non (mise à niveau payante possible)
+
+
+Google Fonts
+-----------------------------------
+
+**URL :** https://fonts.google.com/
+
+**Description :** Google Fonts est une très grande bibliothèque de polices libres d'usage.
+
+**Compte :** Non
+
+**Payant :** Non
