@@ -26,6 +26,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/God-Of-War-2005/god-of-war
    Console/forza-motorsport
    Console/Shadow-of-the-Colossus/shadow-of-the-colossus
+   Console/Subnautica/Subnautica
+   Console/Subnautica/Subnautica-Below-Zero
 
 
    Pc/hollow-knight
@@ -37,6 +39,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/geometry-dash
    Pc/Dead-by-Daylight/dead-by-daylight.rst
    Pc/Stardew-Valley
+   Pc/Subnautica/Subnautica
+   Pc/Subnautica/Subnautica-Below-Zero
 
    Mobile/candy-crush
    Mobile/clash-royale
