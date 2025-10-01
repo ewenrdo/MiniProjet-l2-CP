@@ -1,4 +1,5 @@
-Méthode Feynman
+Feynman
+=======
 
 Principe :
 
