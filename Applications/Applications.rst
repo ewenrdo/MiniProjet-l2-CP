@@ -8,11 +8,12 @@ Applications
    :numbered:
    :maxdepth: 4
 
-   Divertissement/Memorizer
-   Personnel/Santé/Développement_Personnel/myfitnesspal
+   Divertissement/Personnel/Divertissement/LifeStyle/Memorizer
+   Personnel/Santé/Développement_Personnel/MyFitnessPal
    Personnel/Shopping/Unidays
    Personnel/Shopping/Tymo
-   Utilité-Générale/Voyage-Transports/Bustrackr
+   Personnel/Voyage-Transport/Bustrackr
    Professionel/Productivité/Trello
    Personnel/Divertissement/Musique/Spotify
-   Personnel/Divertissement/Plateforme_Streaming/netflix   
+   Personnel/Divertissement/Plateforme_Streaming/Netflix  
+   Personnel/Santé/Alimentation/Yuka 
