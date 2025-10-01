@@ -10,5 +10,3 @@ Cette section présente des suggestions d'activités, classées par genre.
    :caption: Contenu:
    :numbered:
    :maxdepth: 2
-
-   README
