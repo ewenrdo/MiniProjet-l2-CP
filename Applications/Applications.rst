@@ -8,5 +8,9 @@ Applications
    :numbered:
    :maxdepth: 3
 
+   Divertissement/Memorizer
    Personnel/Santé/Développement_Personnel/myfitnesspal
+   Personnel/Shopping/Unidays
+   Personnel/Shopping/Tymo
    Utilité-Générale/Voyage-Transports/Bustrackr
+   
