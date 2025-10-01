@@ -44,3 +44,9 @@ Un film audacieux et captivant qui fusionne habilement plusieurs genres.
 Les performances de Michael B. Jordan dans ses rôles jumeaux sont impressionnantes, 
 et la direction artistique de Ryan Coogler crée une atmosphère immersive. 
 Recommandé pour les amateurs de récits sombres et émotionnellement intenses.
+
+
+Proposé par 
+-----------
+
+Nabil Lahmer
