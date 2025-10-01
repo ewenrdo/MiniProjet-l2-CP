@@ -8,3 +8,6 @@ Bienvenue dans la section Anime et Manga !
    :caption: Catégories:
 
    Anime/Anime
+
+
+   Manga/Manga.rst
