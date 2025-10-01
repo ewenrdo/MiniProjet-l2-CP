@@ -9,3 +9,6 @@ Musiques
    :caption: Contents
 
    Genres/Pop/one_more_time
+   Genres/MusiqueAlgerienne/Kabyle/kabyle
+   Genres/MusiqueAlgerienne/Rai/rai
+
