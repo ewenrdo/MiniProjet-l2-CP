@@ -55,3 +55,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/block-craft
    Mobile/GenshinImpact/GenshinImpact.rst
    Mobile/afk-arena
+   Mobile/brawl-stars
