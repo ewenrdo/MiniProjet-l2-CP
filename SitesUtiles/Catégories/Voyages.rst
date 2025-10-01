@@ -8,6 +8,7 @@ Table des matières
 `SkyScanner <SkyScanner_>`_
 `EveryTimezone <EveryTimezone_>`_
 `CountryCode <CountryCode_>`_
+`PassportIndex <PassportIndex_>`_
 
 SeatGuru
 -----------------------------------
@@ -59,6 +60,17 @@ CountryCode
 **URL :** https://countrycode.org
 
 **Description :** CountryCode est un site web qui fournit des informations sur les codes de pays internationaux, y compris les codes téléphoniques, les codes ISO et les extensions de domaine internet.
+
+**Compte :** Non
+
+**Payant :** Non
+
+Passport Index
+-----------------------------------
+
+**URL :** https://www.passportindex.org
+
+**Description :** Passport Index est un site web qui classe les passeports du monde entier en fonction de leur puissance, c'est-à-dire le nombre de pays que leurs détenteurs peuvent visiter sans visa ou avec un visa à l'arrivée.
 
 **Compte :** Non
 
