@@ -13,7 +13,8 @@ Cette section présente des suggestions de livres, classées par genre.
 
    Exemple/exemple
    Drame/gaude-soleil-scorta
-   Drame/les-miserables   
+   Drame/les-miserables
+   Dystopie/farenheit-451
    Fantaisie/harry-potter-1
    Fantaisie/le-seigneur-des-anneaux
    Philosophie/dowek-prejuges
@@ -25,7 +26,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/camus-etranger
    Roman/crime-et-chatiment
    Roman/gaude-soleil-scorta
-   Roman/hunger-games
+   Roman/Hunger-games
    Roman/le-chant-d-achille
    Roman/letellier-anomalie
    Roman/frigiel-et-fluffy
@@ -39,3 +40,4 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/douze-hommes-en-colere
    Spiritualité/confident_woman
    TrueCrime/tremblez_crimes_froid
+
