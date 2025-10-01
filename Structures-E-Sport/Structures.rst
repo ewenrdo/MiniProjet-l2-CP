@@ -11,4 +11,4 @@ Chaque structure est accompagné d'une brève description.
    :numbered:
    :maxdepth: 2
    
-   Europe/KARMINE-CORP
+   Europe/karmine-corp
