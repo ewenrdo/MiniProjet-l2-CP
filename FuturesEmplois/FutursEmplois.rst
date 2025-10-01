@@ -10,4 +10,9 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    :caption: Contenu:
    :numbered:
    :maxdepth: 2
-
+   
+   exemple
+   IA/développeur-ia
+   Data/data-engineer
+   Data/data-scientist
+   Cyber/ingénieur-en-cybersécurité
