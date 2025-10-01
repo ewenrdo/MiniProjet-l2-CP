@@ -3,7 +3,7 @@
 3. Outils numériques utiles
 ===========================
 
-📝 Prise de notes
+Prise de notes
 -----------------
 
 - **Notion**
@@ -18,7 +18,7 @@
   - Graphe visuel pour voir les relations entre notions étudiées.
   - Léger et personnalisable avec de nombreux plugins.
 
-✅ Gestion des tâches et organisation
+Gestion des tâches et organisation
 ----------------------------------------
 
 - **Trello**
@@ -33,7 +33,7 @@
   - Idéal pour gérer le quotidien (devoirs, rendez-vous, révisions).
   - Interface simple et rapide.
 
-🌐 Extensions et outils pour gagner du temps en ligne
+ Extensions et outils pour gagner du temps en ligne
 -----------------------------------------------------
 
 - **Forest** / **StayFocusd** : bloquent les sites distrayants pour rester concentré.
