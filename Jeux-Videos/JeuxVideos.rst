@@ -11,8 +11,37 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    :numbered:
    :maxdepth: 2
 
+   Exemple/exemple
+
+   Console/expedition-33
+   Console/Resident-Evil-Village/resident-evil-village
+   Console/paper-mario-ttyd
+   Console/Spider-Man-Miles-Morales/spiderman-miles-morales
+   Console/tetris
+
+   Console/heavy-rain
+
+   Console/mario-kart
+   Console/F1-25/f1-25
+   Console/God-Of-War-2005/god-of-war
+   Console/forza-motorsport
+   Console/Shadow-of-the-Colossus/shadow-of-the-colossus
+
+
    Pc/hollow-knight
-   Pc/the-finals
    Pc/Minecraft/minecraft
-   Pc/counter-strike/counter-Strike-2.rst 
-   Pc/counter-strike/counter-strike-global-offensive.rst
+   Pc/the-finals
+   Pc/doom-eternal
+   Pc/Elden-Ring/elden-ring
+   Pc/league-of-legends
+   Pc/geometry-dash
+   Pc/Dead-by-Daylight/dead-by-daylight.rst
+   Pc/Stardew-Valley
+   Pc/counter-strike/counter-strike-2
+   Pc/counter-strike/counter-strike-global-offensive
+
+   Mobile/candy-crush
+   Mobile/clash-royale
+   Mobile/altos-adventure
+   Mobile/subway-surfers
+   Mobile/block-craft

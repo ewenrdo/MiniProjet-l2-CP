@@ -1,4 +1,4 @@
-.. Supprimer ce ':orphan:' dans votre article
+.. Supprimer ce :orphan: dans votre article
 
 :orphan:
 
@@ -75,11 +75,8 @@ Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapi
 Images
 ------
 
-#.. image:: https://jeu.exemple.com/image1.png
-   :alt: Exemple image 1
-   :width: 300px
-   :align: right
-
+..  https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg
+   :alt: Exemple image
 
 .. Fin de la section facultative
 
