@@ -1,5 +1,3 @@
-
-
 3. Outils numériques utiles
 ===========================
 
@@ -12,13 +10,11 @@ Prise de notes
   - Idéal pour centraliser cours, révisions et projets.
   - Fonctionne en ligne et en collaboration (pratique pour les travaux de groupe).
 
-
 - **Obsidian**
   - Application locale (fonctionne hors ligne) basée sur des fichiers Markdown.
   - Permet de créer des notes interconnectées → utile pour relier des concepts.
   - Graphe visuel pour voir les relations entre notions étudiées.
   - Léger et personnalisable avec de nombreux plugins.
-  
 
 Gestion des tâches et organisation
 ----------------------------------------
@@ -35,7 +31,7 @@ Gestion des tâches et organisation
   - Idéal pour gérer le quotidien (devoirs, rendez-vous, révisions).
   - Interface simple et rapide.
 
- Extensions et outils pour gagner du temps en ligne
+Extensions et outils pour gagner du temps en ligne
 -----------------------------------------------------
 
 - **Forest** / **StayFocusd** : bloquent les sites distrayants pour rester concentré.
@@ -54,3 +50,4 @@ Avec ces outils, tu peux :
 - Suivre projets et emploi du temps (**Trello, Todoist**).
 - Optimiser temps et concentration (**extensions**).
 - Gérer bibliographie et lectures (**Zotero, Readwise, Pocket**).
+
