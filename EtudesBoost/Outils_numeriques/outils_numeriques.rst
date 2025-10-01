@@ -1,4 +1,4 @@
-3. Outils numériques utiles
+Outils numériques utiles
 ===========================
 
 Prise de notes

@@ -1,4 +1,3 @@
-
 Le travail en groupe
 ====================
 
