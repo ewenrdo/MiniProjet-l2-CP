@@ -1,4 +1,4 @@
-.. _activites_main:
+.. _activites_index:
 
 Activités
 ===========
