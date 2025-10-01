@@ -7,3 +7,5 @@ Cette section présente les pages de manhwas, classées par genres
     :caption: Contenu
     :numbered:
     :maxdepth: 2
+
+    Isekai/LaNouvelleCheffeDeClan.rst
