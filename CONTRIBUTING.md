@@ -6,9 +6,7 @@ Avant de commencer, veuillez lire attentivement les consignes ci-dessous et cons
 ## Table des matières
 - [Types de contributions](#types-de-contributions)
 - [Comment contribuer ?](#comment-contribuer)
-  - [Fork et Merge Request](#fork-et-merge-request)
-  - [Choix du dépôt](#choix-du-dépôt)
-- [Règles d'écriture et de format](#règles-décriture-et-de-format)
+- [Rédaction](#rédaction)
 - [Contraintes techniques](#contraintes-techniques)
 - [Droits d'auteur et copyright](#droits-dauteur-et-copyright)
 - [Processus de relecture et validation](#processus-de-relecture-et-validation)
@@ -22,7 +20,6 @@ Nous encourageons tous types de contributions, notamment :
 - Relectures de *Merge Requests*
 - Critiques et analyses
 - Ajouts d'images libres de droits
-- ...
 
 
 ## Comment contribuer ?
@@ -30,10 +27,12 @@ Nous encourageons tous types de contributions, notamment :
 ### Fork et Merge Request
 
 **Important**  
- > Consultez la [liste des forks](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads)  disponible dans la documentation du projet pour identifier le dépôt correspondant à votre contribution (ex : critiques, code, documentation).
+ > Consultez la [liste des forks](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads)  disponible dans la documentation du projet pour identifier le dépôt correspondant à votre contribution (ex : Films, Musiques, ...).
 
 
 1. Forkez **le dépôt concerné par la thème** à propos duquel vous voulez contribuer sur GitLab via le bouton `Créer une bifurcation`.
+
+2. Créer un ticket pour proposer votre suggestion, ou traitez un ticket existant.
 
 2. Clonez votre fork en local :
 
@@ -46,16 +45,18 @@ Nous encourageons tous types de contributions, notamment :
    ```bash
    git checkout -b nom-de-votre-contribution
    ```
+
 4. Après avoir apporté vos modifications, commitez-les avec un message clair et poussez votre branche sur votre fork.
 
-5. Ouvrez une **Merge Request** vers la branche `main` du dépôt principal ou du [fork approprié] (consultez la [liste des forks officiels](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads) pour identifier la référence) depuis la section `Requêtes de fusion`.
+5. Ouvrez une **Merge Request** vers la branche `main` du fork approprié (consultez la [liste des forks officiels](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads) pour identifier la référence) depuis la section `Requêtes de fusion`.
 
 
 ## Rédaction
 
-Avant décrire vos critiques, merci de vous référer [aux règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads).
+Avant d'écrire vos critiques et articles, merci de vous référer [aux règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads).
 
 - **Syntaxe** : Respectez la syntaxe [Markdown](https://docs.github.com/fr/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) et les conventions [Sphinx](https://www.sphinx-doc.org/fr/master/usage/restructuredtext/index.html) pour la documentation.
+
 - **Vérification** : Générez la documentation localement pour vérifier le rendu avant soumission :
 
   ```bash
@@ -64,8 +65,9 @@ Avant décrire vos critiques, merci de vous référer [aux règles de contributi
    ou
 
    ```bash
-   sphinx-build -b html source build/html
+   sphinx-build -b html . build/html
    ```
+Votre contribution ne doit pas produire d'erreur ni de Warning.
 
 > **NB**  
 > Pour générer la documentation à l'aide de sphinx vous aurez impérativement besoin du paquet python `sphinx` !
@@ -75,13 +77,7 @@ Avant décrire vos critiques, merci de vous référer [aux règles de contributi
    sudo apt install python3-sphinx make
    ```
 
-Après avoir généré la documentation localement, vous pouvez vous rendre dans le dossier `_build/html` et lancer la commande suivante :
-
-   ```bash
-   python -m http.server
-   ```
-
-Maintenant, rendez vous à [localhost:8000](http://localhost:8000) ou ouvrez le fichier html sur votre navigateur pour voir le rendu de la documentation.
+Après avoir généré la documentation localement, vous pouvez vous rendre dans le dossier `_build/html` et ouvrir le fichier `index.html`.
 
 ## Droits d'auteur et copyright
 
@@ -104,11 +100,12 @@ Pour garantir la qualité et la cohérence des contributions, chaque **Merge Req
 
    Une MR ne peut être fusionnée que si :
    - Tous les relecteurs ont approuvé la MR.
-   - Les modifications respectent les **contraintes techniques** et les **standards du projet**.
+   - La MR passe les tests d'intégration (ne produit ni erreur ni warning).
+   - Les    difications respectent les **contraintes techniques** et les **standards du projet**.
    - Les éventuels **commentaires ou demandes de modification** ont été pris en compte et corrigés.
 
 3. **Fusion (merge)**
-    - Une fois approuvée, la MR peut être fusionnée dans la branche `main` du dépôt principal ou du fork approprié.
+    - Une fois approuvée, la MR peut être fusionnée dans la branche `main` du fork approprié.
     - La personne qui fusionne la MR doit vérifier que **tous les tests ou vérifications locales passent** avant de finaliser le merge.
 
 4. **Délais de relecture**
@@ -130,4 +127,8 @@ Commentaires  Merge dans main
 
 ## J'ai une question
 
-[**à compléter**]
+Si vous avez une question, vérifiez d’abord que la réponse ne se trouve pas dans le [README.md](/README.md) la documentation du projet ou dans un ticket.
+
+Si vous n'avez pas de réponse à votre question, ouvrez un ticket sur le dépôt ou fork concerné en décrivant clairement votre problème ou demande.
+
+N’hésitez pas à participer aux discussions pour clarifier ou enrichir les réponses.

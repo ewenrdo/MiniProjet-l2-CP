@@ -11,15 +11,32 @@ Cette section présente des suggestions de livres, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Romance/LaFemmeDeMénage
-   Roman/1984-orwell
-   Roman/aslongasthelemontreesgrow-katouh-zoulfa
-   Roman/camus-etranger
-   Roman/gaude-soleil-scorta
-   Roman/Hunger-games
-   Roman/letellier-anomalie
+   Exemple/exemple
+   Drame/gaude-soleil-scorta
+   Drame/les-miserables
+   Dystopie/farenheit-451
+   Fantaisie/harry-potter-1
+   Fantaisie/le-seigneur-des-anneaux
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
-   Drame/gaude-soleil-scorta
-   Science-fiction/letellier-anomalie
-   Science-fiction/1984-orwell
+   Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
+   Policier/le-crime-de-l-orient-express
+   Roman/1984-orwell
+   Roman/as-long-as-the-lemon-trees-grow
+   Roman/camus-etranger
+   Roman/crime-et-chatiment
+   Roman/gaude-soleil-scorta
+   Roman/Hunger-games
+   Roman/le-chant-d-achille
+   Roman/letellier-anomalie
+   Roman/frigiel-et-fluffy
+   Romance/je-te-retrouverai
+   Romance/la-femme-de-menage
+   Romance/Valentina
+   Science-fiction/damasio-la-horde-du-contrevent
+   Théâtre/antigone
+   Théâtre/incendies
+   Théâtre/un-chapeau-de-paille-d-italie
+   Théâtre/douze-hommes-en-colere
+   Spiritualité/confident_woman
+   Spiritualité/Le-pouvoir-du-moment-présent
