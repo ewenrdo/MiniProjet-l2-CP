@@ -17,7 +17,7 @@
   - Léger et personnalisable avec de nombreux plugins.
 
 ✅ Gestion des tâches et organisation
-------------------------------------
+----------------------------------------
 
 - **Trello**
   - Basé sur la méthode Kanban (colonnes et cartes).
