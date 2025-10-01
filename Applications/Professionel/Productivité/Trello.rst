@@ -3,7 +3,7 @@ Trello
 
 Éditeur
 -------
-Sirius Lemaitre
+Atlassian
 
 Date de sortie
 --------------
