@@ -39,6 +39,6 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/un-chapeau-de-paille-d-italie
    Théâtre/douze-hommes-en-colere
    Spiritualité/confident_woman
-   TrueCrime/tremblez_crimes_froid
+   TrueCrime/tremblez-crimes-froid
    Spiritualité/Le-pouvoir-du-moment-présent
 
