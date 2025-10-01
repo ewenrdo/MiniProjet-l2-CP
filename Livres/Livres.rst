@@ -25,7 +25,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/camus-etranger
    Roman/crime-et-chatiment
    Roman/gaude-soleil-scorta
-   Roman/hunger-games
+   Roman/Hunger-games
    Roman/le-chant-d-achille
    Roman/letellier-anomalie
    Roman/frigiel-et-fluffy
