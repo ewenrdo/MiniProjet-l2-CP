@@ -8,5 +8,5 @@ EtudesBoost
    Outils_numeriques/outils_numeriques
    travail_en_groupe/travail_en_groupe
    Ressources_Externes/sites_plateformes
-   
-   
+   Méthodes_de_révision/Flashcards
+   Méthodes_de_révision/Feynman
