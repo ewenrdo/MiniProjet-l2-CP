@@ -14,3 +14,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/hollow-knight
    Pc/the-finals
    Pc/Minecraft/minecraft
+   Pc/counter-strike/
