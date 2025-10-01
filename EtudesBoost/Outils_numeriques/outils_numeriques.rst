@@ -13,7 +13,6 @@ Prise de notes
   - Fonctionne en ligne et en collaboration (pratique pour les travaux de groupe).
 
 
-
 - **Obsidian**
   - Application locale (fonctionne hors ligne) basée sur des fichiers Markdown.
   - Permet de créer des notes interconnectées → utile pour relier des concepts.
