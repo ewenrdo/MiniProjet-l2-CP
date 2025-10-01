@@ -3,6 +3,7 @@
 .. S'il vous plaît si vous copier coller ce fichier pour votre article, supprimer TOUT les commentaires qui proviennent d'ici.
 
 .. Le nom du livre
+:orphan:
 
 Titre
 ===========
