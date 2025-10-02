@@ -5,6 +5,7 @@
    3D/Thingiverse
 
    IA/Mistral_AI.rst
+   IA/ChatGPT.rst
 
    Productivité/Coloors
    Productivité/Google-fonts
