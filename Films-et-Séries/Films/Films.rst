@@ -12,3 +12,4 @@ Films
    Aventure/EnolaHolmes  
    Thriller/american-psycho
    Biopic/the-social-network
+   Comédie/Beetlejuice

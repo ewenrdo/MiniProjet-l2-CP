@@ -1,4 +1,4 @@
-Titre : 3 Body Problem    
+3 Body Problem    
 ============================
 Type : Série    
 Année : 2024 (première diffusion)   
