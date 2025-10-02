@@ -65,8 +65,7 @@ Images
 
 #.. image:: https://activite.exemple.com/image1.png
    :alt: Exemple image 1
-   :width: 300px
-   :align: right
+   :align: center
 
 
 .. Fin de la section facultative
