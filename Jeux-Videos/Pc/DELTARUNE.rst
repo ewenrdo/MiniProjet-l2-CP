@@ -42,7 +42,9 @@ Malgré le fait que DELTARUNE soit d'apparence un RPG classique avec un héros, 
 Images
 ------
 
-https://deltarune.com/assets/images/cheatsheet/gainMercy_en.png
+.. image:: https://deltarune.com/assets/images/cheatsheet/gainMercy_en.png
+   :alt: Image DELTARUNE
+   :align: center
 
 Auteur
 ------
