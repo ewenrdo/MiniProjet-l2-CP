@@ -51,3 +51,4 @@
    Voyages/Skyscanner
 
    Cosmétique/Fragrantica
+   Cosmétique/Marionnaud
