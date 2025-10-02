@@ -7,3 +7,4 @@ Musées & Expos
 
    Expos/template.rst
    Musees/template.rst
+   Musees/musee-de-l-orangerie.rst
