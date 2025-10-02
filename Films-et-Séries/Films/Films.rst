@@ -12,4 +12,5 @@ Films
    Aventure/EnolaHolmes  
    Thriller/american-psycho
    Thriller/five-nights-at-freddy
+   Biopic/the-social-network
    Comédie/Beetlejuice
