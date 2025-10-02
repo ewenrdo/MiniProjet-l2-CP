@@ -10,6 +10,8 @@ EtudesBoost
    Ressources_Externes/sites_plateformes
    Méthodes_de_révision/Flashcards
    Méthodes_de_révision/Feynman
+   Chaines_Youtube/informatique
+   Chaines_Youtube/maths
    Conseils/conseils_etudiants
    Méthodes_de_révision/Pomodoro
    Motivation/Motivation
