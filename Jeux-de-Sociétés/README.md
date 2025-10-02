@@ -34,3 +34,19 @@ Ce projet a pour objectif de recenser vos jeux de sociétés préférés, qu'ils
 
 
 **Signé :** Votre prénom/nom
+
+
+## Organisation des fichiers .rst  
+
+Attention : Respectez impérativement ces règles d’organisation pour éviter les erreurs et incohérences dans le projet.
+
+Chaque jeu doit avoir son propre fichier .rst avec une analyse et présentation détaillée
+
+Lorsqu'une nouvelle contribution est ajoutée, respectez les règles suivantes :
+
+### Si vous ajoutez un jeu dans une catégorie existante
+Placez votre fiche dans le fichier `.rst` correspondant à cette catégorie.
+
+### Si vous créez une nouvelle catégorie
+Créez un fichier `.rst` avec le nom de la nouvelle catégorie.  
+
