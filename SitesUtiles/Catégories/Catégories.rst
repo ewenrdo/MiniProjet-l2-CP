@@ -18,7 +18,6 @@
    Informatique/TechCrunch
    Informatique/Stackoverflow
    Informatique/W3Schools
-   Informatique/MDN Web Docs
    Informatique/Redhat
    Informatique/MDN_WebDocs
 
