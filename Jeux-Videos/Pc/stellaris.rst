@@ -42,3 +42,6 @@ Rédigé par LI Victor
 
 Références
 ----------
+
+- Site officiel -> https://www.paradoxinteractive.com/games/stellaris/about
+- Page du jeu sur Steam -> https://store.steampowered.com/app/281990/Stellaris/
