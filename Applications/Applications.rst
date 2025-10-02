@@ -6,7 +6,14 @@ Applications
 .. toctree::
    :caption: Contenu:
    :numbered:
-   :maxdepth: 3
+   :maxdepth: 4
 
-   Personnel/Santé/Développement_Personnel/myfitnesspal
-   Utilité-Générale/Voyage-Transports/Bustrackr
+   Personnel/Divertissement/LifeStyle/Memorizer
+   Personnel/Santé/Développement_Personnel/MyFitnessPal
+   Personnel/Shopping/Unidays
+   Personnel/Shopping/Tymo
+   Personnel/Voyage-Transport/Bustrackr
+   Professionel/Productivité/Trello
+   Personnel/Divertissement/Musique/Spotify
+   Personnel/Divertissement/Plateforme_Streaming/Netflix  
+   Personnel/Santé/Alimentation/Yuka 
