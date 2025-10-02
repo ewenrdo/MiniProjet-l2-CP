@@ -34,7 +34,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Elden-Ring/elden-ring
    Pc/league-of-legends
    Pc/geometry-dash
-   Pc/valorant
+   Pc/Valorant/valorant
    Pc/Dead-by-Daylight/dead-by-daylight.rst
    Pc/Stardew-Valley
    Pc/Subnautica/Subnautica
