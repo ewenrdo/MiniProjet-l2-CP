@@ -4,6 +4,8 @@
    3D/Makercase
    3D/Thingiverse
 
+   IA/Mistral_AI.rst
+
    Productivité/Coloors
    Productivité/Google-fonts
    Productivité/Lucidchart
