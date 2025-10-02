@@ -10,3 +10,4 @@ EtudesBoost
    Ressources_Externes/sites_plateformes
    Méthodes_de_révision/Flashcards
    Méthodes_de_révision/Feynman
+   Conseils/conseils_etudiants
