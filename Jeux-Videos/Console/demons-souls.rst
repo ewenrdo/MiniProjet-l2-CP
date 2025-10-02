@@ -46,10 +46,6 @@ Images
    :alt: Screenshot du jeu demon's souls
    :align: center
 
-.. image:: https://www.psu.com/wp/wp-content/uploads/2020/10/demons-souls-remake-ps5-wallpapers-09.jpg
-   :alt: Screenshot du jeu demon's souls
-   :align: center
-
 Auteur
 ------
 
