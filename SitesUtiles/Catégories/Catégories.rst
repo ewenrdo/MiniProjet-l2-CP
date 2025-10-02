@@ -52,3 +52,4 @@
 
    Cosmétique/Fragrantica
    Cosmétique/Marionnaud
+   Cosmétique/Notino
