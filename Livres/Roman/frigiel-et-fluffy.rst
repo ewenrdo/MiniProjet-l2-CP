@@ -1,6 +1,6 @@
 
 Frigiel et Fluffy
-===========
+=================
 
 Présentation
 ------------
