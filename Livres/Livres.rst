@@ -34,6 +34,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Romance/la-femme-de-menage
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
+   Science-fiction/dune
    Théâtre/antigone
    Théâtre/incendies
    Théâtre/un-chapeau-de-paille-d-italie
