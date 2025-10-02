@@ -10,7 +10,3 @@ Cette section présente des suggestions de cafés, classés par genre.
     :caption: Contenu:
     :numbered:
     :maxdepth: 2
-
-    ## 2DAtelier
-    ## Bingsutt
-    ## etc..
