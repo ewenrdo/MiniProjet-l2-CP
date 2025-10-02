@@ -18,3 +18,4 @@ Applications
    Personnel/Divertissement/Plateforme_Streaming/Netflix  
    Personnel/Santé/Alimentation/Yuka 
    Personnel/Finance/Revolut
+   Professionel/Communication/Discord
