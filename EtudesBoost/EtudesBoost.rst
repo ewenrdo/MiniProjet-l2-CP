@@ -12,3 +12,4 @@ EtudesBoost
    Méthodes_de_révision/Feynman
    Conseils/conseils_etudiants
    Méthodes_de_révision/Pomodoro
+   Motivation/Motivation
