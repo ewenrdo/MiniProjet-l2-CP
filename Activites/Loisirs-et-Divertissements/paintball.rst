@@ -12,11 +12,17 @@ Présentation
 
 **Horaires d'ouverture :**
 - Lundi : sur réservation
+
 - Mardi : sur réservation
+
 - Mercredi : sur réservation
+
 - Jeudi : sur réservation
+
 - Vendredi : 10h – 20h
+
 - Samedi : 9h – 20h
+
 - Dimanche : 9h – 20h  
 
 **Accès / transport :** Bus ligne 259, arrêt Jaurès, puis marche jusqu’au petit pont vers l’Île de la Loge  
