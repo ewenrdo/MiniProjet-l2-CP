@@ -7,7 +7,7 @@
    Productivité/Coolors
    Productivité/GoogleFonts
    Productivité/Lucidchart
-   Productivité/UI-colors
+   Productivité/UIColors
    Productivité/Undraw
 
    Sécurite-Informatique/Bitwarden
