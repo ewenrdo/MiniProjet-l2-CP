@@ -4,7 +4,7 @@
    3D/Makercase
    3D/Thingiverse
 
-   Productivité/Coloors
+   Productivité/Coolors
    Productivité/Google-fonts
    Productivité/Lucidchart
    Productivité/UI-colors
