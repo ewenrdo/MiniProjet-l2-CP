@@ -11,9 +11,9 @@ Cette section présente des suggestions d'activités, classées par genre.
    :numbered:
    :maxdepth: 2
    
+   Culture-et-Arts/orangerie
+   Culture-et-Arts/ugc-cine-bercy
+
    Loisirs-et-Divertissements/ocean-12
 
    Sport-et-plein-air/barques-lac-daumesnil
-   
-   Culture-et-Arts/Orangerie
-   Culture-et-Arts/ugc-cine-bercy
