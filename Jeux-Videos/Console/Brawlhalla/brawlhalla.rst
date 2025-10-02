@@ -1,5 +1,5 @@
-Brawlhallah
-===========
+Brawlhalla
+==========
 
 Présentation
 ------------
@@ -42,10 +42,8 @@ Un super jeu
 Images
 ------
 
-.. image:: https://upload.wikimedia.org/wikipedia/fr/5/51/Super_Mario_Kart_Logo.png
-   :alt: Logo officiel Super Mario Kart
-   :width: 300px
-   :align: right
+.. image:: Brawlhalla.jpg
+   :alt: Photo affiche Brawlhallah
 
 
 Auteur
@@ -57,5 +55,5 @@ Rédigé par SANE Souleymane
 Références
 ----------
 
-- Site officiel -> https://www.gamespot.com/games/super-mario-kart/
+- Site officiel -> 
 - Page du jeu sur Steam -> 
