@@ -7,5 +7,5 @@ Musées & Expos
 
    Expos
    Musees
-   Musée-de-la-Magie-et-des-Automates
-   template
+   Musees/Musée-de-la-Magie-et-des-Automates
+   Musees/template
