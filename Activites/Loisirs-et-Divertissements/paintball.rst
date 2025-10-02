@@ -5,7 +5,9 @@ Présentation
 ------------
 
 **Type d'activité :** Paintball  
+
 **Adresse :** 15 Quai Rennequin Sualem, Île de la Loge, Bougival, 78380  
+
 **Prix :** à partir de 25 € (100 billes) selon forfaits  
 
 **Horaires d'ouverture :**
