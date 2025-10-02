@@ -42,16 +42,16 @@ Après les matchs, j’ai pu échanger avec les joueurs dans le clubhouse, profi
 Images
 ------
 
-.. image:: https://www.sortiraparis.com/images/60/311615/311615-paintball-75-le-paintball-pour-un-moment-de-fun-a-bougival-sur-l-ile-de-la-loge.jpg
-   :alt: Terrain de paintball à Bougival
+.. image:: https://upload.wikimedia.org/wikipedia/commons/3/36/Paintball_game.jpg
+   :alt: Terrain de paintball
    :align: center
 
-.. image:: https://www.sortiraparis.com/images/60/311615/311615-paintball-75-le-paintball-pour-un-moment-de-fun-a-bougival-sur-l-ile-de-la-loge.jpg
-   :alt: Joueurs en action sur le terrain
+.. image:: https://upload.wikimedia.org/wikipedia/commons/8/8a/Paintball_players.jpg
+   :alt: Joueurs de paintball
    :align: center
 
-.. image:: https://www.sortiraparis.com/images/60/311615/311615-paintball-75-le-paintball-pour-un-moment-de-fun-a-bougival-sur-l-ile-de-la-loge.jpg
-   :alt: Équipement de paintball moderne
+.. image:: https://upload.wikimedia.org/wikipedia/commons/1/18/Paintball_equipment.jpg
+   :alt: Équipement de paintball
    :align: center
    
 
