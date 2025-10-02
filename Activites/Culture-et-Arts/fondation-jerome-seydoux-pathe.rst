@@ -19,7 +19,7 @@ Présentation
 **Accès/transport :** station Place d'Italie, Lignes 5, 6, 7 ou station Les Gobelins, Ligne 7
 
 
-**Expérience personnelle :**
+Expérience personnelle :
 ----------------------------
 
 La projection de film muet à laquelle je me suis rendue était accompagnée par un pianiste improvisateur, j'ai cru avoir été propulsée dans les années 1920 !
