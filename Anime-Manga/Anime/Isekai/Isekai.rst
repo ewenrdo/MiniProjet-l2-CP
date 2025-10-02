@@ -1,4 +1,4 @@
-Romance
+Isekai
 =======
 
 .. toctree::
