@@ -24,5 +24,4 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    EtudesBoost/EtudesBoost
    FuturesEmplois/FutursEmplois  
    Activites/Activites
-   Musees-Expos/Musees-Expos
 
