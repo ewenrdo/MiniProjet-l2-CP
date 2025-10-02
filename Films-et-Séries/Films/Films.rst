@@ -11,3 +11,4 @@ Films
    Action/pulp-fiction
    Aventure/EnolaHolmes  
    Thriller/american-psycho
+   Thriller/five-nights-at-freddy
