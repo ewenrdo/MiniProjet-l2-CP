@@ -77,6 +77,7 @@ Images
 
 .. image:: https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg
    :alt: Exemple image
+   :align: center
 
 .. Fin de la section facultative
 
