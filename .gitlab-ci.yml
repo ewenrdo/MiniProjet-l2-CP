@@ -1,14 +1,21 @@
 image: sphinxdoc/sphinx-latexpdf
 
-test:
+test-html:
   stage: test
   script:
   - sphinx-build -W -b html . public
-    
-compile_pdf:
+
+test-pdf:
+  stage: test
+  script:
+    - make latexpdf
+
+compile_pdf_and_store_pdf:
   script:
     - make latexpdf
     - mv _build/latex/notre-petit-guide.pdf notre-petit-guide.pdf
   artifacts:
     paths:
     - notre-petit-guide.pdf
+  only:
+    - main
