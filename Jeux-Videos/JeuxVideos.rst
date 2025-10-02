@@ -27,9 +27,6 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/detroit-become-human
    Console/Street-Fighter-2/street-fighter-2
 
-
-
-
    Pc/hollow-knight
    Pc/Minecraft/minecraft
    Pc/the-finals
@@ -37,6 +34,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Elden-Ring/elden-ring
    Pc/league-of-legends
    Pc/geometry-dash
+   Pc/Valorant/valorant
    Pc/Dead-by-Daylight/dead-by-daylight.rst
    Pc/Stardew-Valley
    Pc/Subnautica/Subnautica
@@ -46,7 +44,6 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/roblox
    Pc/Rocket-League
    Pc/Straftat
-
 
    Mobile/candy-crush
    Mobile/clash-royale
