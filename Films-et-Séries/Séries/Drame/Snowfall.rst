@@ -20,7 +20,7 @@ Snowfall se déroule à Los Angeles au début des années 1980, au moment où l�
 Distribution principale  
 ---------------------------
 
-- Damson Idris - Franklin Saint  
+- Damson Idris — Franklin Saint  
 - Carter Hudson — Teddy McDonald
 - Sergio Peris-Mencheta — Gustavo “El Oso” Zapata  
 
