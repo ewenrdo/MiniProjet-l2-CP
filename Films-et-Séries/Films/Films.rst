@@ -6,6 +6,7 @@ Films
    :caption: Genres:
 
    Action/fall-guy
+   Action/Tenet
    Horreur/sinners
    Action/pulp-fiction
    Aventure/EnolaHolmes  
