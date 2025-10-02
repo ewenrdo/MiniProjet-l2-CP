@@ -12,3 +12,4 @@ Musiques
    Genres/MusiqueAlgerienne/Kabyle/kabyle
    Genres/MusiqueAlgerienne/Rai/rai
    Genres/exemple
+   Evènements/exemple
