@@ -11,4 +11,5 @@ Films
    Action/pulp-fiction
    Aventure/EnolaHolmes  
    Thriller/american-psycho
+   Biopic/the-social-network
    Comédie/Beetlejuice
