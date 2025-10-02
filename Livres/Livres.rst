@@ -22,7 +22,6 @@ Cette section présente des suggestions de livres, classées par genre.
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
-   Roman/1984-orwell
    Roman/as-long-as-the-lemon-trees-grow
    Roman/camus-etranger
    Roman/crime-et-chatiment
