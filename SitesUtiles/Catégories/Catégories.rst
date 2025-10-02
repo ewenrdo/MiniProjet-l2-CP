@@ -55,3 +55,4 @@
    Cosmétique/Notino
    Cosmétique/Nose
    Cosmétique/MyOrigines
+   Cosmétique/Parfumdo
