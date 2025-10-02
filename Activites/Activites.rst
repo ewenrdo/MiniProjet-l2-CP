@@ -16,3 +16,4 @@ Cette section présente des suggestions d'activités, classées par genre.
    Sport-et-plein-air/barques-lac-daumesnil
    
    Culture-et-Arts/Orangerie
+   Culture-et-Arts/ugc-cine-bercy
