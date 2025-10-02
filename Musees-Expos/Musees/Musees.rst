@@ -6,3 +6,4 @@ Musées
    :caption: Contenu de la section Musées
 
    Louvre
+   template
