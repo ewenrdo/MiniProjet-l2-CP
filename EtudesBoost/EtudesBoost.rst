@@ -13,3 +13,5 @@ EtudesBoost
    Conseils/conseils_etudiants
    Méthodes_de_révision/Pomodoro
    Motivation/Motivation
+   Méthodes_de_révision/SQ3R
+
