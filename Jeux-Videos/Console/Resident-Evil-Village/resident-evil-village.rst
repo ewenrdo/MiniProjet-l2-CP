@@ -18,7 +18,8 @@ Présentation
 
 Histoire
 --------
-L'histoire de Resident Evil Village reprend là où s'était arrêtée l'histoire de Resident Evil 7 : Biohazard. On retrouve Ethan Winters, toujours marqué par les événements tragiques vécus en Louisiane et essayant de retrouver une vie paisible avec sa femme Mia et leur fille Rose. Une nuit, leur maison est attaquée, sa femme est tuée et leur enfant enlevé par Chris Redfield et ses hommes. Ce dernier évanouis, se reveille ensuite dans un mysterieux village enneigé, isolé de toute vie. Là-bas, il decouvre une communauté dominée par des monstres et gouvernée par une famille d'aristocrates.Pour retrouver sa fille, Ethan doit traverser des lieux de plus en plus étranges et malsains, tout en affrontant des horreurs qui défient la raison.
+
+L'histoire de Resident Evil Village reprend là où s'était arrêtée l'histoire de Resident Evil 7 \: Biohazard. On retrouve Ethan Winters, toujours marqué par les événements tragiques vécus en Louisiane et essayant de retrouver une vie paisible avec sa femme Mia et leur fille Rose. Une nuit, leur maison est attaquée, sa femme est tuée et leur enfant enlevé par Chris Redfield et ses hommes. Ce dernier évanouis, se reveille ensuite dans un mysterieux village enneigé, isolé de toute vie. Là-bas, il decouvre une communauté dominée par des monstres et gouvernée par une famille d'aristocrates.Pour retrouver sa fille, Ethan doit traverser des lieux de plus en plus étranges et malsains, tout en affrontant des horreurs qui défient la raison.
 
 
 Gameplay
@@ -34,7 +35,7 @@ J’ai trouvé Resident Evil Village très bien rythmé, avec une ambiance vraim
 Images
 ------
 
-.. photo.jpg
+.. image:: photo.jpg
 
 
 
