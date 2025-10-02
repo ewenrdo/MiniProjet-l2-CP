@@ -5,5 +5,5 @@ Musées & Expos
    :maxdepth: 2
    :caption: Contenu de la section Musées & Expos
 
-   Expos
-   Musees
+   Expos/template.rst
+   Musees/template.rst
