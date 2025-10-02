@@ -24,6 +24,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/God-Of-War-2005/god-of-war
    Console/forza-motorsport
    Console/Shadow-of-the-Colossus/shadow-of-the-colossus
+   Console/Brawlhalla/brawlhalla
    Console/detroit-become-human
    Console/Street-Fighter-2/street-fighter-2
 
