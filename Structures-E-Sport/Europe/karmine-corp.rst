@@ -1,4 +1,4 @@
-KARMINE CORP
+Karmine Corp
 ============
 
 Présentation
