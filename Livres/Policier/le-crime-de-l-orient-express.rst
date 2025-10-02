@@ -1,29 +1,38 @@
-Agatha Christie, Le Crime de l'Orient Express
-=============================================
+Le Crime de l'Orient Express
+=============================
 
 Présentation
+------------
 
-Auteur : Agatha Christie
+**Auteur :** Agatha Christie
 
-Prix : 7.90 €
 
-Édition : Le Livre de Poche, 2021
+**Date de publication :** 1er janvier 1934
 
-Résumé
+
+**Éditeur :** Le Livre de Poche
+
+
+**Prix :** 7,90 €
+
+
+.. Une introduction à l'histoire du livre
+
+Histoire
+--------
 
 L'Orient-Express est bloqué par d'importantes chutes de neige en Yougoslavie. Au matin, un passager américain, Samuel Ratchett, est retrouvé mort dans son compartiment, poignardé de douze coups de couteau. Par chance, le célèbre détective Hercule Poirot se trouve à bord. Il mène l'enquête et découvre que la victime était en réalité un criminel recherché. Tous les passagers semblent avoir un alibi... mais trop parfaits. Le plus grand détective du monde devra résoudre une énigme où rien n'est ce qu'il paraît.
 
 
+Proposé par
+-----------
+
+Rédigé par A. Touabi
 
 
-ISBN : 2253104049
+Références
+----------
 
-.. image:: https://media.hachette.fr/fit-in/500x500/imgArticle/LGFLIVREDEPOCHE/2025/9782253104049-001-X.jpeg?source=web
-   :alt: Exemple image 1
-   :width: 300px
-   :align: right
+- Site officiel Agatha Christie -> https://www.agathachristie.com
 
-
-
-
-Proposé par A. Touabi
+.. ISBN: 2253104049

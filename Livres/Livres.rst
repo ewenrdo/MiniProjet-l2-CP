@@ -12,7 +12,7 @@ Cette section présente des suggestions de livres, classées par genre.
    :maxdepth: 2
 
    Exemple/exemple
-   Drame/gaude-soleil-scorta
+   Drame/le-soleil-des-scorta
    Drame/les-miserables
    Dystopie/farenheit-451
    Dystopie/1984
@@ -41,6 +41,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/douze-hommes-en-colere
    Spiritualité/confident_woman
    TrueCrime/tremblez-crimes-froid
-   Spiritualité/Le-pouvoir-du-moment-présent
+   Spiritualité/le-pouvoir-du-moment-present
    Spiritualité/la-bible
-
