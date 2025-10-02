@@ -49,6 +49,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Straftat
    Pc/DELTARUNE
    Pc/Wizard101
+   Pc/animal-well.rst
 
    Mobile/candy-crush
    Mobile/clash-royale
