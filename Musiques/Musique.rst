@@ -16,3 +16,4 @@ Musiques
    Genres/Jazz/GodBlessTheChild
    Genres/R&B/ill-take-care-of-you
    Evènements/exemple
+   Genres/Jazz/Nardis
