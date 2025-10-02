@@ -18,7 +18,7 @@ Avant de commencer à coder ou à écrire un fichier :
 - Dans **votre** fork, créez une nouvelle branche à partir de `main` :
 
      ```bash
-     git checkout -b nom-de-votre-contribution
+     git checkout -b nom-de-votre-branche
      ```
 
   ##### Ensuite
@@ -28,7 +28,7 @@ Avant de commencer à coder ou à écrire un fichier :
      ```bash
      git add Applications/ma-super-appli.rst
      git commit -m "Ajout de l'application Ma Super Appli"
-     git push origin ajout-nom-application
+     git push origin nom-de-votre-branche
      ```
 ## 4. Ouvrir un Merge Request(MR)
 - Créez une Merge Request vers la branche `main` de **CE fork** *Applications* (donc pas votre fork).
