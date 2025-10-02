@@ -49,3 +49,5 @@
    Voyages/Puffinmaps
    Voyages/Seatguru
    Voyages/Skyscanner
+
+   Cosmétique/Fragrantica
