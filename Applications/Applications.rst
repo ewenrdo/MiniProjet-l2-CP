@@ -17,3 +17,4 @@ Applications
    Personnel/Divertissement/Musique/Spotify
    Personnel/Divertissement/Plateforme_Streaming/Netflix  
    Personnel/Santé/Alimentation/Yuka 
+   Personnel/Finance/Revolut
