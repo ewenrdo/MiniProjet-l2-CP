@@ -12,3 +12,4 @@ leurs spécialités et nos recommandations.
     :maxdepth: 2
 
     bingsutt
+    AkiCafé
