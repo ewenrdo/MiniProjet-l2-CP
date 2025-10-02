@@ -12,6 +12,6 @@ Chaque structure est accompagné d'une brève description.
    :maxdepth: 2
    
    Europe/karmine-corp
-
+   Europe/GENTLE-MATES/gentle-mates
    Amerique-du-Sud/loud/loud
    
