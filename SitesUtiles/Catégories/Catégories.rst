@@ -9,10 +9,10 @@
    IA/DALL-E.rst
    IA/ScriptMe
 
-   Productivité/Coloors
-   Productivité/Google-fonts
+   Productivité/Coolors
+   Productivité/GoogleFonts
    Productivité/Lucidchart
-   Productivité/UI-colors
+   Productivité/UIColors
    Productivité/Undraw
    Productivité/Excalidraw
 
