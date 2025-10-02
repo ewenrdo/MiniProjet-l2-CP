@@ -1,44 +1,53 @@
-# Titre de l'œuvre
-**Genre/Thème** : Isekai
-**Date de publication** : 2018-10-02  
-**Épisodes/Chapitres** : 72 épisodes et 8 OAV  
-**Auteur/Réalisateur** : Fuse
+That Time I Got Reincarnated as a Slime
+========================================
 
----
+© 2018 Fuse (auteur original) / Eight Bit (studio)
 
-## ★ Ma note
-4.25 / 5  
+**Genre/Thème :** Isekai, Fantasy, Aventure, Comédie
+**Date de publication :** 02/10/2018  
+**Épisodes :** 72 épisodes + 8 OAV  
+**Auteur/Réalisateur :** Fuse 
+**Ma note :** 4.25/5
 
----
+Synopsis
+--------
 
-## Synopsis
-> Satoru, employé de bureau lambda, se fait assassiner par un criminel en pleine rue. 
-Son histoire aurait dû s'arrêter là, mais il se retrouve soudain réincarné dans 
-un autre monde sous la forme d'un Slime, le monstre le plus faible du bestiaire fantastique.
+Satoru, un employé de bureau ordinaire, se fait assassiner par un criminel en pleine rue. 
+Son histoire aurait dû s'arrêter là, mais il se retrouve soudain réincarné dans un autre monde 
+sous la forme d'un Slime, le monstre le plus faible du bestiaire fantastique.
 
----
+Mon avis
+--------
 
-## Mon avis
-- Points forts : Animation plutôt correcte; pa trop de lenteurs; histoire Originale qui remet en perspective 
-notre façon de voir les choses
-- Points faibles : L'histoire reste assez superficielle et manque parfois de profondeur  
-- Pourquoi je le recommande : je le recomande car il est sympa à regarder. L'histoire n'est pas trop compliquée à 
-comprendre donc si le but et de se détendre en regardant un bon animé avec de bons combats cet animé est fait pour vous
+Points forts :
 
----
+- Animation de qualité et fluide
+- Rythme bien dosé sans temps morts
+- Histoire originale qui renouvelle le genre isekai
+- Développement intéressant des personnages
+- Univers fantasy riche et cohérent
 
-## Public conseillé
-Exemple : "Si vous avez aimé The rising of the Shield Hero, 
-vous apprécierer sûrement Moi quand je me réincarne en slime"
+Points faibles :
 
----
+- L'histoire reste parfois en surface
+- Manque occasionnel de profondeur psychologique
+- Certains arcs moins captivants que d'autres
 
-## Références
-- [Lien MyAnimeList](https://myanimelist.net/)
-- [Anime-Planet](https://www.anime-planet.com/)
-- [Wikipédia](https://fr.wikipedia.org/wiki/Moi,_quand_je_me_r%C3%A9incarne_en_Slime)
-- [Crunchyroll] (https://www.crunchyroll.com/fr/series/GYZJ43JMR/that-time-i-got-reincarnated-as-a-slime)
----
+Public conseillé
+----------------
 
-Signé : Slimi Noa
+Si vous avez aimé *The Rising of the Shield Hero* ou *Overlord*, 
+vous apprécierez sûrement *That Time I Got Reincarnated as a Slime* !
 
+Références
+----------
+
+- `Fiche MyAnimeList <https://myanimelist.net/anime/37430/Tensei_shitara_Slime_Datta_Ken>`_  
+- `Fiche Anime-Planet <https://www.anime-planet.com/anime/that-time-i-got-reincarnated-as-a-slime>`_
+- `Page Wikipédia <https://fr.wikipedia.org/wiki/Moi,_quand_je_me_r%C3%A9incarne_en_Slime>`_
+- `Crunchyroll <https://www.crunchyroll.com/fr/series/GYZJ43JMR/that-time-i-got-reincarnated-as-a-slime>`_
+
+Signé
+-----
+
+Slimi Noa
