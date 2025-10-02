@@ -34,13 +34,18 @@ Après les matchs, j’ai pu échanger avec les joueurs dans le clubhouse, profi
 Images
 ------
 
-.. image:: https://paintball75.com/medias/terrain1.jpg
-   :alt: Terrain de paintball à Paintball 75
+.. image:: https://tse1.mm.bing.net/th/id/OIP.MI0k5O3JFgv0LUFtvZxHKgHaHa?cb=12&pid=Api
+   :alt: Terrain de paintball à Paris
    :align: center
 
-.. image:: https://paintball75.com/medias/joueurs.jpg
-   :alt: Joueurs en action au Paintball 75
-   :align: center  
+.. image:: https://tse1.mm.bing.net/th/id/OIP.D6f-40Pl22AePlZfsbqetgHaFj?cb=12&pid=Api
+   :alt: Terrain forestier de paintball avec obstacles
+   :align: center
+
+.. image:: https://tse1.mm.bing.net/th/id/OIP.uKaRUAXL5qznkAqQKMZS8wHaFj?cb=12&pid=Api
+   :alt: Joueurs sur un grand terrain de paintball
+   :align: center
+ 
 
 Auteur
 ------
