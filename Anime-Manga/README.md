@@ -6,7 +6,7 @@ Bienvenue dans l'univers des œuvres japonaises ! Ce fork est dédié à la déc
 - Critiques approfondies de séries et livres
 - Recommandations coup de cœur 
 - Analyses thématiques par genre et style
-- Découvertes de œuvres méconnues
+- Découvertes d'œuvres méconnues
 
 ---
 
