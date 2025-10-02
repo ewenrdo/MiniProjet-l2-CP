@@ -10,10 +10,17 @@
    Productivité/UI-colors
    Productivité/Undraw
 
-   Sécurite-Informatique/Bitwarden
-   Sécurite-Informatique/Haveibeenpwned
-   Sécurite-Informatique/ToSDR
-   Sécurite-Informatique/Virustotal
+   Informatique/Bitwarden
+   Informatique/Haveibeenpwned
+   Informatique/ToSDR
+   Informatique/Virustotal
+   Informatique/HackerNews
+   Informatique/TechCrunch
+   Informatique/Stackoverflow
+   Informatique/W3Schools
+   Informatique/MDN Web Docs
+   Informatique/Redhat
+   Informatique/MDN_WebDocs
 
    Transports/Bustrackr
 
