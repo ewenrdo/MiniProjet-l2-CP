@@ -30,9 +30,9 @@ Nous encourageons tous types de contributions, notamment :
  > Consultez la [liste des forks](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/liste-des-forks.md?ref_type=heads)  disponible dans la documentation du projet pour identifier le dépôt correspondant à votre contribution (ex : Films, Musiques, ...).
 
 
-1. Forkez **le dépôt concerné par la thème** à propos duquel vous voulez contribuer sur GitLab via le bouton `Créer une bifurcation`.
+1. Forkez **le dépôt concerné par le thème** à propos duquel vous voulez contribuer sur GitLab via le bouton `Créer une bifurcation`.
 
-2. Créer un ticket pour proposer votre suggestion, ou traitez un ticket existant.
+2. Créez un ticket pour proposer votre suggestion, ou traitez un ticket existant.
 
 2. Clonez votre fork en local :
 
@@ -92,7 +92,7 @@ Pour garantir la qualité et la cohérence des contributions, chaque **Merge Req
 1. **Relecture initiale**
    - Dès qu’une MR est soumise, elle est assignée à un ou plusieurs relecteurs.
    - Les relecteurs vérifient :
-     - La conformité avec les **règles d’écriture et de format** du thème (cf[règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads)).
+     - La conformité avec les **règles d’écriture et de format** du thème (cf [règles de contribution thématique](https://gitlab.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/tree/main/Organisation?ref_type=heads)).
      - L’exactitude des **informations et contenus techniques**.
      - La qualité et la pertinence des **images, illustrations ou exemples** ajoutés.
 
@@ -101,7 +101,7 @@ Pour garantir la qualité et la cohérence des contributions, chaque **Merge Req
    Une MR ne peut être fusionnée que si :
    - Tous les relecteurs ont approuvé la MR.
    - La MR passe les tests d'intégration (ne produit ni erreur ni warning).
-   - Les    difications respectent les **contraintes techniques** et les **standards du projet**.
+   - Les modifications respectent les **contraintes techniques** et les **standards du projet**.
    - Les éventuels **commentaires ou demandes de modification** ont été pris en compte et corrigés.
 
 3. **Fusion (merge)**
@@ -127,7 +127,7 @@ Commentaires  Merge dans main
 
 ## J'ai une question
 
-Si vous avez une question, vérifiez d’abord que la réponse ne se trouve pas dans le [README.md](/README.md) la documentation du projet ou dans un ticket.
+Si vous avez une question, vérifiez d’abord que la réponse ne se trouve pas dans le [README.md](/README.md), la documentation du projet, ou dans un ticket.
 
 Si vous n'avez pas de réponse à votre question, ouvrez un ticket sur le dépôt ou fork concerné en décrivant clairement votre problème ou demande.
 
