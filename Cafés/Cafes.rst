@@ -3,8 +3,8 @@
 Cafés
 =====
 
-Cette section présente des suggestions de cafés, classés par genre.
- Chaque café est accompagné d'une brève description
+Cette section présente des suggestions de cafés, avec leurs informations pratiques, 
+leurs spécialités et nos recommandations.
 
 .. toctree::
     :caption: Contenu:
