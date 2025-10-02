@@ -51,6 +51,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/DELTARUNE
    Pc/Wizard101
    Pc/animal-well.rst
+   Pc/Undertale
 
    Mobile/candy-crush
    Mobile/clash-royale
