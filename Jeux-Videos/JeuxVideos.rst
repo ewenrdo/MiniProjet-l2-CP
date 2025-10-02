@@ -42,3 +42,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/subway-surfers
    Mobile/block-craft
    Mobile/GenshinImpact/GenshinImpact.rst
+   Mobile/cookie-run-kingdom
