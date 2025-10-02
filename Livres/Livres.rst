@@ -25,7 +25,6 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/as-long-as-the-lemon-trees-grow
    Roman/camus-etranger
    Roman/crime-et-chatiment
-   Roman/gaude-soleil-scorta
    Roman/Hunger-games
    Roman/le-chant-d-achille
    Roman/letellier-anomalie
