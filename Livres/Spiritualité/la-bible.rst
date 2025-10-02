@@ -1,6 +1,6 @@
 
 La Bible
-===========
+========
 
 Présentation
 ------------
@@ -11,7 +11,7 @@ Présentation
 **Date de publication :** VIIe siècle avant J-C
 
 
-**Prix :** 39,00 €
+**Prix :** 0 €
 
 
 **Éditeur :** Cerf
@@ -30,7 +30,7 @@ La Bible de Jérusalem est le fruit de la traduction collective des textes hébr
 Critique personnelle
 --------------------
 
-Le livre met du temps amettre les personnages en place mais une fois que c'est fait alors l'histoire prend un élan épique afin de nombreux retournements de situation, j'ai adoré lire ce livre. Ma seule déception est due au fait qu'on m'ait spoilé la fin.
+Le livre met du temps à mettre les personnages en place mais une fois que c'est fait alors l'histoire prend un élan épique afin de nombreux retournements de situation, j'ai adoré lire ce livre. Ma seule déception est due au fait qu'on m'ait spoilé la fin.
 
 
 .. Des images du livre
