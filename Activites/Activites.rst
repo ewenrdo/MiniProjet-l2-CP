@@ -13,6 +13,7 @@ Cette section présente des suggestions d'activités, classées par genre.
    
    Culture-et-Arts/orangerie
    Culture-et-Arts/ugc-cine-bercy
+   Culture-et-Arts/fondation-jerome-seydoux-pathe
 
    Loisirs-et-Divertissements/ocean-12
 
