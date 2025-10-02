@@ -43,3 +43,4 @@ Cette section présente des suggestions de livres, classées par genre.
    Spiritualité/le-pouvoir-du-moment-present
    Roman/l-apprenti-epouvanteur
    Spiritualité/la-bible
+   Fantaisie/RedQueen
