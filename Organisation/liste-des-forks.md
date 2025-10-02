@@ -13,6 +13,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Animes/Mangas](https://moule.informatique.u-paris.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
 - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
 - [Cafés](https://moule.informatique.univ-paris-diderot.fr/hajji/l-2-conduite-projet-mini-projet-guide-cafe)
+- [EtudesBoost](https://moule.informatique.univ-paris-diderot.fr/boulaich/l2-conduite-projet-mini-projet-guide-etudesboost)
 - [Films et Séries](https://moule.informatique.univ-paris-diderot.fr/bouajaj/l-2-conduite-projet-mini-projet-guide-series)
 - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
 - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
@@ -27,7 +28,6 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 ## Autres forks pour travailler sur l'organisation globale du projet:
 
 - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
-- [EtudesBoost](https://moule.informatique.univ-paris-diderot.fr/boulaich/l2-conduite-projet-mini-projet-guide-etudesboost)
 
 ## Comment contribuer à animer les forks thématiques ?
 
