@@ -14,4 +14,5 @@ Musiques
    Genres/exemple
    Genres/Rock/HighwayToHell
    Genres/R&B/ill-take-care-of-you
+   Événement/exemple
    Genres/Jazz/Nardis
