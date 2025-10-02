@@ -25,7 +25,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/as-long-as-the-lemon-trees-grow
    Roman/les-etranger
    Roman/crime-et-chatiment
-   Roman/Hunger-games
+   Roman/hunger-games
    Roman/le-chant-d-achille
    Roman/letellier-anomalie
    Roman/frigiel-et-fluffy
