@@ -5,4 +5,4 @@ indiens
    :maxdepth: 2
    :caption: Catégories:
 
-   Raja Chola
+   raja_chola
