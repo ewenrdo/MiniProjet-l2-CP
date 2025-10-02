@@ -41,5 +41,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/douze-hommes-en-colere
    Spiritualité/confident_woman
    TrueCrime/tremblez-crimes-froid
-   Spiritualité/Le-pouvoir-du-moment-présent
+   Spiritualité/le-pouvoir-du-moment-present
 
