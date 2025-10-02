@@ -10,3 +10,5 @@ leurs spécialités et nos recommandations.
     :caption: Contenu:
     :numbered:
     :maxdepth: 2
+
+    bingsutt
