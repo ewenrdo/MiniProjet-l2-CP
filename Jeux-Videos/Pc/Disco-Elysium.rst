@@ -1,44 +1,23 @@
-.. Le nom du jeu
-
-Exemple
+Disco Elysium
 ===========
 
 Présentation
 ------------
 
-.. Conservez soit Créateur soit Studio
+**Studio :** ZA/UM
 
-**Créateur/Studio :** Studio Fictif
 
-.. Gardez la date de sortie du jeu sous le format 'jour mois année'
+**Date de sortie :** 15 octobre 2019
 
-**Date de sortie :** 12 mars 2024
 
-.. Conservez soit le nom du moteur utilisé, soit le langage utilisé
+**Moteur graphique:** Unity
 
-**Moteur graphique / Langage de programmation :** Java
-
-.. Les plateformes sur lequelles le jeu a été officiellement publié
 
 **Plateformes :** PC, Console
 
-.. Le prix du jeu
-.. Vous pouvez mettre un intervalle
-.. Exemple : 7.99-14.99€
 
-**Prix :** 79.99€
+**Prix :** 39.99€
 
-.. Cette section est facultative
-.. Ne conservez qu'une seule proposition parmis 'Personnalité marquante' et 'Contributeur clé'
-
-Personnalité marquante / Contributeur clé
------------------------------------------
-
-John Doe - Directeur artistique et cofondateur du studio
-
-Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis. Tempus leo eu aenean sed diam urna tempor. Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere. Ut hendrerit semper vel class aptent taciti sociosqu. Ad litora torquent per conubia nostra inceptos himenaeos.
-
-.. Fin de la section facultative
 
 .. Une introduction à l'histoire du jeu
 
