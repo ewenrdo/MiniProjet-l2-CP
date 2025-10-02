@@ -30,7 +30,7 @@ La Bible de Jérusalem est le fruit de la traduction collective des textes hébr
 Critique personnelle
 --------------------
 
-Le livre met du temps à mettre les personnages en place mais une fois que c'est fait alors l'histoire prend un élan épique afin de nombreux retournements de situation, j'ai adoré lire ce livre. Ma seule déception est due au fait qu'on m'ait spoilé la fin.
+Pas d'avis personnel.
 
 
 .. Des images du livre
