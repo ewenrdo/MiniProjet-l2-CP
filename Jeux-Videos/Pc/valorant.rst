@@ -43,10 +43,7 @@ J'apprecie enormement ce jeu d'autant plus qu'il a ajouté une certaine fraîche
 Images
 ------
 
-.. image:: https://dguljqwnrjejm.cloudfront.net/images/Ep8a1_Defiance_Riot_Client_-_Lau.width-1000.format-webp.webp
-   :alt: image d'un personnage du jeu avec une arme
-   :width: 300px
-   :align: right
+.. image:: https://preview.redd.it/episode-8-act-1-full-box-art-key-art-valorant-v0-d18ljxd5qoac1.jpg?width=1080&crop=smart&auto=webp&s=11c4c1b0b0c7812f3c2a53c6cc5d4c30a39da4b4
 
 Auteur
 ------
