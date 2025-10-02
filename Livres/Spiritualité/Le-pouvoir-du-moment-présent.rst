@@ -1,4 +1,15 @@
-Le Pouvoir du Moment Présent
+Le Pouvoir du MHistoire
+
+Proposé par
+-----------
+
+Rédigé par HU Léo
+
+
+Références
+----------
+
+- Site officiel de l'auteur -> https://eckharttolle.com explore comment l'esprit humain se perd souvent dans des regrets passés ou des anticipations futures, générant stress et souffrance. Eckhart Tolle invite le lecteur à se libérer de l'emprise de l'ego et à se concentrer sur l'instant présent. À travers des exemples pratiques, des méditations et des conseils spirituels, il montre comment accéder à la paix intérieure et à une conscience plus élevée. L'ouvrage est structuré autour de concepts simples mais profonds, visant à transformer la perception du temps et de la vie quotidienne pour atteindre un état de pleine conscience et de sérénité.Présent
 ============================
 
 Présentation
