@@ -1,5 +1,5 @@
-**Titre** : 
 Vagabond
+========
 
 **Genre** : 
 Historique, Arts martiaux, Philosophie, Drame, Seinen
