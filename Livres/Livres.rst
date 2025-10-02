@@ -30,7 +30,6 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/le-chant-d-achille
    Roman/letellier-anomalie
    Roman/frigiel-et-fluffy
-   Roman/l-apprenti-epouvanteur.rst
    Romance/je-te-retrouverai
    Romance/la-femme-de-menage
    Romance/Valentina
@@ -43,4 +42,4 @@ Cette section présente des suggestions de livres, classées par genre.
    Spiritualité/confident_woman
    TrueCrime/tremblez-crimes-froid
    Spiritualité/Le-pouvoir-du-moment-présent
-
+   Roman/l-apprenti-epouvanteur.rst
