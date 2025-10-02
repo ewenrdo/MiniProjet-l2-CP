@@ -26,3 +26,4 @@ Bienvenue dans la section Réstaurant !
    vietnamiens/vietnamiens
    mexicains/mexicains
    réstaurants à volonté/restaurants_a_volonte
+   francais/JJ_Beaumarchais
