@@ -6,3 +6,6 @@ Shonen
    :caption: Animes:
 
    Attaque_Des_Titans
+   DragonBall
+   Naruto
+   Bleach
