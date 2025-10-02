@@ -42,16 +42,8 @@ Après les matchs, j’ai pu échanger avec les joueurs dans le clubhouse, profi
 Images
 ------
 
-.. image:: https://upload.wikimedia.org/wikipedia/commons/3/36/Paintball_game.jpg
-   :alt: Terrain de paintball
-   :align: center
-
-.. image:: https://upload.wikimedia.org/wikipedia/commons/8/8a/Paintball_players.jpg
-   :alt: Joueurs de paintball
-   :align: center
-
-.. image:: https://upload.wikimedia.org/wikipedia/commons/1/18/Paintball_equipment.jpg
-   :alt: Équipement de paintball
+.. image:: https://upload.wikimedia.org/wikipedia/commons/f/fd/Paintball-27527-1.jpg
+   :alt: Joueur de paintball en visée
    :align: center
    
 
