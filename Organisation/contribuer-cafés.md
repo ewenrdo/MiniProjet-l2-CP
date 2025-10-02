@@ -19,10 +19,14 @@ Une fois que votre proposition est validée, soumettez votre contribution !
 
 **Note** : Note sur 5 <br>
 **Votre avis** : Critique personnelle <br>
-**Public conseillé** : Pour qui vous le recommanderiez ? <br>
+**Recommandation** : Quelle boisson vous recommanderiez ? <br>
 
+**Horaires** : Horaires où il est ouvert <br>
+
+**Contact** : Le site web / réseau social du café <br>
 **Publié par** : NOM et prénom <br>
 <br>
+
 
 > **AIDE**
 > - Votre fichier doit être sous le format .rst
