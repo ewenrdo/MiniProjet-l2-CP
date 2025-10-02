@@ -30,7 +30,7 @@ Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https
 
 ## Format de contribution
 
-**regarder l'exemple.str sur le projet 
+**regarder l'exemple.rst sur le projet 
 
 
 
@@ -49,5 +49,5 @@ Placez votre fiche dans le fichier `.rst` correspondant à cette catégorie. Exe
 2. Mettez à jour de façon récursive les fichiers `.rst` parents pour référencer cette nouvelle catégorie.  
 3. Inspirez-vous des fichiers `.rst` déjà existants pour suivre la structure et le format attendus.
 
-(Merci Anime/manga pour l'explication)
+(Credit : Merci Anime/manga pour l'explication)
 
