@@ -43,7 +43,7 @@ qui cherche toujours à tendre des pièges en vain au joueur, ou par ses OST aya
 Images
 ------
 
-.. image:: https://upload.wikimedia.org/wikipedia/commons/c/cd/Undertale_vector_logo_on_black_borders.svg
+.. image:: https://fontmeme.com/images/undertale-font.jpg
    :alt: undertale-cover
 
 Auteur
@@ -57,4 +57,4 @@ Références
 - Site officiel → https://undertale.com/
 - Wikipédia → https://fr.wikipedia.org/wiki/Undertale
 - Page Steam → https://store.steampowered.com/app/391540/Undertale/
-- Image → https://upload.wikimedia.org/wikipedia/commons/c/cd/Undertale_vector_logo_on_black_borders.svg
+- Image → https://fontmeme.com/images/undertale-font.jpg
