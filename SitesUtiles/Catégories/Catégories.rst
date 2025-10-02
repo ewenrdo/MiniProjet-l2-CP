@@ -8,6 +8,16 @@
    IA/ChatGPT.rst
    IA/DALL-E.rst
    IA/ScriptMe
+   Design/Canva
+   Design/CorelDRAW
+   Design/Excalidraw
+   Design/Figma
+   Design/Lucidchart
+
+   Interface-Utilisateur/Coloors
+   Interface-Utilisateur/Google-fonts
+   Interface-Utilisateur/UI-colors
+   Interface-Utilisateur/Undraw
 
    Productivité/Coolors
    Productivité/GoogleFonts
