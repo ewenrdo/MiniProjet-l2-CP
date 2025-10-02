@@ -52,7 +52,7 @@ Images
 
 .. image:: https://image.api.playstation.com/vulcan/ap/rnd/202312/0117/315718bce7eed62e3cf3fb02d61b81ff1782d6b6cf850fa4.png
 
-.. image:: https://media.contentapi.ea.com/content/dam/eacom/fr-fr/games/the-last-of-us-part-ii/2023/11/tlou2-remastered-hero-image.jpg.adapt.crop16x9.575p.jpg
+.. image:: https://sm.ign.com/ign_fr/gallery/t/the-last-o/the-last-of-us-part-2-preview-screenshots_mbj3.jpg
 
 Auteur
 ------
