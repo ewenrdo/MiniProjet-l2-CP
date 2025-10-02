@@ -15,6 +15,7 @@ Première diffusion 26 février 1986 (*Dragon Ball*), suivi de *Dragon Ball Z* (
 - Dragon Ball Z : 291 épisodes
 - Dragon Ball GT : 64 épisodes
 - Dragon Ball Super : 131 épisodes
+
 Manga : 42 tomes
 
 Auteur / Réalisateur
