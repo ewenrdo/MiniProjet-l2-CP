@@ -1,5 +1,5 @@
 Musée du Louvre
-============
+===============
 :Adresse: 8 rue Sainte-Anne, 75001 Paris.
 :Ville: Paris
 :Thème(s): Arts de l'antiquité et périodes modernes.
@@ -11,7 +11,7 @@ Présentation
 Ancien palais des rois, le Louvre épouse l’histoire de France depuis huit siècles. Conçu dès sa création en 1793 comme un musée universel, ses collections, qui figurent parmi les plus belles au monde, couvrent plusieurs millénaires et un territoire qui s’étend de l’Amérique aux frontières de l’Asie.
 
 Collections permanentes :
------------------------
+-------------------------
 - Bijoux & Parures,
 - Art du livre
 - Peinture
