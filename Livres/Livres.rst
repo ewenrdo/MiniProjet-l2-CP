@@ -27,7 +27,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/crime-et-chatiment
    Roman/hunger-games
    Roman/le-chant-d-achille
-   Roman/letellier-anomalie
+   Roman/l-anomalie
    Roman/frigiel-et-fluffy
    Romance/je-te-retrouverai
    Romance/la-femme-de-menage
