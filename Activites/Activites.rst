@@ -18,3 +18,4 @@ Cette section présente des suggestions d'activités, classées par genre.
    Loisirs-et-Divertissements/ocean-12
 
    Sport-et-plein-air/barques-lac-daumesnil
+   Loisirs-et-Divertissements/paintball
