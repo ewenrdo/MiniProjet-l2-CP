@@ -9,6 +9,7 @@
    Productivité/Lucidchart
    Productivité/UI-colors
    Productivité/Undraw
+   Productivité/Excalidraw
 
    Sécurite-Informatique/Bitwarden
    Sécurite-Informatique/Haveibeenpwned
