@@ -1,5 +1,5 @@
 Musées & Expos
-===========
+==============
 
 .. toctree::
    :maxdepth: 2
