@@ -1,24 +1,35 @@
-Victor Hugo - Les Miserables
+
+Les Miserables
 ============================
 
-Publié en 1862, *Les Misérables* est l'un des plus grands romans du XIXe siècle.  
-Il suit le destin de Jean Valjean, ancien forçat marqué par son passé, qui tente de se racheter en menant une vie honnête.  
-À travers ses épreuves, le roman explore la lutte contre l'injustice sociale, la misère et la quête de rédemption.  
+Présentation
+------------
 
-Personnages principaux
+**Auteur :** Victor Hugo
 
-- Jean Valjean : ancien forçat en quête de rédemption.
-- Javert : inspecteur de police inflexible poursuivant Valjean.
-- Cosette : jeune fille adoptée par Valjean.
-- Marius : étudiant idéaliste et amoureux de Cosette.
-- Fantine : mère célibataire victime de la pauvreté et de l'injustice.
+**Date de publication :** 31 mars 1862
 
-Thèmes
+**Éditeur :** Ldp Jeunesse
 
-- Justice et injustice
-- Pauvreté et dignité humaine
-- Rédemption et pardon
-- Amour et sacrifice
+**Prix :**5,90€
+ 
+Histoire
+--------
 
-Source
+Ce livre suit le destin de Jean Valjean, ancien forçat marqué par son passé, qui tente de se racheter en menant une vie honnête.  
+À travers ses épreuves, le roman explore la lutte contre l’injustice sociale, la misère et la quête de rédemption.  
+
+Critique personnelle
+--------------------
+
+*Les Misérables* est l’un des plus grands romans du XIXe siècle.
+
+Proposé par
+-----------
+
+Modifié par VERVISCH Elsa
+
+Références
+----------
+
 Wikipedia
