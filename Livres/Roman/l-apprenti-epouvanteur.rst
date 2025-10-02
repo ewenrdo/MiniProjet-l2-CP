@@ -1,11 +1,11 @@
-Titre
-===========
+L'Apprenti Epouvanteur
+======================
 
 Présentation
 ------------
 
 **Auteur :** Joseph DELANEY
-Adapté par Marie-Hélène Delval
+**Adapté par:** Marie-Hélène Delval
 
 
 **Date de publication :** 22 fevrier 2017 (France)
