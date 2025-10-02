@@ -44,7 +44,7 @@ Images
 ------
 
 .. image:: minecraft.png
-
+   :width: 150px
 
 
 Auteur
