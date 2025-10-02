@@ -10,3 +10,4 @@ Films
    Action/pulp-fiction
    Aventure/EnolaHolmes  
    Thriller/american-psycho
+   Comédie/Beetlejuice
