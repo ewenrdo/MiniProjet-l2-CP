@@ -15,6 +15,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Drame/gaude-soleil-scorta
    Drame/les-miserables
    Dystopie/farenheit-451
+   Dystopie/1984
    Fantaisie/harry-potter-1
    Fantaisie/le-seigneur-des-anneaux
    Philosophie/dowek-prejuges
