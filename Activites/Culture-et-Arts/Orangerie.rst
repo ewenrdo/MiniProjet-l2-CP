@@ -31,7 +31,7 @@ Pour les fan de Pablo Picasso, Matisse, Rousseau.
 Images
 ------
 
-.. image:: https://cdn.mediatheque.epmoo.fr/link/jvf19ajd52m14zk.jpg
+.. image:: https://res.cloudinary.com/dtljonz0f/image/upload/c_auto,ar_3:1,w_3840,g_auto/f_auto/q_auto/v1/gc-v1/paris-pass/attractions/120?_a=BAVAZGE70
    :alt: Exemple image 1
    :width: 300px
    :align: right
