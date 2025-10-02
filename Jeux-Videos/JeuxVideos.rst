@@ -29,8 +29,6 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/The-Last-Of-Us/the-last-of-us-1
    Console/The-Last-Of-Us/the-last-of-us-2
 
-
-
    Pc/hollow-knight
    Pc/Minecraft/minecraft
    Pc/the-finals
@@ -38,6 +36,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Elden-Ring/elden-ring
    Pc/league-of-legends
    Pc/geometry-dash
+   Pc/Valorant/valorant
    Pc/Dead-by-Daylight/dead-by-daylight.rst
    Pc/Stardew-Valley
    Pc/Subnautica/Subnautica
@@ -47,7 +46,6 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/roblox
    Pc/Rocket-League
    Pc/Straftat
-
 
    Mobile/candy-crush
    Mobile/clash-royale
