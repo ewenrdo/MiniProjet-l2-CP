@@ -41,4 +41,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Spiritualité/confident_woman
    TrueCrime/tremblez-crimes-froid
    Spiritualité/le-pouvoir-du-moment-present
+   Roman/l-apprenti-epouvanteur
    Spiritualité/la-bible
