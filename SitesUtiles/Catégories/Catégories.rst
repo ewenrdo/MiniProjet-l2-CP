@@ -13,7 +13,7 @@
    Sécurite-Informatique/Bitwarden
    Sécurite-Informatique/Haveibeenpwned
    Sécurite-Informatique/ToSDR
-   Sécurite-Informatique/VirusTotal
+   Sécurite-Informatique/Virustotal
 
    Transports/Bustrackr
 
