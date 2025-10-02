@@ -3,7 +3,7 @@ import os
 dirs = ["Action", "Documentaire", "Horreur", "Romance",
         "Comédie", "Drame", "Policier", "Science-Fiction", "Thriller"]
 
-PLACEHOLDER_NAME = ".placeholder"
+PLACEHOLDER_NAME = "_placeholder.rst"
 
 for d in dirs:
     os.makedirs(d, exist_ok=True)
