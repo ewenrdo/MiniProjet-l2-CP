@@ -25,7 +25,6 @@ Une fois que votre proposition est validée, soumettez votre contribution !
 
 **Contact** : Le site web / réseau social du café <br>
 **Publié par** : NOM et prénom <br>
-<br>
 
 
 > **AIDE**
