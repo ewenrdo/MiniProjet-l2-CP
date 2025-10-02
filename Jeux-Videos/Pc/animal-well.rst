@@ -40,6 +40,8 @@ Images
    :alt: Screenshot du jeu Animal Well
    :align: center
 
+\
+
 .. image:: https://cogconnected.com/wp-content/uploads/2024/05/Animal-Well-Review-1.jpg
    :alt: Screenshot du jeu Animal Well
    :align: center
