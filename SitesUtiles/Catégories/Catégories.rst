@@ -5,7 +5,7 @@
    3D/Thingiverse
 
    Productivité/Coolors
-   Productivité/Google-fonts
+   Productivité/GoogleFonts
    Productivité/Lucidchart
    Productivité/UI-colors
    Productivité/Undraw
