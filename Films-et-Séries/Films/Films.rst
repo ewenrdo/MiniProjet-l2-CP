@@ -12,3 +12,4 @@ Films
    Aventure/EnolaHolmes  
    Thriller/american-psycho
    Thriller/five-nights-at-freddy
+   Comédie/Beetlejuice
