@@ -42,15 +42,15 @@ Après les matchs, j’ai pu échanger avec les joueurs dans le clubhouse, profi
 Images
 ------
 
-.. image:: https://tse1.mm.bing.net/th/id/OIP.MI0k5O3JFgv0LUFtvZxHKgHaHa?cb=12&pid=Api
-   :alt: Terrain de paintball à Paris
+.. image:: https://upload.wikimedia.org/wikipedia/commons/5/5a/Paintball_game.jpg
+   :alt: Terrain de paintball
    :align: center
 
-.. image:: https://tse1.mm.bing.net/th/id/OIP.D6f-40Pl22AePlZfsbqetgHaFj?cb=12&pid=Api
+.. image:: https://upload.wikimedia.org/wikipedia/commons/f/fc/Paintball_forest_game.jpg
    :alt: Terrain forestier de paintball avec obstacles
    :align: center
 
-.. image:: https://tse1.mm.bing.net/th/id/OIP.uKaRUAXL5qznkAqQKMZS8wHaFj?cb=12&pid=Api
+.. image:: https://upload.wikimedia.org/wikipedia/commons/1/17/Paintball_players.jpg
    :alt: Joueurs sur un grand terrain de paintball
    :align: center
  
