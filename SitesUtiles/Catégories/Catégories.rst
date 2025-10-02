@@ -54,3 +54,4 @@
    Cosmétique/Marionnaud
    Cosmétique/Notino
    Cosmétique/Nose
+   Cosmétique/MyOrigines
