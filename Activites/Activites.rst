@@ -17,3 +17,4 @@ Cette section présente des suggestions d'activités, classées par genre.
    
    Culture-et-Arts/Orangerie
    Culture-et-Arts/ugc-cine-bercy
+   Loisirs-et-Divertissement/paintball
