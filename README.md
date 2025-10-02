@@ -4,7 +4,7 @@
 ![Pipeline status](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/badges/main/pipeline.svg)
 
 Version actuelle du guide:
-[pdf](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/jobs/artifacts/main/browse?job=compile_pdf)
+[pdf](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/jobs/artifacts/main/browse?job=compile_pdf_and_store_pdf)
 
 
 ## Liste des sections
