@@ -13,6 +13,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Animes/Mangas](https://moule.informatique.u-paris.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
 - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
 - [Cafés](https://moule.informatique.univ-paris-diderot.fr/hajji/l-2-conduite-projet-mini-projet-guide-cafe)
+- [Cuisine](https://moule.informatique.univ-paris-diderot.fr/bilieserban/cuisine)
 - [EtudesBoost](https://moule.informatique.univ-paris-diderot.fr/boulaich/l2-conduite-projet-mini-projet-guide-etudesboost)
 - [Films et Séries](https://moule.informatique.univ-paris-diderot.fr/bouajaj/l-2-conduite-projet-mini-projet-guide-series)
 - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
@@ -24,6 +25,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Structures E-Sport](https://moule.informatique.univ-paris-diderot.fr/nesi/l-2-conduite-projet-mini-projet-guide-structure-e-sport)
 - [Futurs Emplois](https://moule.informatique.univ-paris-diderot.fr/gadouche/l-2-conduite-projet-mini-projet-guide-futurs-emplois)
 - à compléter !
+
 
 ## Autres forks pour travailler sur l'organisation globale du projet:
 
