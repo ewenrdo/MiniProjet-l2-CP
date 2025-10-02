@@ -4,11 +4,17 @@
    3D/Makercase
    3D/Thingiverse
 
-   Productivité/Coolors
-   Productivité/GoogleFonts
+   IA/Mistral_AI.rst
+   IA/ChatGPT.rst
+   IA/DALL-E.rst
+   IA/ScriptMe
+
+   Productivité/Coloors
+   Productivité/Google-fonts
    Productivité/Lucidchart
    Productivité/UIColors
    Productivité/Undraw
+   Productivité/Excalidraw
 
    Sécurite-Informatique/Bitwarden
    Sécurite-Informatique/Haveibeenpwned
