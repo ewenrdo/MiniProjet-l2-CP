@@ -6,6 +6,7 @@
 
    IA/Mistral_AI.rst
    IA/ChatGPT.rst
+   IA/DALL-E.rst
 
    Productivité/Coloors
    Productivité/Google-fonts
