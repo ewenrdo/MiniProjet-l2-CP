@@ -11,7 +11,7 @@ Présentation
 
 **Genre** : Jazz
 
-🔗 Liens d'écoute
+Liens d'écoute
 ===================================
 
 **Apple Music** : lien vers Apple Music : https://music.apple.com/fr/album/nardis/583557863
