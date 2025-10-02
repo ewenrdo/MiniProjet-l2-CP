@@ -31,8 +31,7 @@ Images
 
 .. image:: https://ocean12.paris/wp-content/uploads/2024/12/Pistes.jpg
    :alt: Ocean12
-   :width: 300px
-   :align: right
+   :align: center
 
 
 Rédigé par NDENZAHO Maxime
