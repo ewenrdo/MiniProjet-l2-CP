@@ -6,7 +6,7 @@ Présentation
 
 **Groupe :** Sabaton
 
-**Type :** Single
+**Type :** Album (The Last Stand)
 
 **Date de sortie :** 19 août 2016
 
