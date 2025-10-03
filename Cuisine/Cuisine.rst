@@ -16,5 +16,5 @@ Bienvenue dans l'index des recettes
    Plats/Asiatiques/PouletFritJaponais
    Desserts/Tiramisu
    Desserts/Cheesecake
-   Plats/Européens/Fausse_carborana
+   Plats/Européens/Fausse-carbonara
 
