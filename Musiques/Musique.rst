@@ -18,3 +18,5 @@ Musiques
    Morceaux/R&B/ill-take-care-of-you
    Evènements/exemple
    Morceaux/Jazz/Nardis
+   Morceaux/Rap/mauvais-payeur
+   Artistes/exemple
