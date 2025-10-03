@@ -23,10 +23,10 @@ Musiques
 
    Morceaux/R&B/ill-take-care-of-you
 
-   Genres/ChansonFrancaise/Hexagone.rst
-   Genres/ChansonFrancaise/Societe-tu-m-auras-pas.rst
-   Genres/ChansonFrancaise/LesLoups.rst
-   Genres/ChansonFrancaise/AhLesSalauds.rst
+   Morceaux/ChansonsFrancaises/Hexagone.rst
+   Morceaux/ChansonsFrancaises/Societe-tu-m-auras-pas.rst
+   Morceaux/ChansonsFrancaises/LesLoups.rst
+   Morceaux/ChansonsFrancaises/AhLesSalauds.rst
 
    Evènements/exemple
    Morceaux/Jazz/Nardis
