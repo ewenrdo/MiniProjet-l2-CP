@@ -17,8 +17,6 @@ Présentation
 
 -Neuf : 100-200€     
 
-.. image:: https://png.pngtree.com/png-vector/20240810/ourmid/pngtree-immaculately-detailed-3d-shocked-emoji-presented-in-8k-resolution-with-a-png-image_13229019.png
-
 Editeur 
 -----------------------------------------
 Nintendo The Pokémon Compagny
@@ -48,7 +46,7 @@ Laissez vous charmer par les paysages de Hoenn et partez à l'aventure comme je 
 Logo Français du jeu
 -------------------------
 
-.. image:: Pokemon.png
+.. image:: https://www.pokepedia.fr/images/3/3e/Logo_Pokémon_Saphir_Alpha.png
 
 
 Signé
