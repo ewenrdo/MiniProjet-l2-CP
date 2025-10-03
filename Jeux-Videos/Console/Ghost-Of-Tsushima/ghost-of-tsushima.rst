@@ -1,5 +1,5 @@
 Ghost Of Tsushima
-=================
+====================
 
 Informations sur le jeu
 -----------------------
