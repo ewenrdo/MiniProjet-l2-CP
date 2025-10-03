@@ -1,6 +1,5 @@
-:orphan:
 
-📝 Présentation
+Présentation
 ===================================
 
 **Nom de l'événement** : < Nom du concert / festival >
@@ -15,7 +14,7 @@
 
 **Artistes principaux** : < Liste d’artistes ou groupes >
 
-🔗 Liens
+Liens
 ===================================
 
 **Site officiel** : `lien vers le site <https://>`  
