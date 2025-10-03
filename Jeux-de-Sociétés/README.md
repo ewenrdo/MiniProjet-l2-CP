@@ -37,6 +37,8 @@ Si vous voulez rajouter une catégorie faite un ticket et une merge request
 * **Difficulté des règles :** Facile / Moyenne / Difficile  
 * **Temps de jeu :** XX H/min  
 
+* **Avis :** :
+
 **Signé :** Votre prénom/nom
 
 
