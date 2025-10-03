@@ -1,6 +1,7 @@
 #IGNORER DES REPERTOIRES
 _build/
 _templates/
+public/
 # _static/
 
 #IGNORER DES FICHIERS
