@@ -1,4 +1,4 @@
-.. _livres_main:
+grow.. _livres_main:
 
 Livres
 ======
@@ -19,7 +19,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Fantaisie/harry-potter-1
    Fantaisie/le-seigneur-des-anneaux
    Philosophie/dowek-prejuges
-   Poésie/baudelaire-fleurs-du-mal
+   Poesie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
    Roman/as-long-as-the-lemon-trees-grow
@@ -34,13 +34,13 @@ Cette section présente des suggestions de livres, classées par genre.
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
    Science-fiction/dune
-   Théâtre/antigone
-   Théâtre/incendies
-   Théâtre/un-chapeau-de-paille-d-italie
-   Théâtre/douze-hommes-en-colere
-   Spiritualité/confident_woman
+   Theatre/antigone
+   Theatre/incendies
+   Theatre/un-chapeau-de-paille-d-italie
+   Theatre/douze-hommes-en-colere
+   Spiritualite/confident_woman
    TrueCrime/tremblez-crimes-froid
-   Spiritualité/le-pouvoir-du-moment-present
+   Spiritualite/le-pouvoir-du-moment-present
    Roman/l-apprenti-epouvanteur
-   Spiritualité/la-bible
+   Spiritualite/la-bible
    Fantaisie/RedQueen

@@ -12,6 +12,7 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    :caption: Contents
 
    preface
+   Activites/Activites
    Anime-Manga/Anime-Manga
    Cuisine/Cuisine
    Livres/Livres
@@ -20,10 +21,9 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    SitesUtiles/SitesUtiles
    Applications/Applications
    Restaurants/Restaurants
-   Films-et-Séries/Films-Séries
+   Films-et-Series/Films-Series
    Structures-E-Sport/Structures
    EtudesBoost/EtudesBoost
    FuturesEmplois/FutursEmplois  
-   Activites/Activites
-   Cafés/Cafes
-   Jeux-de-Sociétés/Jeux-de-Sociétés
+   Cafes/Cafes
+   Jeux-de-Societes/Jeux-de-Societes
