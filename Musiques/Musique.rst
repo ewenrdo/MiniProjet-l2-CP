@@ -30,6 +30,7 @@ Musiques
 
    Morceaux/Metal/PrimoVictoria.rst
    Morceaux/Metal/Bismark.rst
+   Morceaux/Metal/ToHellAndBack.rst
 
    Evènements/exemple
    Morceaux/Jazz/Nardis
