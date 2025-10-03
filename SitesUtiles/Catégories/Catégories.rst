@@ -64,3 +64,7 @@
    Mode/PikeBrothers
    Mode/Sunspel
    Mode/AlexMill
+   Mode/Patagonia
+   Mode/MountainHardwear
+   Mode/OurLegacy
+   Mode/Fjällräven
