@@ -29,10 +29,11 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Street-Fighter-2/street-fighter-2
    Console/The-Last-Of-Us/the-last-of-us-1
    Console/The-Last-Of-Us/the-last-of-us-2
-   Console/demons-souls.rst
+   Console/demons-souls
    Console/Zelda-Breath-of-the-wild
    Console/Professor-Layton
    Console/Pokemon-Saphir-Alpha/Pokemon-Saphir-Alpha
+   Console/Fifa-24/fifa-24
 
 
 
@@ -63,6 +64,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Balatro	
    Pc/Portal
    Pc/Portal2
+   Pc/super-hexagon
 
    Mobile/candy-crush
    Mobile/Clash-of-clans/clash-of-clans
@@ -74,3 +76,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/afk-arena
    Mobile/brawl-stars
    Mobile/MobileLegends.rst
+   Mobile/dbz-dokkanbattle
