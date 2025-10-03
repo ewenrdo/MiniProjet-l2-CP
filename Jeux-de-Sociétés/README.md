@@ -32,13 +32,17 @@ Si vous voulez rajouter une catégorie faite un ticket et une merge request
 ## Format de contribution
 
 * **Titre du jeu :** Nom du jeu
-* **Catégorie :** duo, coopératifs, Eurogames, entre ami ou familiaux
+* ** Type :** jeu de Plateau/ Carte/ Adresse/ Connaissance/ Mémoire/ Logique
+* **Catégorie :** duo, coopératifs, Eurogames ou familiaux
 * **Difficulté des règles :** Facile / Moyenne / Difficile  
 * **Temps de jeu :** XX H/min  
 
-
 **Signé :** Votre prénom/nom
 
+
+## Attention 
+
+Il ne peut y avoir qu'un type de jeu mais plusieurs catégories.
 
 ## Organisation des fichiers .rst  
 
