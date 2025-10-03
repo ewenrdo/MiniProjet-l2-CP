@@ -31,6 +31,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/The-Last-Of-Us/the-last-of-us-2
    Console/demons-souls.rst
    Console/Professor-Layton
+   Console/Pokemon-Saphir-Alpha/Pokemon-Saphir-Alpha
+
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
