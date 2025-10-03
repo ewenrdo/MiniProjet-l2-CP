@@ -19,6 +19,9 @@ extensions = []
 templates_path = ['_templates']
 exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '**/exemple.rst', '**/exemples.rst']
 
+suppress_warnings = ['toc.excluded']
+
+
 language = 'fr'
 
 # -- Options for HTML output -------------------------------------------------
