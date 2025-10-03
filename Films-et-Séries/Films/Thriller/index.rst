@@ -1,5 +1,5 @@
 Thriller
-=====
+===========
 
 .. toctree::
     :maxdepth: 2

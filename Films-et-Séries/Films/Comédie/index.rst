@@ -1,5 +1,5 @@
 Comédie
-=====
+===========
 
 .. toctree::
     :maxdepth: 2
