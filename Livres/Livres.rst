@@ -18,6 +18,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Dystopie/1984
    Fantaisie/harry-potter-1
    Fantaisie/le-seigneur-des-anneaux
+   Fantaisie/Terremer
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
