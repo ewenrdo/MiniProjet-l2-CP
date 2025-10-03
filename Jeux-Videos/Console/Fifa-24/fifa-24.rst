@@ -41,8 +41,8 @@ Le gameplay de *FIFA 24* met l’accent sur la fluidité et le réalisme :
 Images
 ---------
 
-.. image:: fifa24-cover.jpg
-.. image:: fifa24-gameplay.jpg
+.. image:: fifa24-cover.png
+.. image:: fifa24-gameplay.png
 
 ---
 
