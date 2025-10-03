@@ -11,7 +11,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Exemple/exemple
+   exemple
 
    Console/expedition-33
    Console/Resident-Evil-Village/resident-evil-village
@@ -33,6 +33,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Zelda-Breath-of-the-wild
    Console/Professor-Layton
    Console/Ghost-Of-Tsushima
+
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
