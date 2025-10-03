@@ -57,6 +57,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Undertale
 
    Mobile/candy-crush
+   Mobile/Clash-of-clans/clash-of-clans
    Mobile/clash-royale
    Mobile/altos-adventure
    Mobile/subway-surfers
@@ -64,3 +65,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/GenshinImpact/GenshinImpact.rst
    Mobile/afk-arena
    Mobile/brawl-stars
+   Mobile/MobileLegends.rst
