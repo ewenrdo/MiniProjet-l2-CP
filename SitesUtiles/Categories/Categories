@@ -1,8 +1,10 @@
 .. toctree::
    :maxdepth: 2
+   :caption: Categories
 
    3D/Makercase
    3D/Thingiverse
+
    IA/MistralAI
    IA/ChatGPT
    IA/DALL-E
@@ -55,7 +57,6 @@
    Voyages/Seatguru
    Voyages/Skyscanner
 
-
    Mode/Zalando
    Mode/Wrangler
    Mode/Bexley
@@ -67,7 +68,7 @@
    Mode/Patagonia
    Mode/MountainHardwear
    Mode/OurLegacy
-   Mode/Fjällräven
+   Mode/Fjallraven
 
    Cosmetique/Fragrantica
    Cosmetique/Marionnaud
@@ -75,4 +76,3 @@
    Cosmetique/Nose
    Cosmetique/MyOrigines
    Cosmetique/Parfumdo
-
