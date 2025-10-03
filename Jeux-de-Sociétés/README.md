@@ -1,7 +1,7 @@
 # Jeux de Sociétés
 
 Bienvenue dans le projet Jeux de Sociétés !  
-Ce projet a pour objectif de recenser vos jeux de sociétés préférés, qu'ils soient coopératifs, eurogames ou familiaux.
+Ce projet a pour objectif de recenser vos jeux de sociétés préférés, qu'ils soient en duos, coopératifs, eurogames ou familiaux.
 
 ## Objectifs
 
@@ -25,10 +25,14 @@ Ce projet a pour objectif de recenser vos jeux de sociétés préférés, qu'ils
 
 ---
 
+## Rajout de catégorie 
+
+Si vous voulez rajouter une catégorie faite un ticket et une merge request 
+
 ## Format de contribution
 
 * **Titre du jeu :** Nom du jeu
-* **Type :**  coopératifs, Eurogames, entre ami ou familiaux
+* **Catégorie :** duo, coopératifs, Eurogames, entre ami ou familiaux
 * **Difficulté des règles :** Facile / Moyenne / Difficile  
 * **Temps de jeu :** XX H/min  
 
