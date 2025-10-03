@@ -1,7 +1,7 @@
-Titre de l'Œuvre
+K-on
 ================
 
-© [2009] [Kakifly] / [Houbunsha]
+© 2009 Kakifly / Houbunsha
 
 **Genre/Thème :** Comédie , Moe , School Life , Slice of Life , Amitié , Club , Musique , Ecole
 **Date de publication :** 02/04/2009  
