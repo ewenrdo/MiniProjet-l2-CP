@@ -23,5 +23,7 @@ Pour indexer une recette, Modifier le fichier NomCategorie.rst
    Boissons/chocolat-chaud
    Plats/Américains/MarinadeDeBoeuf
    Plats/Asiatiques/PouletFritJaponais
+
+   
    Plats/Asiatiques/Ailes-Poulet-Saté
    (création de la recette Poulet Saté)
