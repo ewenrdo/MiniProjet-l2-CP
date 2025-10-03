@@ -59,3 +59,8 @@
    Mode/Zalando
    Mode/Wrangler
    Mode/Bexley
+   Mode/DemossaStore
+   Mode/JosephT
+   Mode/PikeBrothers
+   Mode/Sunspel
+   Mode/AlexMill
