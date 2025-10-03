@@ -16,7 +16,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Cuisine](https://moule.informatique.univ-paris-diderot.fr/bilieserban/cuisine)
 - [EtudesBoost](https://moule.informatique.univ-paris-diderot.fr/boulaich/l2-conduite-projet-mini-projet-guide-etudesboost)
 - [Films et Séries](https://moule.informatique.univ-paris-diderot.fr/bouajaj/l-2-conduite-projet-mini-projet-guide-series)
-- [Jeux de bar](https://gitlab.informatique.univ-paris-diderot.fr/nedelec/l2-conduite-projet-mini-projet-guide)
+- [Jeux de bar](https://moule.informatique.univ-paris-diderot.fr/nedelec/l2-conduite-projet-mini-projet-guide)
 - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
 - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
 - [Musées & Expos](https://moule.informatique.univ-paris-diderot.fr/loriot/l2-conduite-projet-mini-projet-guide-musees-expos)
