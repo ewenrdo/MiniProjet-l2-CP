@@ -4,16 +4,28 @@
    3D/Makercase
    3D/Thingiverse
 
-   Productivité/Coloors
-   Productivité/Google-fonts
-   Productivité/Lucidchart
-   Productivité/UI-colors
-   Productivité/Undraw
+   IA/Mistral_AI.rst
+   IA/ChatGPT.rst
+   IA/DALL-E.rst
+   IA/ScriptMe
 
-   Sécurite-Informatique/Bitwarden
-   Sécurite-Informatique/Haveibeenpwned
-   Sécurite-Informatique/ToSDR
-   Sécurite-Informatique/Virustotal
+   Productivité/Coolors
+   Productivité/GoogleFonts
+   Productivité/Lucidchart
+   Productivité/UIColors
+   Productivité/Undraw
+   Productivité/Excalidraw
+
+   Informatique/Bitwarden
+   Informatique/Haveibeenpwned
+   Informatique/ToSDR
+   Informatique/Virustotal
+   Informatique/HackerNews
+   Informatique/TechCrunch
+   Informatique/Stackoverflow
+   Informatique/W3Schools
+   Informatique/Redhat
+   Informatique/MDN_WebDocs
 
    Transports/Bustrackr
 
