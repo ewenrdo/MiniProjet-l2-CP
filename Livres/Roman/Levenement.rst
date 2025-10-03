@@ -47,4 +47,5 @@ Rédigé par GIALLO Mattéo
 Références
 ----------
 
-- Sources image: https://img.livraddict.com/covers/464/464628//couv33258127.jpg
+- Source informations: https://fr.wikipedia.org/wiki/L%27%C3%89v%C3%A9nement_(r%C3%A9cit)
+- Source image: https://img.livraddict.com/covers/464/464628//couv33258127.jpg
