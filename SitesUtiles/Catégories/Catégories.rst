@@ -55,3 +55,7 @@
    Voyages/Puffinmaps
    Voyages/Seatguru
    Voyages/Skyscanner
+
+   Mode/Zalando
+   Mode/Wrangler
+   Mode/Bexley
