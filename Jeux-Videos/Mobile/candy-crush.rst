@@ -30,7 +30,7 @@ Le jeu devient frustrant car certains niveaux pariassent plus bases sur la chanc
 
 Auteur
 ------
- Rédigé par Rawoa KHORCHID
+Rédigé par Rawoa KHORCHID
 
 
 Références

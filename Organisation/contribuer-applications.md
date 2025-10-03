@@ -18,17 +18,17 @@ Avant de commencer à coder ou à écrire un fichier :
 - Dans **votre** fork, créez une nouvelle branche à partir de `main` :
 
      ```bash
-     git checkout -b nom-de-votre-contribution
+     git checkout -b nom-de-votre-branche
      ```
 
   ##### Ensuite
 - Ajoutez ou modifiez les fichiers .rst nécessaires (par ex. une nouvelle application dans `Applications/`).
-- Respectez la structure proposée (voir dossier `Applications` pour un exemple).
+- Respectez la structure proposée (voir dossier `Applications` pour un exemple), ne pas utiliser les accents, les espaces pour les nom du fichier/dossier qui doivent aussi commencer par une majuscule.
 - Commitez avec un message clair:
      ```bash
      git add Applications/ma-super-appli.rst
      git commit -m "Ajout de l'application Ma Super Appli"
-     git push origin ajout-nom-application
+     git push origin nom-de-votre-branche
      ```
 ## 4. Ouvrir un Merge Request(MR)
 - Créez une Merge Request vers la branche `main` de **CE fork** *Applications* (donc pas votre fork).
