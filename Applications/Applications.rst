@@ -22,4 +22,6 @@ Applications
    Personnel/Santé/Alimentation/Yuka 
    Personnel/Finance/Revolut
    Professionel/Communication/Discord
+   Personnel/Divertissement/Réseaux_sociaux/Snapchat
+   Personnel/Divertissement/Réseaux_sociaux/Instagram
    Personnel/Divertissement/Plateforme_Streaming/Twitch
