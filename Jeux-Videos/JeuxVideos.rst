@@ -53,6 +53,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Wizard101
    Pc/animal-well.rst
    Pc/Undertale
+   Pc/Sons-Of-The-Forest
 
    Mobile/candy-crush
    Mobile/Clash-of-clans/clash-of-clans
