@@ -22,5 +22,6 @@ Musiques
    Genres/R&B/ill-take-care-of-you
 
    Genres/Punk/MortAuxCons.rst
+   Genres/Punk/JeSuisDemocratieVer2017.rst
 
    Evènements/exemple
