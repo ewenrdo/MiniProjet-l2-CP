@@ -35,7 +35,7 @@ Musiques
    Morceaux/Metal/Sparta.rst
 
    Evènements/exemple
-   Morceaux/Jazz/Nardis
    Morceaux/Pop/delete-that
+   Morceaux/exemple.rst
    Morceaux/Rap/mauvais-payeur
    Artistes/exemple
