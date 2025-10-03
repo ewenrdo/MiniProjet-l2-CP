@@ -29,7 +29,11 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Street-Fighter-2/street-fighter-2
    Console/The-Last-Of-Us/the-last-of-us-1
    Console/The-Last-Of-Us/the-last-of-us-2
+<<<<<<< HEAD
    Console/Professor-Layton
+=======
+   Console/demons-souls.rst
+>>>>>>> jeux-fork/main
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
@@ -50,6 +54,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Straftat
    Pc/DELTARUNE
    Pc/Wizard101
+   Pc/animal-well.rst
+   Pc/Undertale
 
    Mobile/candy-crush
    Mobile/clash-royale
