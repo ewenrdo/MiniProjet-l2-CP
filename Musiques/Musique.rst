@@ -23,5 +23,6 @@ Musiques
 
    Genres/Punk/MortAuxCons.rst
    Genres/Punk/JeSuisDemocratieVer2017.rst
+   Genres/Punk/EnversEtContreTous.rst
 
    Evènements/exemple
