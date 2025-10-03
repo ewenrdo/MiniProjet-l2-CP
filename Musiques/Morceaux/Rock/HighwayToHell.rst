@@ -1,12 +1,9 @@
-
-Présentation
+Highway To Hell
 ===================================
-
-**Titre** :  ..Highway To Hell
 
 **Artiste** :  AC/DC
 
-**Type** :  ..Single (extrait de l'album Highway to Hell)
+**Type** :  Single (extrait de l'album Highway to Hell)
 
 **Sortie** :  27 juillet 1979
 
