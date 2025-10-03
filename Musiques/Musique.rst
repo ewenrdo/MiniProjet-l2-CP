@@ -1,4 +1,4 @@
-.. _Musiques_main:
+
 
 Musiques
 ====================
@@ -12,3 +12,9 @@ Musiques
    Morceaux/MusiqueAlgerienne/Kabyle/kabyle
    Morceaux/MusiqueAlgerienne/Rai/rai
    Morceaux/exemple
+   Morceaux/Rock/HighwayToHell
+   Morceaux/Rock/DanceOfMaya
+   Morceaux/Jazz/GodBlessTheChild
+   Morceaux/R&B/ill-take-care-of-you
+   Evènements/exemple
+   Morceaux/Jazz/Nardis
