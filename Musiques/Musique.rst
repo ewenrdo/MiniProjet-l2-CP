@@ -8,23 +8,23 @@ Musiques
    :maxdepth: 2
    :caption: Contents
 
-   Genres/Pop/one_more_time
+   Morceaux/Pop/one_more_time
 
-   Genres/MusiqueAlgerienne/Kabyle/kabyle
-   Genres/MusiqueAlgerienne/Rai/rai
+   Morceaux/MusiqueAlgerienne/Kabyle/kabyle
+   Morceaux/MusiqueAlgerienne/Rai/rai
 
-   Genres/Rock/HighwayToHell
-   Genres/Rock/DanceOfMaya
+   Morceaux/Rock/HighwayToHell
+   Morceaux/Rock/DanceOfMaya
 
-   Genres/Jazz/GodBlessTheChild
-   Genres/Jazz/Nardis
+   Morceaux/Jazz/GodBlessTheChild
+   Morceaux/Jazz/Nardis
 
-   Genres/R&B/ill-take-care-of-you
+   Morceaux/R&B/ill-take-care-of-you
 
-   Genres/Punk/MortAuxCons.rst
-   Genres/Punk/JeSuisDemocratieVer2017.rst
-   Genres/Punk/EnversEtContreTous.rst
-   Genres/Punk/PertesEtFracas.rst
+   Morceaux/Punk/MortAuxCons.rst
+   Morceaux/Punk/JeSuisDemocratieVer2017.rst
+   Morceaux/Punk/EnversEtContreTous.rst
+   Morceaux/Punk/PertesEtFracas.rst
 
    Evènements/exemple
    Morceaux/Jazz/Nardis
