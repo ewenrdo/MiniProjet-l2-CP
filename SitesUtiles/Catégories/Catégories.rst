@@ -9,6 +9,7 @@
    IA/DALL-E.rst
    IA/ScriptMe
    IA/UndetectableAI
+   IA/MidJourney
 
    Design/Canva
    Design/CorelDRAW
@@ -16,6 +17,7 @@
    Design/Figma
    Design/Lucidchart
    Design/RemoveBG
+   Design/PhotoPea
 
    Bons Plans/Dealabs
    Bons Plans/StudentBeans
@@ -39,6 +41,10 @@
    Informatique/MDN_WebDocs
 
    Transports/Bustrackr
+   Transports/SncfConnect
+   Transports/IleDEFranceMobilite
+   Transports/CartoTchoo
+   Transports/BonjourRATP
 
    Voyages/Alltrails
    Voyages/Countrycode
