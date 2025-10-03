@@ -4,29 +4,26 @@ Douze hommes en colère
 Présentation
 ------------
 
-**Auteur :** Reginald Rose
+**Auteur :** Reginald Rose  
 
+**Date de publication :** 1954  
 
-**Date de publication :** 1954
+**Prix :** 14 €  
 
-
-**Prix :** 14 €
-
-
-**Éditeur :** L’Arche Éditeur
+**Éditeur :** L’Arche Éditeur  
 
 
 Histoire
 --------
 
-Un jury de 12 hommes doit décider du sort d’un accusé dans une affaire de meurtre. Toute l’action se déroule dans une seule pièce (huis clos), et la tension dramatique vient des débats, des préjugés et des conflits entre les jurés.
+Un jury de 12 hommes doit décider du sort d’un accusé dans une affaire de meurtre.  
+Toute l’action se déroule dans une seule pièce (huis clos), et la tension dramatique vient des débats, des préjugés et des conflits entre les jurés.  
 
 
 Proposé par
 -----------
 
 Rédigé par NDENZAHO Maxime
-
 
 Références
 ----------

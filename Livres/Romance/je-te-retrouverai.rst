@@ -43,4 +43,4 @@ Histoire
   but : **le retrouver**.
 | Elle découvre alors que Chris est devenu criminel et membre d’un gang.
   Pour l’approcher, elle doit infiltrer le gang sous couverture… en se
-  faisant passer pour sa petite amie.
+  faisant passer pour sa petite amie.sphinx-build -b html . _build -W
