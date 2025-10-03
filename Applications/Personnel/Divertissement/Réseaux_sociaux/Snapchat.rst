@@ -1,7 +1,6 @@
-Nom de l'application
+Snapchat
 ====================
 
-Snapchat
 
 Éditeur
 -------

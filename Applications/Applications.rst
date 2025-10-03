@@ -23,3 +23,4 @@ Applications
    Personnel/Finance/Revolut
    Professionel/Communication/Discord
    Personnel/Divertissement/Réseaux_sociaux/Snapchat
+   Personel/Divertissement/Réseaux_sociaux/Instagram
