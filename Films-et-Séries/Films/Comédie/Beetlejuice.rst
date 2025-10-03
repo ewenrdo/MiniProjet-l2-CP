@@ -33,7 +33,7 @@ Distribution principale
 Avis personnel
 ------------------
 
-Beetlejuice fut l'un des premiers films de Tim Burton que j'ai regardé avec Sleepy Hollow et cela m'a vraiment permis de découvrir son univers. Un univers qui m'a plu de part son originalité et de son humour. Le film est très distrayant et simple et j'ai beaucoup apprécié la présence de stop motion dans une scène du film. De manière général, c'est un film très appréciable à regarder et pour les personnes qui n'ont regardé aucun film de Tim Burton, Je recommande de commencer par ce film. 
+Beetlejuice fut l'un des premiers films de Tim Burton que j'ai regardé avec Sleepy Hollow et cela m'a vraiment permis de découvrir son univers. Un univers qui m'a plu de par son originalité et son humour. Le film est très distrayant et simple, et j'ai beaucoup apprécié la présence de stop motion dans l'une des scènes. De manière générale, c'est un film très agréable à regarder et pour les personnes qui n'ont encore vu aucun film de Tim Burton, je recommande de commencer par ce film. 
 
 ---
 
