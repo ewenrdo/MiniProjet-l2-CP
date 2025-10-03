@@ -23,6 +23,7 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    Films-et-Séries/Films-Séries
    Structures-E-Sport/Structures
    EtudesBoost/EtudesBoost
+   EtudesBoost/Méthodes_de_révision/index
    FuturesEmplois/FutursEmplois  
    Activites/Activites
    Cafés/Cafes
