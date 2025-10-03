@@ -14,3 +14,4 @@ Bienvenue dans la section Jeux de Sociétés !
    Mémoire/Mémoire
    Plateau/Plateau
    Exemple/Exemple
+   Exemple/exemple
