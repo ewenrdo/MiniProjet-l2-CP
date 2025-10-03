@@ -11,7 +11,9 @@ Bienvenue dans l'index des recettes
 
    exempleRecette
    Desserts/Canneles
-   Boissons/chocolat-chaud
+   Boissons/Chaudes/chocolat-chaud
+   Boissons/Alcoolisées/Mojito
+   Boissons/Smoothies/Smoothie_fraises
    Plats/Américains/MarinadeDeBoeuf
    Plats/Asiatiques/PouletFritJaponais
    Desserts/Tiramisu
