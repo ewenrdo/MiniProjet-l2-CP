@@ -18,7 +18,7 @@ Cette section présente des suggestions d'activités, classées par genre.
   
 
    Loisirs-et-Divertissements/ocean-12
-   Loisirs-et-Divertissements/Foire-du-trone
+   Loisirs-et-Divertissements/foire-du-trone
 
    Sport-et-plein-air/barques-lac-daumesnil
    Culture-et-Arts/fondation-louis-vuitton
