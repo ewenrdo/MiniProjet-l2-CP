@@ -13,5 +13,4 @@ Bienvenue dans la section Jeux de Sociétés !
    Logique/Logique
    Mémoire/Mémoire
    Plateau/Plateau
-   Exemple/Exemple
    Exemple/exemple
