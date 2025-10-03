@@ -1,20 +1,38 @@
-Azra Reed, Valentina
-====================
+Valentina
+=========
 
-On suit Valentina, une jeune femme qui pour protéger sa famille se retrouve plongée dans la violence des cartels mexicains. Peu à peu, elle découvre un monde dominé par la peur et le sang, où la survie exige des choix toujours plus difficiles. Alors qu'elle s'enfonce dans cette noirceur, sa seule lueur d'espoir devient Preto, le chef du cartel des Cruz. Ce choix scelle son destin.
+Présentation
+------------
 
-Éditions Hugo Roman, Collection Dark Romance
+**Auteur :** Azra Reed
 
-Date de parution: 09/10/2024
 
-Nombre de tomes: 4
+**Date de publication :** 9 octobre 2024
 
-ISBN: 
-- 9782755677416 (tome 1)
-- 9782755677423 (tome 2)
-- 9782755677690 (tome 3)
-- 9782755677706 (tome 4)
 
-Prix: environ 19,95 €
+**Éditeur :** Hugo Roman, Collection Dark Romance
 
-Proposé par Ouerghi Selma
+
+**Prix :** 19,95 €
+
+
+.. Une introduction à l'histoire du livre
+
+Histoire
+--------
+
+On suit Valentina, une jeune femme qui pour protéger sa famille se retrouve plongée dans la violence des cartels mexicains. Peu à peu, elle découvre un monde dominé par la peur et le sang, où la survie exige des choix toujours plus difficiles. Alors qu'elle s'enfonce dans cette noirceur, sa seule lueur d'espoir devient Preto, le chef du cartel des Cruz. Ce choix scelle son destin. Une série de 4 tomes qui mélange romance sombre et thriller intense dans l'univers impitoyable des cartels.
+
+
+Proposé par
+-----------
+
+Rédigé par Ouerghi Selma
+
+
+Références
+----------
+
+- Hugo Roman -> https://www.hugoetcie.fr
+
+.. ISBN tome 1: 9782755677416
