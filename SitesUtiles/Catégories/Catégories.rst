@@ -14,17 +14,10 @@
    Design/Figma
    Design/Lucidchart
 
-   Interface-Utilisateur/Coloors
-   Interface-Utilisateur/Google-fonts
-   Interface-Utilisateur/UI-colors
+   Interface-Utilisateur/Coolors
+   Interface-Utilisateur/GoogleFonts
+   Interface-Utilisateur/UIColors
    Interface-Utilisateur/Undraw
-
-   Productivité/Coolors
-   Productivité/GoogleFonts
-   Productivité/Lucidchart
-   Productivité/UIColors
-   Productivité/Undraw
-   Productivité/Excalidraw
 
    Informatique/Bitwarden
    Informatique/Haveibeenpwned
