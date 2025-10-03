@@ -16,6 +16,6 @@ Cette section présente des suggestions d'activités, classées par genre.
    Culture-et-Arts/fondation-jerome-seydoux-pathe
 
    Loisirs-et-Divertissements/ocean-12
-   Loisirs-et-Divertissements/Foire-du-Trone
+   Loisirs-et-Divertissements/Foire-du-trone
 
    Sport-et-plein-air/barques-lac-daumesnil
