@@ -32,7 +32,7 @@ Musiques
    Morceaux/Metal/Bismark.rst
    Morceaux/Metal/ToHellAndBack.rst
    Morceaux/Metal/TheLastStand.rst
-
+   Morceaux/Metal/Sparta.rst
 
    Evènements/exemple
    Morceaux/Jazz/Nardis
