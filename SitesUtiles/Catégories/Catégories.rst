@@ -15,6 +15,7 @@
    Design/Excalidraw
    Design/Figma
    Design/Lucidchart
+   Design/RemoveBG
 
    Bons Plans/Dealabs
    Bons Plans/StudentBeans
