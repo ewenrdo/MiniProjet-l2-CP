@@ -1,5 +1,5 @@
 Dokkan Battle
-===========
+============
 
 Présentation
 ------------
