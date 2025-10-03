@@ -13,5 +13,6 @@ Chaque structure est accompagné d'une brève description.
    
    Europe/karmine-corp
    Europe/GENTLE-MATES/gentle-mates
-   Amerique-du-Sud/loud/loud
+
+   Amerique-du-Sud/Loud/loud
    
