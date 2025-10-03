@@ -3,7 +3,6 @@
 
    3D/Makercase
    3D/Thingiverse
-
    IA/MistralAI
    IA/ChatGPT
    IA/DALL-E
@@ -56,9 +55,9 @@
    Voyages/Seatguru
    Voyages/Skyscanner
 
-   Cosmétique/Fragrantica
-   Cosmétique/Marionnaud
-   Cosmétique/Notino
-   Cosmétique/Nose
-   Cosmétique/MyOrigines
-   Cosmétique/Parfumdo
+   Cosmetique/Fragrantica
+   Cosmetique/Marionnaud
+   Cosmetique/Notino
+   Cosmetique/Nose
+   Cosmetique/MyOrigines
+   Cosmetique/Parfumdo
