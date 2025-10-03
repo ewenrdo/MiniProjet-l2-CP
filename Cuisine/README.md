@@ -30,7 +30,7 @@ Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https
 
 ## Format de contribution
 
-**regarder l'exemple.rst sur le projet 
+**regarder l'exempleRecette.rst sur le projet**
 
 
 
@@ -41,8 +41,8 @@ Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https
 
 Lorsqu'une nouvelle contribution est ajoutée, respectez les règles suivantes :
 
-### Si vous ajoutez un Anime/Manga dans une catégorie existante
-Placez votre fiche dans le fichier `.rst` correspondant à cette catégorie. Exemple : pour un shonen, insérez votre contenu dans `Shonen.rst`.
+### Si vous ajoutez une recette dans une catégorie existante
+Placez votre fiche dans le fichier `Cuisine.rst` correspondant. Exemple : pour une recette dans la categorie Boissons/ le fichier Cookie, insérez dans Cuisine.rst **Boissons/Cookie**  .
 
 ### Si vous créez une nouvelle catégorie
 1. Créez un fichier `.rst` avec le nom de la nouvelle catégorie.  
