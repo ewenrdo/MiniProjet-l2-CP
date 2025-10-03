@@ -16,3 +16,4 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    Data/data-engineer
    Data/data-scientist
    Cyber/ingénieur-en-cybersécurité
+   Cyber/Pentester
