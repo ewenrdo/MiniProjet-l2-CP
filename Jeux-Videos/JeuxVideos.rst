@@ -30,6 +30,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/The-Last-Of-Us/the-last-of-us-1
    Console/The-Last-Of-Us/the-last-of-us-2
    Console/demons-souls.rst
+   Console/Fifa-24/fifa-24
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
