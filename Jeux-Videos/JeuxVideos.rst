@@ -55,12 +55,9 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Wizard101
    Pc/animal-well.rst
    Pc/Undertale
-<<<<<<< HEAD
-   Pc/Balatro
-=======
    Pc/Silksong
    Pc/Sons-Of-The-Forest
->>>>>>> 2c412a645daef2f56d8ed7e7946d6df6c6a136d3
+   Pc/Balatro	
 
    Mobile/candy-crush
    Mobile/Clash-of-clans/clash-of-clans
