@@ -29,4 +29,4 @@ C'est un jeu très rafraichissant et amusant meme après un nombre important de 
 Un classique moderne qui a popularisé le principe du deckbuilding. 
 Accessible mais riche, il offre une grande rejouabilité grâce aux combinaisons variées de cartes.
 
-**Signé :**Sirius Lemaitre
+Signé : Sirius Lemaitre
