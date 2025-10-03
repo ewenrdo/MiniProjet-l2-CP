@@ -8,7 +8,7 @@ Musiques
    :maxdepth: 2
    :caption: Contents
 
-   Genres/Pop/one_more_time
-   Genres/MusiqueAlgerienne/Kabyle/kabyle
-   Genres/MusiqueAlgerienne/Rai/rai
-   Genres/exemple
+   Morceaux/Pop/one_more_time
+   Morceaux/MusiqueAlgerienne/Kabyle/kabyle
+   Morceaux/MusiqueAlgerienne/Rai/rai
+   Morceaux/exemple
