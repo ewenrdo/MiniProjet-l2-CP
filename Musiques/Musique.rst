@@ -34,6 +34,11 @@ Musiques
    Morceaux/Metal/TheLastStand.rst
    Morceaux/Metal/Sparta.rst
 
+   Morceaux/Punk/EnversEtContreTous.rst
+   Morceaux/Punk/JeSuisDemocratieVer2017.rst
+   Morceaux/Punk/MortAuxCons.rst
+   Morceaux/Punk/PertesEtFracas.rst
+
    Evènements/exemple
    Morceaux/Pop/delete-that
    Morceaux/exemple.rst
