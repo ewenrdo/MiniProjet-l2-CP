@@ -11,7 +11,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Exemple/exemple
+   exemple
 
    Console/expedition-33
    Console/Resident-Evil-Village/resident-evil-village
@@ -29,7 +29,9 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Street-Fighter-2/street-fighter-2
    Console/The-Last-Of-Us/the-last-of-us-1
    Console/The-Last-Of-Us/the-last-of-us-2
-   Console/roblox
+   Console/demons-souls.rst
+   Console/Professor-Layton
+
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
@@ -48,8 +50,13 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/roblox
    Pc/Rocket-League
    Pc/Straftat
+   Pc/DELTARUNE
+   Pc/Wizard101
+   Pc/animal-well.rst
+   Pc/Undertale
 
    Mobile/candy-crush
+   Mobile/Clash-of-clans/clash-of-clans
    Mobile/clash-royale
    Mobile/altos-adventure
    Mobile/subway-surfers
@@ -57,3 +64,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/GenshinImpact/GenshinImpact.rst
    Mobile/afk-arena
    Mobile/brawl-stars
+   Mobile/MobileLegends.rst
