@@ -40,6 +40,7 @@ Le gameplay est très simple. Vous avez 6 pièces qui apparaissent aléatoiremen
 .. image:: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Typical_Tetris_Game.svg/640px-Typical_Tetris_Game.svg.png
    :alt: Tetris gameplay
    :align: center
+   :height: 250px
 
 Critique personnelle
 --------------------
