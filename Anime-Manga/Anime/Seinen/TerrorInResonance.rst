@@ -1,5 +1,5 @@
 Terror In Resonance
-================
+===========================
 
 © 2014 Shinichirō Watanabe / MAPPA /Crunchyroll
 
