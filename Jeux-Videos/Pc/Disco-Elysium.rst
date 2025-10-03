@@ -47,7 +47,5 @@ Rédigé par BELKEBIR Kristian
 Références
 ----------
 
-
-- Site officiel -> https://jeu.exemple.com
-- Page du jeu sur Steam -> https://store.steampowered.com/exemple
+- Page du jeu sur Steam -> https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/
 
