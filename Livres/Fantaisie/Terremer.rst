@@ -53,12 +53,12 @@ Images
 ------
 .. Supprimez le "#" ci-dessous pour afficher l'image correctement
 
-   image:: https://media.hachette.fr/fit-in/780x1280/imgArticle/LGFLIVREDEPOCHE/2022/9782253189671-001-X.jpeg?source=web
+.. image:: https://media.hachette.fr/fit-in/780x1280/imgArticle/LGFLIVREDEPOCHE/2022/9782253189671-001-X.jpeg?source=web
    :alt: Couverture de Terremer
    :width: 300px
    :align: right
 
-   image:: https://kartokobri.wordpress.com/wp-content/uploads/2020/12/terremer1.png?w=1024
+   .. image:: https://kartokobri.wordpress.com/wp-content/uploads/2020/12/terremer1.png?w=1024
    :alt: Carte de Terremer
    :width: 300px
    :align: right
