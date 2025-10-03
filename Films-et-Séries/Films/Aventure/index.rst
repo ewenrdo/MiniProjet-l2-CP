@@ -1,5 +1,5 @@
 Aventure
-=====
+===========
 
 .. toctree::
     :maxdepth: 2

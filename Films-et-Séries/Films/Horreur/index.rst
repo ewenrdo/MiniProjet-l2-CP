@@ -1,5 +1,5 @@
 Horreur
-=====
+===========
 
 .. toctree::
     :maxdepth: 2
