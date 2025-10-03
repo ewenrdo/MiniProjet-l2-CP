@@ -8,6 +8,8 @@
    IA/ChatGPT.rst
    IA/DALL-E.rst
    IA/ScriptMe
+   IA/UndetectableAI
+
    Design/Canva
    Design/CorelDRAW
    Design/Excalidraw
