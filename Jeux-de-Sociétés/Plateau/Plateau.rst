@@ -6,4 +6,4 @@ Plateau
     :numbered:
     :maxdepth: 2		
  
-Catan
+    Catan
