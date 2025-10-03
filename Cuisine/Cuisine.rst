@@ -10,5 +10,8 @@ Bienvenue dans l'index des recettes
 
 
    exempleRecette
-   Apéros/Canneles.rst
+   Apéros/Canneles
+   Boissons/chocolat-chaud
+   Plats/Américains/MarinadeDeBoeuf
+   Plats/Asiatiques/PouletFritJaponais
 

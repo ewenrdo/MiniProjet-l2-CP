@@ -13,7 +13,7 @@ L’objectif est de partager nos **recettes** préférées, astuces et découver
 
 ## Comment contribuer ?
 
-Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/contribuer-anime-manga.md?ref_type=heads)
+Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/contribuer-cuisine.md?ref_type=heads)
 
 ---
 
