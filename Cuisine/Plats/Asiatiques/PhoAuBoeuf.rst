@@ -4,20 +4,20 @@ Pho au Boeuf (vietnamien)
 
 
 **Auteur**: WU Billy
-**Temps de prC)paration :** 15min
+**Temps de préparation :** 15min
 **Temps de cuisson :** 12min
-**DifficultC) :** Facile
+**Difficulté :** Facile
 **Pour :** 4 personnes
 
 
 
-IngrC)dients
+Ingrédients
 -----------
 
 - 1 morceau de gingembre
 - 1 petit bouquet de coriandre
-- 15cl de bouillon ou un bouillon prC)parC) avec 2 cubes de Maggi ou autre
-- 1 C)toile de badiane
+- 15cl de bouillon ou un bouillon préparé avec 2 cubes de Maggi ou autre
+- 1 étoile de badiane
 - 400g de boeuf maigre
 - 1 citron vert
 - 1 petit piment vert
@@ -27,22 +27,26 @@ IngrC)dients
 
 
 
-PrC)paration
+Préparation
 -----------
 
-1. Lavez, sC)chezn ciselez la ciboulette et la coriandre, C)mincez le piment, coupez le citron vert en 4 dans le sens de la longueur et mettez-les eb attente dans des coupelles.
-2. Portez C  C)bullition, le bouillon de boeuf, ajoutez l'C)toile de badiane, et le morceau de gingembre pelC) et C)mincC). Couvrez et laissez cuire doucement pendant 12 min .
-3. Couper
-4. Etc...
+1. Lavez, séchez,ciselez la ciboulette et la coriandre, émincez le piment, coupez le citron vert en 4 dans le sens de la longueur et mettez-les en attente dans des coupelles.
+2. Portez à ébullition, le bouillon de boeuf, ajoutez-y l'étoile de badiane, et le morceau de gingembre pelé et émincé. Couvrez et laissez cuire doucement pendant 12 min.
+3. Détaillez le boeuf en fine lamelles, aites cuire les nouilles de riz dans de l'eau bouillante salée, respectez les indications sur le paquet.
+4. Dans 4 grands bols versez 1 cuillerée à soupe de sauce Nuoc-mâm, egouttezles nouilles de riz,répartissez-les dans les bols, posez les lamelles de boeuf, et versez le bouillon de boeuf brûlant, parsemez de ciboulette et de corinadre. Servez aussitôt.
+5.Chacun ajoutera à son goût, citron vert,et piment. Bon appétit
 
 
 
 Astuces (facultatif)
 --------------------
 
-- Conseil personnel pour amC)liorer la recette
+- Ajoute un peu de sauce hoisin et de sriracha à table pour ajuster selon les goûts.
+
+- Quelques gouttes d’huile d’ail maison (ail frit dans de l’huile neutre) peuvent intensifier le parfum.
 
 
-
-RC)fC)rences
+Références
 ----------
+
+- https://www.marmiton.org/recettes/recette_soupe-pho_168639.aspx
