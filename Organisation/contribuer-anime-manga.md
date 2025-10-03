@@ -1,6 +1,6 @@
 # Guide de Contribution : Anime & Manga
 
-Bienvenue dans l’espace dédié aux passionnés d’anime et de manga !  
+Bienvenue dans l'espace dédié aux passionnés d'anime et de manga !  
 Ici, vous pouvez partager vos coups de cœur avec la communauté en suivant un processus simple.
 
 ---
@@ -9,8 +9,8 @@ Ici, vous pouvez partager vos coups de cœur avec la communauté en suivant un p
 
 | Étape | Action | Détails |
 |-------|--------|---------|
-| 1 | **Créer un ticket** | Proposez un anime/manga via l’onglet `Tickets` avec le label **Proposition Anime/Manga**.<br>Vérifiez avant qu’il n’existe pas déjà. |
-| 2 | **Attendre la validation** | L’équipe de modération passe en revue votre idée et vous donne le feu vert. |
+| 1 | **Créer un ticket** | Proposez un anime/manga via l'onglet `Tickets` avec le label **Proposition Anime/Manga**.<br>Vérifiez avant qu'il n'existe pas déjà. |
+| 2 | **Attendre la validation** | L'équipe de modération passe en revue votre idée et vous donne le feu vert. |
 | 3 | **Préparer votre fiche** | Rédigez un fichier `.rst` en suivant le format proposé (voir plus bas). |
 | 4 | **Ouvrir une branche** | Créez une branche au nom de votre œuvre, puis ajoutez-y votre fiche. |
 | 5 | **Merge Request** | Soumettez une MR pour fusionner votre travail sur `main`. |
@@ -24,43 +24,51 @@ Ici, vous pouvez partager vos coups de cœur avec la communauté en suivant un p
 Utilisez ce modèle Markdown (copiez-collez puis remplissez) :
 
 ```markdown
-# Titre de l'œuvre
-**Genre/Thème** : Shonen, Shojo, Seinen, Isekai...  
-**Date de publication** : AAAA-MM-JJ  
-**Épisodes/Chapitres** : Nombre total  
-**Auteur/Réalisateur** : Nom du créateur  
+Titre de l'Œuvre
+================
 
----
+© [Année] [Auteur/Créateur] / [Studio/Maison d'édition]
 
-## ★ Ma note
-Exemple : 4.5 / 5  
+**Genre/Thème :** Shonen, Shojo, Seinen, Isekai...
+**Date de publication :** JJ/MM/AAAA  
+**Épisodes/Chapitres :** Nombre total  
+**Auteur/Réalisateur :** Nom du créateur  
+**Ma note :** X/5
 
----
+Synopsis
+--------
 
-## Synopsis
-> Résumé court et accrocheur (3 à 5 lignes max)
+Résumé court et accrocheur (3 à 5 lignes maximum) décrivant l'histoire principale sans spoilers.
 
----
+Mon avis
+--------
 
-## Mon avis
-- Points forts  
-- Points faibles  
-- Pourquoi je le recommande
+Points forts :
 
----
+- Premier point fort important
+- Deuxième point fort notable  
+- Troisième élément apprécié
 
-## Public conseillé
-Exemple : “Si vous avez aimé Naruto, vous adorerez My Hero Academia !”
+Points faibles :
 
----
+- Premier défaut ou limitation
+- Deuxième aspect perfectible
 
-## Références
-- [Lien MyAnimeList](https://myanimelist.net/)
-- [Anime-Planet](https://www.anime-planet.com/)
+Public conseillé
+----------------
 
----
+Si vous avez aimé [Titre d'anime/manga similaire], vous adorerez [Titre de cette œuvre] !
 
-Signé : Votre prénom/pseudo
+Références
+----------
+
+- `Fiche MyAnimeList <https://myanimelist.net/>`_
+- `Fiche Anime-Planet <https://www.anime-planet.com/>`_
+
+Signé
+-----
+
+Votre Prénom/Pseudo
 ```
 
 ---
@@ -72,52 +80,79 @@ Signé : Votre prénom/pseudo
 - `Anime-Manga/Seinen/`
 - ...
 
-Choisissez le dossier correspondant au genre principal de l’œuvre.  
+Choisissez le dossier correspondant au genre principal de l'œuvre.  
 Si elle mélange plusieurs genres, sélectionnez celui qui vous semble le plus représentatif.
 
 ---
 
-### Exemple rempli
+## Organisation des fichiers .rst
+
+Lorsque vous ajoutez une nouvelle contribution, suivez ces règles d'organisation :
+
+### Si vous ajoutez un Anime/Manga existant dans une catégorie
+
+Ajoutez votre fiche au fichier `.rst` qui porte le nom de la catégorie.  
+Par exemple, pour un shonen, ajoutez votre contenu dans `Shonen.rst`.
+
+### Si vous créez une nouvelle catégorie
+
+1. Créez un fichier `.rst` portant le nom de la nouvelle catégorie
+2. Remontez récursivement l'arborescence et mettez à jour les fichiers `.rst` parents pour référencer votre nouvelle catégorie
+3. Consultez les fichiers `.rst` existants pour vous orienter sur la structure et le format à respecter
+
+---
+
+## Exemple rempli
 
 ```markdown
-# Fullmetal Alchemist: Brotherhood
-**Genre/Thème** : Shonen, Fantasy  
-**Date de publication** : 2009  
-**Épisodes/Chapitres** : 64 épisodes  
-**Auteur/Réalisateur** : Hiromu Arakawa / Yasuhiro Irie  
+My Hero Academia
+================
 
----
+© 2014 Kōhei Horikoshi / Bones
 
-## ★ Ma note
-5 / 5  
+**Genre/Thème :** Shonen, Super-héros, Action, School Life
+**Date de publication :** 03/04/2016  
+**Épisodes :** 138 + films  
+**Auteur/Réalisateur :** Kōhei Horikoshi  
+**Ma note :** 4.5/5
 
----
+Synopsis
+--------
 
-## Synopsis
-Deux frères alchimistes tentent de restaurer leur corps après une expérience interdite.  
-Ils découvrent alors un complot menaçant l’humanité tout entière.  
+Dans un monde où 80% de la population possède un super-pouvoir, Izuku Midoriya fait partie des 20% sans pouvoir.
+Son rêve de devenir un héros comme son idole All Might semble impossible, jusqu'au jour où le plus grand héros du monde
+lui choisit comme successeur et lui transmet son pouvoir légendaire.
 
----
+Mon avis
+--------
 
-## Mon avis
-- Narration parfaitement maîtrisée  
-- Personnages attachants et profonds  
-- Quelques épisodes de transition plus lents  
-- Un incontournable pour découvrir l’anime moderne  
+Points forts :
 
----
+- Développement des personnages exceptionnel
+- Système de pouvoirs cohérent et créatif
+- Équilibre parfait entre action et développement
+- Animation de qualité constante
 
-## Public conseillé
-Si vous avez aimé Naruto ou Hunter x Hunter, vous adorerez FMA:B !
+Points faibles :
 
----
+- Certains arcs répétitifs
+- Rythme parfois inégal
 
-## Références
-- [MyAnimeList](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood)
+Public conseillé
+----------------
 
----
+Si vous avez aimé Naruto ou One Piece, vous adorerez My Hero Academia !
 
-Signé : Alice
+Références
+----------
+
+- `Fiche MyAnimeList <https://myanimelist.net/anime/31964/Boku_no_Hero_Academia>`_
+- `Fiche Anime-Planet <https://www.anime-planet.com/anime/my-hero-academia>`_
+
+Signé
+-----
+
+All Might Fan
 ```
 
 ---
@@ -127,4 +162,4 @@ Signé : Alice
 - Utiliser des émojis (⭐) — utiliser ★ à la place  
 - Images avec droits d'auteur  
 - Caractères Unicode spéciaux  
-- Fichiers manquants  
+- Fichiers manquants
