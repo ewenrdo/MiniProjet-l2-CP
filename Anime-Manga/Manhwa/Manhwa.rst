@@ -10,3 +10,4 @@ Cette section présente les pages de manhwas, classées par genres
 
     RetourDansLeTemps/LaNouvelleCheffeDeClan.rst
     Action/GodOfHighschool.rst
+    Romance/Serena.rst
