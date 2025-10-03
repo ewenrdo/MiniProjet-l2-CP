@@ -26,7 +26,7 @@ Quatre ans avant la légalisation de la pilule contraceptive et douze ans avant 
 Critique personnelle
 --------------------
 
-J'ai beaucoup aimé ce roman autobiographique. L'autrice ne raconte pas seulement juste un avortement, mais réeelement tout les événements qu'il créer, et les conséquences sur sa vie. La peine et la détresse, mais aussi la détermination d'Annie Ernaux ont été très justement transmises.
+J'ai beaucoup aimé ce roman autobiographique. L'autrice ne raconte pas seulement juste un avortement, mais réellement tous les événements qu'il créer, et les conséquences sur sa vie. La peine et la détresse, mais aussi la détermination d'Annie Ernaux ont été très justement transmises.
 
 
 Images
