@@ -36,9 +36,10 @@ Préparation
 
 3. Détaillez le boeuf en fine lamelles, aites cuire les nouilles de riz dans de l'eau bouillante salée, respectez les indications sur le paquet.
 
-4. Dans 4 grands bols versez 1 cuillerée à soupe de sauce Nuoc-mâm, egouttezles nouilles de riz,répartissez-les dans les bols, posez les lamelles de boeuf, et versez le bouillon de boeuf brûlant, parsemez de ciboulette et de corinadre. Servez aussitôt.
+4. Dans 4 grands bols versez 1 cuillerée à soupe de sauce Nuoc-mâm, egouttez les nouilles de riz,répartissez-les dans les bols, posez les lamelles de boeuf,
+   et versez le bouillon de boeuf brûlant, parsemez de ciboulette et de corinadre. Servez aussitôt.
 
-5.Chacun ajoutera à son goût, citron vert,et piment.
+5. Chacun ajoutera à son goût, citron vert,et piment.
 
 
 
