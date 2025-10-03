@@ -1,4 +1,4 @@
-📝 Présentation
+Présentation
 ===================================
 
 **Titre** : < Titre du contenu >
@@ -11,7 +11,7 @@
 
 **Genre** : < Genre, Sous-genre >
 
-🔗 Liens d'écoute
+Liens d'écoute
 ===================================
 
 **Apple Music** : `lien vers Apple Music <https://>`

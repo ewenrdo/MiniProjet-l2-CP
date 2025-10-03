@@ -23,6 +23,7 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    Restaurants/Restaurants
    Films-et-Series/Films-Series
    Structures-E-Sport/Structures
+   Musiques/Musique
    EtudesBoost/EtudesBoost
    FuturesEmplois/FutursEmplois  
    Cafes/Cafes
