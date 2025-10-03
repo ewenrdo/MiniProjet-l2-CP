@@ -3,7 +3,6 @@
 
    3D/Makercase
    3D/Thingiverse
-
    IA/MistralAI
    IA/ChatGPT
    IA/DALL-E
@@ -55,3 +54,10 @@
    Voyages/Puffinmaps
    Voyages/Seatguru
    Voyages/Skyscanner
+
+   Cosmetique/Fragrantica
+   Cosmetique/Marionnaud
+   Cosmetique/Notino
+   Cosmetique/Nose
+   Cosmetique/MyOrigines
+   Cosmetique/Parfumdo
