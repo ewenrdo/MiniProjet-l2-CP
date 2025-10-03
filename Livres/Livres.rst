@@ -29,6 +29,8 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/le-chant-d-achille
    Roman/l-anomalie
    Roman/frigiel-et-fluffy
+   Roman/Levenement
+   Roman/mon-bel-oranger
    Romance/je-te-retrouverai
    Romance/la-femme-de-menage
    Romance/Valentina
@@ -44,3 +46,4 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/l-apprenti-epouvanteur
    Spiritualite/la-bible
    Fantaisie/RedQueen
+
