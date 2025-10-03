@@ -14,5 +14,6 @@ Bienvenue dans l'index des recettes
    Boissons/chocolat-chaud
    Plats/Américains/MarinadeDeBoeuf
    Plats/Asiatiques/PouletFritJaponais
-   Tiramisu
+   Desserts/Tiramisu
+   Desserts/Cheesecake
 
