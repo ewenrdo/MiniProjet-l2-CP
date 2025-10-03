@@ -1,7 +1,4 @@
-Canelés
-=======
-
-
+Titre de la recette : Canelés
 Auteur : Couvreux Lilou
 Temps de préparation : 15 min
 Temps de cuisson : 1h15 min
@@ -10,9 +7,6 @@ Difficulté : Moyenne
 Pour : 16 personnes
 
 Ingrédients :
--------------
-
-
 - 1/2 gousse de vanille
 - 1 cuillère à soupe de rhum
 - 100g de farine
@@ -24,8 +18,6 @@ Ingrédients :
 - 2 jaunes d'oeufs
 
 Préparation :
--------------
-
 
 Étape 1:
 Faire bouillir le lait avec la gousse de vanille préalablement fendue et égrainée et le beurre.
@@ -62,11 +54,7 @@ Déguster !
 
 
 Astuce (facultatif):
---------------------
-
 Il vaut mieux laisser la préparation toute une nuit avant de faire la cuisson.
 
 Références :
-------------
-
 https://www.marmiton.org/recettes/recette_canneles-bordelais_11439.aspx
