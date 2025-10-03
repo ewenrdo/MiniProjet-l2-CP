@@ -13,10 +13,18 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
 
    preface
    Anime-Manga/Anime-Manga
+   Cuisine/Cuisine
    Livres/Livres
+   Musees-Expos/Musees-Expos
    Jeux-Videos/JeuxVideos
    SitesUtiles/SitesUtiles
    Applications/Applications
+   Restaurants/Restaurants
    Films-et-Séries/Films-Séries
    Structures-E-Sport/Structures
    Musiques/Musique
+   EtudesBoost/EtudesBoost
+   FuturesEmplois/FutursEmplois  
+   Activites/Activites
+   Cafés/Cafes
+   Jeux-de-Sociétés/Jeux-de-Sociétés

@@ -8,20 +8,31 @@ Musiques
    :maxdepth: 2
    :caption: Contents
 
-   Genres/Pop/one_more_time
+   Morceaux/Pop/one_more_time
 
-   Genres/MusiqueAlgerienne/Kabyle/kabyle
-   Genres/MusiqueAlgerienne/Rai/rai
+   Morceaux/MusiqueAlgerienne/Kabyle/kabyle
+   Morceaux/MusiqueAlgerienne/Rai/rai
 
-   Genres/Rock/HighwayToHell
-   Genres/Rock/DanceOfMaya
+   Morceaux/Rock/HighwayToHell
+   Morceaux/Rock/DanceOfMaya
+   Morceaux/Rock/Mon-pere-etait-tellement-de-gauche.rst
+   Morceaux/Rock/Securite-de-l-emploi.rst
 
-   Genres/Jazz/GodBlessTheChild
-   Genres/Jazz/Nardis
+   Morceaux/Jazz/GodBlessTheChild
+   Morceaux/Jazz/Nardis
 
-   Genres/R&B/ill-take-care-of-you
+   Morceaux/R&B/ill-take-care-of-you
 
-   Genres/Metal/PrimoVictoria.rst
-   Genres/Metal/Bismark.rst
+   Morceaux/ChansonsFrancaises/Hexagone.rst
+   Morceaux/ChansonsFrancaises/Societe-tu-m-auras-pas.rst
+   Morceaux/ChansonsFrancaises/LesLoups.rst
+   Morceaux/ChansonsFrancaises/AhLesSalauds.rst
+
+   Morceaux/Metal/PrimoVictoria.rst
+   Morceaux/Metal/Bismark.rst
 
    Evènements/exemple
+   Morceaux/Jazz/Nardis
+   Morceaux/Pop/delete-that
+   Morceaux/Rap/mauvais-payeur
+   Artistes/exemple
