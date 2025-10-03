@@ -14,9 +14,12 @@ Cette section présente des suggestions d'activités, classées par genre.
    Culture-et-Arts/orangerie
    Culture-et-Arts/ugc-cine-bercy
    Culture-et-Arts/fondation-jerome-seydoux-pathe
+   Culture-et-Arts/atelier-des-lumieres
+  
 
    Loisirs-et-Divertissements/ocean-12
-   Loisirs-et-Divertissements/Foire-du-trone
+   Loisirs-et-Divertissements/foire-du-trone
 
    Sport-et-plein-air/barques-lac-daumesnil
    Loisirs-et-Divertissements/paintball
+   Culture-et-Arts/fondation_louis_vuitton
