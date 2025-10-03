@@ -20,6 +20,7 @@ Utilité réelle
 - Préparation complète au code de la route  
 - Réservation d’heures de conduite avec des moniteurs partenaires  
 - Accès flexible, à son rythme, depuis n’importe quel appareil  
+
 Catégorie
 ---------
 Éducation / Formation à la conduite
@@ -39,6 +40,6 @@ Appareils & systèmes compatibles
 Images
 ------
 .. image:: https://upload.wikimedia.org/wikipedia/fr/thumb/b/b7/Logo_EVS.png/960px-Logo_EVS.png
-   :alt: Logo En Voiture Simone  
-   :width: 150px  
-   :align: right  
+   :alt: Logo En Voiture Simone
+   :width: 150px
+   :align: right
