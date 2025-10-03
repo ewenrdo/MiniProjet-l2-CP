@@ -28,4 +28,5 @@ Applications
    Personnel/Education/Code_de_la_route/EnVoitureSimone
    Personnel/Education/ChatGPT
    Personnel/Education/TurboAi
+   Personnel/Divertissement/Plateforme_Streaming/Canal_plus
    Personnel/Education/Moodle
