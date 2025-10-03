@@ -5,9 +5,13 @@ Séries
    :maxdepth: 2
    :caption: Genres:
 
-   Policier/Casa-de-papel
-   Science-Fiction/Probleme3Corps
-   Drame/Suits
-   Drame/Greys-anatomy
-   Drame/Snowfall
-   Horreur/From
+   Action/index
+   Documentaire/index
+   Horreur/index
+   Romance/index
+   Comédie/index
+   Drame/index
+   Policier/index
+   Science-Fiction/index
+   Thriller/index
+
