@@ -17,4 +17,5 @@ EtudesBoost
    Motivation/Motivation
    Méthodes_de_révision/SQ3R
    Méthodes_de_révision/ActiveRecall
+   Bien_être_Gestion_du_stress/Bien_être_Gestion_du_stress
 
