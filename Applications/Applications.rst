@@ -13,6 +13,9 @@ Applications
    Personnel/Shopping/Unidays
    Personnel/Shopping/Tymo
    Personnel/Voyage-Transport/Bustrackr
+   Personnel/Voyage-Transport/BonjourRATP
+   Personnel/Voyage-Transport/IleDeFranceMobilites
+   Personnel/Voyage-Transport/SncfConnect
    Professionel/Productivité/Trello
    Personnel/Divertissement/Musique/Spotify
    Personnel/Divertissement/Plateforme_Streaming/Netflix  
