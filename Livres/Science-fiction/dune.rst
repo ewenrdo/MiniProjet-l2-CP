@@ -1,20 +1,6 @@
 Dune
 ====
 
-PHistoire
-
-Proposé par
------------
-
-Rédigé par Mr. DJATOUF  
-
-
-Références
-----------
-
-- Site officiel Dune Saga -> https://dunenovels.come déroule dans un futur lointain au sein d'un empire interstellaire. L'intrigue suit Paul Atréides, héritier d'une grande maison noble, envoyé avec sa famille sur la planète désertique Arrakis. Cette planète, unique source de l'« épice » – une ressource précieuse et vitale pour les voyages spatiaux – devient le centre d'enjeux politiques, religieux et écologiques. Entre trahisons, prophéties et luttes de pouvoir, Paul doit survivre et embrasser son destin, celui de devenir le messie attendu par le peuple autochtone, les Fremen. Le roman mêle science-fiction, philosophie, religion et écologie dans un univers riche et complexe.ation
-------------
-
 **Auteur :** Frank Herbert  
 
 **Date de publication :** 1965  
