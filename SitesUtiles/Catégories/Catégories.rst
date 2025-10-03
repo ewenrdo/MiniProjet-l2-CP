@@ -4,11 +4,12 @@
    3D/Makercase
    3D/Thingiverse
 
-   IA/Mistral_AI.rst
-   IA/ChatGPT.rst
-   IA/DALL-E.rst
+   IA/MistralAI
+   IA/ChatGPT
+   IA/DALL-E
    IA/ScriptMe
    IA/UndetectableAI
+   IA/MidJourney
 
    Design/Canva
    Design/CorelDRAW
@@ -16,16 +17,17 @@
    Design/Figma
    Design/Lucidchart
    Design/RemoveBG
+   Design/PhotoPea
 
-   Bons Plans/Dealabs
-   Bons Plans/StudentBeans
-   Bons Plans/TooGoodToGo
-   Bons Plans/Unidays
+   BonsPlans/Dealabs
+   BonsPlans/StudentBeans
+   BonsPlans/TooGoodToGo
+   BonsPlans/Unidays
 
-   Interface-Utilisateur/Coolors
-   Interface-Utilisateur/GoogleFonts
-   Interface-Utilisateur/UIColors
-   Interface-Utilisateur/Undraw
+   InterfaceUtilisateur/Coolors
+   InterfaceUtilisateur/GoogleFonts
+   InterfaceUtilisateur/UIColors
+   InterfaceUtilisateur/Undraw
 
    Informatique/Bitwarden
    Informatique/Haveibeenpwned
@@ -36,9 +38,13 @@
    Informatique/Stackoverflow
    Informatique/W3Schools
    Informatique/Redhat
-   Informatique/MDN_WebDocs
+   Informatique/MDN-WebDocs
 
    Transports/Bustrackr
+   Transports/SNCFConnect
+   Transports/IleDeFranceMobilite
+   Transports/CartoTchoo
+   Transports/BonjourRATP
 
    Voyages/Alltrails
    Voyages/Countrycode
