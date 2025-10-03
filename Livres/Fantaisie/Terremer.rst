@@ -16,8 +16,6 @@ Présentation
 **Éditeur :** Le Livre de Poche
 
 
-.. Une introduction à l'histoire du livre
-
 Histoire
 --------
 C'est l'intégral du Cycle de Terremer. Il contient les 5 tomes :
@@ -48,11 +46,9 @@ Les scènes d'actions sont tout aussi bien écrite que les moments plus comtempl
 Pour trouver des défauts à ce livre, je pourrai dire que certain aspects sont un peu veilli car les 3 premiers tomes sont sorties il y a plus de 30ans ( Mais franchement beaucoup moins que ce dont on pourrai s'attendre, la très grande majorité du livres est encore très actuel, et même le syle d'écriture n'a quasiment pas veilli). Une autre chose serai que le premier tome reste quand même très proche de la fantaisie classique pour correspondre au marché de l'époque (L'autrice le dit elle même que l'éditeur a beaucoup fait pression au moment de l'écriture). Mais c'est un problème uniquemnnt dans le premier tome, c'est pour cela que les autres sont plus difficile à résumer sans tout divulgâcher. Une dernière chose, mais qui est cette fois pas vraiment objectif, et vraiment mon opinion personnelle; j'aime beaucoup moins les traductions des deux dernier tomes, qui sont sortiesplus récemment.
  
 Enfin bref, Terremer est un grand classique de la fantaisie, et je recommanderai à n'importe qui de le lire !
-.. Des images du livre
 
 Images
 ------
-.. Supprimez le "#" ci-dessous pour afficher l'image correctement
 
 .. image:: https://media.hachette.fr/fit-in/780x1280/imgArticle/LGFLIVREDEPOCHE/2022/9782253189671-001-X.jpeg?source=web
    :alt: Couverture de Terremer
@@ -76,5 +72,3 @@ Références
 ----------
 
 - Site officiel -> https://www.livredepoche.com/livre/terremer-edition-integrale-9782253189671/
-
-.. Éventuellement ajouter la source de vos images.
