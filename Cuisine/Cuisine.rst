@@ -11,4 +11,5 @@ Bienvenue dans l'index des recettes
 
    exempleRecette
    Apéros/Canneles.rst
+   Boissons/chocolat-chaud
 
