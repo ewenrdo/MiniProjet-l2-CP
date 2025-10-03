@@ -6,5 +6,4 @@ public/
 
 #IGNORER DES FICHIERS
 .vscode/settings.json
-check_paths.sh
 
