@@ -59,6 +59,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Silksong
    Pc/Sons-Of-The-Forest
    Pc/Balatro	
+   Pc/Portal
+   Pc/Portal2
 
    Mobile/candy-crush
    Mobile/Clash-of-clans/clash-of-clans
