@@ -25,3 +25,7 @@ Applications
    Personnel/Divertissement/Réseaux_sociaux/Snapchat
    Personnel/Divertissement/Réseaux_sociaux/Instagram
    Personnel/Education/Code_de_la_route/EnVoitureSimone
+   Personnel/Education/ChatGPT
+   Personnel/Education/TurboAi
+   Personnel/Education/Moodle
+
