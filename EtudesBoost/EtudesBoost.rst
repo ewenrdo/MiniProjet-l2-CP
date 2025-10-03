@@ -16,4 +16,5 @@ EtudesBoost
    Méthodes_de_révision/Pomodoro
    Motivation/Motivation
    Méthodes_de_révision/SQ3R
+   Méthodes_de_révision/ActiveRecall
 
