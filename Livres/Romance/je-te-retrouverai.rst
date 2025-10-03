@@ -7,13 +7,13 @@ Il y a 7 ans, un matin d'hiver, sur le trajet du lycée, Dany, 15 ans, rencontre
 Proposé par
 -----------
 
-Rédigé par NOM Prénom
+.. Rédigé par NOM Prénom
 
 
 Références
 ----------
 
-- Fnac -> https://www.fnac.com====
+- Fnac -> https://www.fnac.com
 
 Présentation
 ------------
@@ -33,8 +33,7 @@ Présentation
 .. Une introduction à l'histoire du livre
 
 Histoire
---------
-
+---------
 
 | Il y a 7 ans, un matin d’hiver, sur le trajet du lycée, **Dany**, 15
   ans, rencontre **Chris**, un garçon qui vit dans la rue.
