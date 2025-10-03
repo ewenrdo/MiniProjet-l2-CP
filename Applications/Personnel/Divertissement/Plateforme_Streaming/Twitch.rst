@@ -27,8 +27,8 @@ Catégorie
 
 Note moyenne (Stores)
 ---------------------
-- **Google Play :** 4.0⭐ *(~ 5.6m avis)*
-- **App Store :** 4.7⭐ *(~ 398k avis)*
+- **Google Play :** 4.0 *(~ 5.6m avis)*
+- **App Store :** 4.7 *(~ 398k avis)*
 
 Appareils & systèmes compatibles
 --------------------------------
