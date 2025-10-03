@@ -6,10 +6,15 @@ Terremer
 Présentation
 --------
 L'intégral du Cycle de Terremer. Il contient les 5 tomes :
+
 \-Le sorcier de Terremer 
+
 \-Le tombeaux d'Atuan
+
 \-L'ultime Rivage
+
 \-Le vent d'ailleurs
+
 Il contient également des histoires courtes dans le même univers et des notes inédites de l'auteure.
 
 **Auteur :** Ursula K. Le Guin
