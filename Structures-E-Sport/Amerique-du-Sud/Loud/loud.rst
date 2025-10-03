@@ -64,7 +64,7 @@ Ce que j’aime particulièrement chez le club LOUD, c’est la manière dont il
 Images
 ------
 
-   LOUD_LOGO.png
+.. image:: LOUD_LOGO.png  
 
 .. Fin de la section facultative
 
