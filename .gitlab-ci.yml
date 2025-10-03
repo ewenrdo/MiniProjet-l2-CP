@@ -18,5 +18,3 @@ compile_pdf_and_store_pdf:
     paths:
     - notre-petit-guide.pdf
     expire_in: 12 hours
-  only:
-    - main
