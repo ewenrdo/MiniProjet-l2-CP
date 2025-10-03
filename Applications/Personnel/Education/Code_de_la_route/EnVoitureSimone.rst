@@ -20,3 +20,25 @@ Utilité réelle
 - Préparation complète au code de la route  
 - Réservation d’heures de conduite avec des moniteurs partenaires  
 - Accès flexible, à son rythme, depuis n’importe quel appareil  
+Catégorie
+---------
+Éducation / Formation à la conduite
+
+Note moyenne (Stores)
+---------------------
+- Google Play : 4,8/5  
+- App Store : 4,8/5  
+
+Appareils & systèmes compatibles
+--------------------------------
+- Windows, macOS (via navigateur)  
+- Android, iOS  
+- Tablettes, smartphones  
+- Version web  
+
+Images
+------
+.. image:: https://upload.wikimedia.org/wikipedia/fr/thumb/b/b7/Logo_EVS.png/960px-Logo_EVS.png
+   :alt: Logo En Voiture Simone  
+   :width: 150px  
+   :align: right  
