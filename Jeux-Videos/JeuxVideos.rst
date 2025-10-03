@@ -30,6 +30,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/The-Last-Of-Us/the-last-of-us-1
    Console/The-Last-Of-Us/the-last-of-us-2
    Console/demons-souls.rst
+   Console/Zelda-Breath-of-the-wild
    Console/Professor-Layton
    Console/Sonic-Racing-Crossworlds/sonic-racing-crossworlds
 
@@ -50,10 +51,16 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/roblox
    Pc/Rocket-League
    Pc/Straftat
+   Pc/Disco-Elysium
    Pc/DELTARUNE
    Pc/Wizard101
    Pc/animal-well.rst
    Pc/Undertale
+   Pc/Silksong
+   Pc/Sons-Of-The-Forest
+   Pc/Balatro	
+   Pc/Portal
+   Pc/Portal2
 
    Mobile/candy-crush
    Mobile/Clash-of-clans/clash-of-clans
