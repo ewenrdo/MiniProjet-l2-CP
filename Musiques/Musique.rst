@@ -13,8 +13,10 @@ Musiques
    Morceaux/MusiqueAlgerienne/Kabyle/kabyle
    Morceaux/MusiqueAlgerienne/Rai/rai
 
-   Morceaux/Rock/HighwayToHell
-   Morceaux/Rock/DanceOfMaya
+   Genres/Rock/HighwayToHell
+   Genres/Rock/DanceOfMaya
+   Genres/Rock/Mon-pere-etait-tellement-de-gauche.rst
+   Genres/Rock/Securite-de-l-emploi.rst
 
    Morceaux/Jazz/GodBlessTheChild
    Morceaux/Jazz/Nardis
