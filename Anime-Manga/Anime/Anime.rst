@@ -8,3 +8,4 @@ Anime
    Romance/Romance
    Shonen/Shonen
    Isekai/Isekai
+   Shojo/Shojo
