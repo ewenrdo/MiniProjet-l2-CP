@@ -58,7 +58,7 @@ Images
    :width: 300px
    :align: right
 
-   .. image:: https://kartokobri.wordpress.com/wp-content/uploads/2020/12/terremer1.png?w=1024
+.. image:: https://kartokobri.wordpress.com/wp-content/uploads/2020/12/terremer1.png?w=1024
    :alt: Carte de Terremer
    :width: 300px
    :align: right
