@@ -55,6 +55,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Wizard101
    Pc/animal-well.rst
    Pc/Undertale
+   Pc/Silksong
    Pc/Sons-Of-The-Forest
 
    Mobile/candy-crush
