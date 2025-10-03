@@ -32,6 +32,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/demons-souls.rst
    Console/Zelda-Breath-of-the-wild
    Console/Professor-Layton
+   Console/Ghost-Of-Tsushima
 
    Pc/hollow-knight
    Pc/Minecraft/minecraft
