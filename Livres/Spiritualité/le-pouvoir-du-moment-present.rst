@@ -43,5 +43,4 @@ Références
 ----------
 
 - Site officiel de l’auteur -> https://eckharttolle.com  
-- Fiche du livre sur Amazon -> https://www.amazon.fr/dp/1577314808  
-
+- Fiche du livre sur Amazon -> https://www.amazon.fr/dp/1577314808
