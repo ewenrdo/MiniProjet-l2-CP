@@ -34,8 +34,10 @@ Il contient également des histoires courtes dans le même univers et des notes 
 Histoire
 --------
 
-Terremer est un monde où on trouve plus de mer que de terre et où la magie existe. Pour pratiquer la magie, on doit connaitre le véritable noms des choses. Quiconque prononce le véritable nom d'un objet, d'un animal ou même d'une personne aura un grand pouvoir sur celui-ci. Les 5 tomes suivent des protagonistes différent qui ce croiseront dans les différents tomes. Par exemple, dans le premier tome, on suit le périplede Ged, un chevrier prédisposer à la magie qui va devenir archimage.
-
+Terremer est un monde où on trouve plus de mer que de terre et où la magie existe. Pour pratiquer la magie, on faut connaitre le véritable noms des choses. Quiconque prononce le véritable nom d'un objet, d'un animal ou même d'une personne aura un grand pouvoir sur celui-ci. Terremer est aussi remplie de légendes, de grands mages surpuissant, de dragon et d'évenement important du passé, que l'on découvre au travers de récit de personnages au sein des tomes principaux, puis dont la véritable est raconté dans les petites histoires du livres.
+Les 5 tomes suivent des protagonistes différent qui ce cotoiront dans les différents tomes. Dans le premier tome, on suit le périplede Ged, un chevrier prédisposer à la magie déstiné a devenir archimage. Dans le second tome, Tenar, la pretresse des Innommables, découvre découvre la véritable nature des tombeaux sur l'île d'Atuan dont elle est la gardienne.
+Dans le troisième tome, Arren, fils du Prince d'Enlade, cherche à lutter contre l'oublie des mots véritable et contre le mal qui s'étand sur Terremer.
+Dans le quatrième tome, on suit l'histoire de Therru, une petite fille couverte de cicatrises (c'est difficile d'en dire plus sans spoiler les tomes précedent...). Enfin, le cinquième tome est quasi impossible sans spoil et sans contexte, donc lisez les autres tomes  pour savoir !
 .. Votre critique personnelle (personnages/scènes marquants, ressenti, etc.)
 
 Critique personnelle
