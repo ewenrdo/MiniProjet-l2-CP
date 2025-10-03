@@ -11,15 +11,15 @@ Présentation
 **Prix :** 16€/personne
 
 **Horaires d'ouverture :** 
-- Lundi : 14h - 0h
-- Mardi : 14h - 0h
-- Mercredi : 14h - 0h
-- Jeudi : 14h - 0h
-- Vendredi : 14h - 2h
-- Samedi : 10h - 2h
-- Dimanche : 10h - 0h
+- Lundi : 10h - 23h
+- Mardi : 10h - 23h
+- Mercredi : 10h - 23h
+- Jeudi : 10h - 23h
+- Vendredi : 10h - 1h
+- Samedi : 10h - 1h
+- Dimanche : 10h - 23h
 
-**Accès/transport :** Métro 14 Cours Saint-Emillion
+**Accès/transport :** Métro 14 Cour Saint-Emillion
 
 Expérience personnelle
 ----------------------
@@ -31,8 +31,7 @@ Images
 
 .. image:: https://ocean12.paris/wp-content/uploads/2024/12/Pistes.jpg
    :alt: Ocean12
-   :width: 300px
-   :align: right
+   :align: center
 
 
 Rédigé par NDENZAHO Maxime

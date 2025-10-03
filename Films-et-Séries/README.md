@@ -13,39 +13,9 @@ Une fois approuvée ✅, ouvrez une **Merge Request** pour intégrer votre fichi
 
 # 📝 Format de contribution  
 
-### 🎬 Titre du film ou de la série  
+Vous pouvez copier le contenu du fichier exemple.rst de ce répertoire et l'utiliser comme modèle pour votre proposition de film ou série. 
 
-- **Type** : Film / Série  
-- **Année** : 2023  
-- **Réalisateur(s) / Créateur(s)** : Nom du réalisateur ou créateur  
-- **Genre(s)** : Drame | Science-fiction | Comédie …  
-- **Durée** : 2h15 (ou nombre de saisons/épisodes pour une série)  
-- **Langue originale** : Anglais, Français, etc.  
+**⚠️ Ne pas oublier ! :** Après avoir ajouté votre fichier rst dans le fork, n'oubliez pas de le référencer dans Films.rst ou Séries.rst (selon le répertoire de votre ajout, et non dans Films-Séries.rst), pour éviter une erreur de pipeline.
+Exemple : Ajout d'un film 'avengers.rst' dans la catégorie "Action" -->  ajouter la ligne "Action/avengers" dans Films.rst
 
----
-
-### 📖 Synopsis  
-Un résumé concis (5–10 lignes maximum) qui présente :  
-- le contexte de l’histoire,  
-- les personnages principaux,  
-- le ton général (sans spoiler).  
-
----
-
-### 👥 Distribution principale  
-- Acteur/Actrice 1 — Rôle  
-- Acteur/Actrice 2 — Rôle  
-- Acteur/Actrice 3 — Rôle  
-
----
-
-### ⭐ Avis personnel  
-Un court paragraphe où vous partagez votre ressenti :  
-- Points forts, points faibles,  
-- Ce qui vous a marqué,  
-- Pourquoi vous recommandez (ou pas) ce film/série.  
-
----
-
-### 🖼️ Image (facultatif)  
-Ajoutez une affiche ou une image représentative du film ou de la série.
+PS : Si vous voulez ajouter une image, utilisez de préférence un lien vers un site web contenant l'image au lieu d'ajouter un fichier dans le répertoire

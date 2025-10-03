@@ -30,9 +30,7 @@ Images
 ------
 
 .. image:: https://greenhotelparis.com/wp-content/uploads/2015/06/promenade-en-barque-bois-de-vincennes-lac-daumesnil-paris-tourist-office-daniel-thierry-green-hotels-paris-eiffel-trocadero-gavarni.jpg
-   :alt: Image lac Daumesnil
-   :width: 300px
-   :align: right
+   :align: center
 
 Rédigé par NDENZAHO Maxime
 
