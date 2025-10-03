@@ -44,3 +44,4 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/l-apprenti-epouvanteur
    Spiritualité/la-bible
    Fantaisie/RedQueen
+   Roman/mon-bel-oranger
