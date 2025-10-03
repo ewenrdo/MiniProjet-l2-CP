@@ -16,6 +16,6 @@ EtudesBoost
    Methodes_de_revision/Pomodoro
    Motivation/Motivation
    Methodes_de_revision/SQ3R
-   Methodes_de_révision/ActiveRecall
+   Methodes_de_revision/ActiveRecall
    Bien_etre_Gestion_du_stress/Bien_etre_Gestion_du_stress
 
