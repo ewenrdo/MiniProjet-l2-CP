@@ -9,6 +9,11 @@
    IA/DALL-E.rst
    IA/ScriptMe
 
+   Bons Plans/Dealabs
+   Bons Plans/StudentBeans
+   Bons Plans/TooGoodToGo
+   Bons Plans/Unidays
+
    Productivité/Coolors
    Productivité/GoogleFonts
    Productivité/Lucidchart
