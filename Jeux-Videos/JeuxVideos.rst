@@ -45,6 +45,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/roblox
    Pc/Rocket-League
    Pc/Straftat
+   Pc/Disco-Elysium
 
    Mobile/candy-crush
    Mobile/clash-royale
