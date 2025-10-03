@@ -27,3 +27,4 @@ Bienvenue dans la section Réstaurant !
    mexicains/mexicains
    restaurants-a-volonte/restaurants_a_volonte
    francais/JJ_Beaumarchais
+   chinois/Ravioli_de_Sichuan
