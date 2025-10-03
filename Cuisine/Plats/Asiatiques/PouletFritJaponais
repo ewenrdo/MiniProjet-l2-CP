@@ -3,7 +3,7 @@ Poulet Frit Japonais (Karaage)
 
 
 
-**Auteur**: Nom Prénom
+**Auteur**: Ye Corinne
 **Temps de préparation :** 10min
 **Temps de cuisson :** 6min
 **Difficulté :** Facile
