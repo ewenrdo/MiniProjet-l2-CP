@@ -9,3 +9,4 @@ Shonen
    DragonBall
    Naruto
    Bleach
+   Baki
