@@ -22,10 +22,10 @@ Applications
    Personnel/Santé/Alimentation/Yuka 
    Personnel/Finance/Revolut
    Professionel/Communication/Discord
+   Personnel/Fitness/Jefit
    Personnel/Divertissement/Réseaux_sociaux/Snapchat
    Personnel/Divertissement/Réseaux_sociaux/Instagram
    Personnel/Education/Code_de_la_route/EnVoitureSimone
    Personnel/Education/ChatGPT
    Personnel/Education/TurboAi
    Personnel/Education/Moodle
-
