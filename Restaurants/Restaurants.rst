@@ -26,5 +26,4 @@ Bienvenue dans la section Réstaurant !
    vietnamiens/vietnamiens
    mexicains/mexicains
    restaurants-a-volonte/restaurants_a_volonte
-   restaurants-a-volonte/restaurants_a_volonte
    francais/JJ_Beaumarchais
