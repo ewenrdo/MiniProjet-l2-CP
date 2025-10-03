@@ -28,4 +28,4 @@ Applications
    Personnel/Education/ChatGPT
    Personnel/Education/TurboAi
    Personnel/Education/Moodle
-
+   Personnel/Divertissement/Plateforme_Streaming/Canal_plus
