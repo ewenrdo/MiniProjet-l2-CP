@@ -14,6 +14,7 @@ Bienvenue dans l'index des recettes
    Boissons/Chaudes/chocolat-chaud
    Boissons/Alcoolisées/Mojito
    Boissons/Smoothies/Smoothie_fraises
+   Boissons/Froides/Citronade
    Plats/Américains/MarinadeDeBoeuf
    Plats/Asiatiques/PouletFritJaponais
    Desserts/Tiramisu
