@@ -16,6 +16,11 @@
    Design/Figma
    Design/Lucidchart
 
+   Bons Plans/Dealabs
+   Bons Plans/StudentBeans
+   Bons Plans/TooGoodToGo
+   Bons Plans/Unidays
+
    Interface-Utilisateur/Coolors
    Interface-Utilisateur/GoogleFonts
    Interface-Utilisateur/UIColors
