@@ -24,43 +24,51 @@ Ici, vous pouvez partager vos coups de cœur avec la communauté en suivant un p
 Utilisez ce modèle Markdown (copiez-collez puis remplissez) :
 
 ```markdown
-# Titre de l'œuvre
-**Genre/Thème** : Shonen, Shojo, Seinen, Isekai...  
-**Date de publication** : AAAA-MM-JJ  
-**Épisodes/Chapitres** : Nombre total  
-**Auteur/Réalisateur** : Nom du créateur  
+Titre de l'Œuvre
+================
 
----
+© [Année] [Auteur/Créateur] / [Studio/Maison d'édition]
 
-## ★ Ma note
-Exemple : 4.5 / 5  
+**Genre/Thème :** Shonen, Shojo, Seinen, Isekai...
+**Date de publication :** JJ/MM/AAAA  
+**Épisodes/Chapitres :** Nombre total  
+**Auteur/Réalisateur :** Nom du créateur  
+**Ma note :** X/5
 
----
+Synopsis
+--------
 
-## Synopsis
-> Résumé court et accrocheur (3 à 5 lignes max)
+Résumé court et accrocheur (3 à 5 lignes maximum) décrivant l'histoire principale sans spoilers.
 
----
+Mon avis
+--------
 
-## Mon avis
-- Points forts  
-- Points faibles  
-- Pourquoi je le recommande
+Points forts :
 
----
+- Premier point fort important
+- Deuxième point fort notable  
+- Troisième élément apprécié
 
-## Public conseillé
-Exemple : "Si vous avez aimé Naruto, vous adorerez My Hero Academia !"
+Points faibles :
 
----
+- Premier défaut ou limitation
+- Deuxième aspect perfectible
 
-## Références
-- [Lien MyAnimeList](https://myanimelist.net/)
-- [Anime-Planet](https://www.anime-planet.com/)
+Public conseillé
+----------------
 
----
+Si vous avez aimé [Titre d'anime/manga similaire], vous adorerez [Titre de cette œuvre] !
 
-Signé : Votre prénom/pseudo
+Références
+----------
+
+- `Fiche MyAnimeList <https://myanimelist.net/>`_
+- `Fiche Anime-Planet <https://www.anime-planet.com/>`_
+
+Signé
+-----
+
+Votre Prénom/Pseudo
 ```
 
 ---
@@ -97,44 +105,54 @@ Par exemple, pour un shonen, ajoutez votre contenu dans `Shonen.rst`.
 ## Exemple rempli
 
 ```markdown
-# Fullmetal Alchemist: Brotherhood
-**Genre/Thème** : Shonen, Fantasy  
-**Date de publication** : 2009  
-**Épisodes/Chapitres** : 64 épisodes  
-**Auteur/Réalisateur** : Hiromu Arakawa / Yasuhiro Irie  
+My Hero Academia
+================
 
----
+© 2014 Kōhei Horikoshi / Bones
 
-## ★ Ma note
-5 / 5  
+**Genre/Thème :** Shonen, Super-héros, Action, School Life
+**Date de publication :** 03/04/2016  
+**Épisodes :** 138 + films  
+**Auteur/Réalisateur :** Kōhei Horikoshi  
+**Ma note :** 4.5/5
 
----
+Synopsis
+--------
 
-## Synopsis
-Deux frères alchimistes tentent de restaurer leur corps après une expérience interdite.  
-Ils découvrent alors un complot menaçant l'humanité tout entière.  
+Dans un monde où 80% de la population possède un super-pouvoir, Izuku Midoriya fait partie des 20% sans pouvoir.
+Son rêve de devenir un héros comme son idole All Might semble impossible, jusqu'au jour où le plus grand héros du monde
+lui choisit comme successeur et lui transmet son pouvoir légendaire.
 
----
+Mon avis
+--------
 
-## Mon avis
-- Narration parfaitement maîtrisée  
-- Personnages attachants et profonds  
-- Quelques épisodes de transition plus lents  
-- Un incontournable pour découvrir l'anime moderne  
+Points forts :
 
----
+- Développement des personnages exceptionnel
+- Système de pouvoirs cohérent et créatif
+- Équilibre parfait entre action et développement
+- Animation de qualité constante
 
-## Public conseillé
-Si vous avez aimé Naruto ou Hunter x Hunter, vous adorerez FMA:B !
+Points faibles :
 
----
+- Certains arcs répétitifs
+- Rythme parfois inégal
 
-## Références
-- [MyAnimeList](https://myanimelist.net/anime/5114/Fullmetal_Alchemist__Brotherhood)
+Public conseillé
+----------------
 
----
+Si vous avez aimé Naruto ou One Piece, vous adorerez My Hero Academia !
 
-Signé : Alice
+Références
+----------
+
+- `Fiche MyAnimeList <https://myanimelist.net/anime/31964/Boku_no_Hero_Academia>`_
+- `Fiche Anime-Planet <https://www.anime-planet.com/anime/my-hero-academia>`_
+
+Signé
+-----
+
+All Might Fan
 ```
 
 ---
