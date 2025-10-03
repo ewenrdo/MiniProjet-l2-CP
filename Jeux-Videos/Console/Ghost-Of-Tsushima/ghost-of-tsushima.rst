@@ -1,5 +1,5 @@
 Ghost Of Tsushima
-====================
+===========================================================
 
 Informations sur le jeu
 -----------------------
@@ -16,7 +16,7 @@ Informations sur le jeu
 
 
 Brève intro
--------------
+-----------
 
 Ghost of Tsushima est un jeu vidéo d'action en monde ouvert développé par Sucker Punch et édité par Sony, sorti le 17 juillet 2020 sur PlayStation 4.Le jeu se passe au Japon, en 1274, et s'inspire de l'époque de Kamakura, sans pour autant chercher à la retranscrire fidèlement.
 
@@ -47,7 +47,7 @@ Critique personnel
 God of Tsushima est une vraie découverte du japon de l'époque mélange parfait entre des combats aux sabres palpitants et un vrai respect des traditions japonaises de l'époque. Malgré un sentiment de répétition surtout après la fin de la quête principal c'est un 18/20 pour moi   
 
 Auteurs:
--------
+--------
 
 Écrit par Ian Ryan, Jordan Lemos, Liz Albi, Patrick Downs
 
@@ -56,7 +56,5 @@ Références
 ----------
 
  - Page wikipedia -> https://fr.wikipedia.org/wiki/Ghost_of_Tsushima
-
  - Review du jeu -> https://www.ign.com/articles/ghost-of-tsushima-review
-
  - Page JVC du jeu -> https://www.jeuxvideo.com/jeux/ps4/jeu-736374/

@@ -42,7 +42,7 @@ Image
 ---------
 ..
 
-.. image:: https://upload.wikimedia.org/wikipedia/en/3/39/American_Psycho.png
+.. image:: https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/American_psycho.svg/langfr-250px-American_psycho.svg.png
    :alt: Affiche du film American Psycho
    :width: 300px
    :align: right
