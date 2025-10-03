@@ -17,6 +17,6 @@ Cette section présente des suggestions d'activités, classées par genre.
    Culture-et-Arts/atelier-des-lumieres
 
    Loisirs-et-Divertissements/ocean-12
-   Loisirs-et-Divertissements/Foire-du-trone
+   Loisirs-et-Divertissements/foire-du-trone
 
    Sport-et-plein-air/barques-lac-daumesnil
