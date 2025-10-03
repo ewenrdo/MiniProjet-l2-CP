@@ -17,6 +17,3 @@ compile_pdf_and_store_pdf:
   artifacts:
     paths:
     - notre-petit-guide.pdf
-    expire_in: 12 hours
-  only:
-    - main
