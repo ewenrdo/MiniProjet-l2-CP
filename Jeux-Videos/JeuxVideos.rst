@@ -72,3 +72,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/afk-arena
    Mobile/brawl-stars
    Mobile/MobileLegends.rst
+   Mobile/dbz-dokkanbattle
