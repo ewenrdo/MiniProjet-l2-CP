@@ -11,7 +11,7 @@ Présentation
 
 **Éditeur :** Ldp Jeunesse
 
-**Prix :**5,90€
+**Prix :** 5,90€
  
 Histoire
 --------

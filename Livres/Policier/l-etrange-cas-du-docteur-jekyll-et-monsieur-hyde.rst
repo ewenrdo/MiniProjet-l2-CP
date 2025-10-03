@@ -36,7 +36,6 @@ Références
 - Site Robert Louis Stevenson -> https://www.robert-louis-stevenson.org
 
 .. ISBN-13: 978-2290075913as du docteur Jekyll et monsieur Hyde
-================================================
 
 Robert Louis Stevenson
 

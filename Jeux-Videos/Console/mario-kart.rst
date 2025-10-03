@@ -38,13 +38,13 @@ Critique personnelle
 --------------------
 
 Très bon jeu d'oppisition, presque addictif. A jouer en famille ou entre amis ABSOLUMENT !
-Tout simplement un classiqu du Jeu Video
+Tout simplement un classique du Jeu Video
 
 
 Images
 ------
 
-..  https://upload.wikimedia.org/wikipedia/fr/5/51/Super_Mario_Kart_Logo.png
+..  image:: https://upload.wikimedia.org/wikipedia/fr/5/51/Super_Mario_Kart_Logo.png
    :alt: Logo officiel Super Mario Kart
 
 Auteur
