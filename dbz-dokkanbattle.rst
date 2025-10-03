@@ -21,7 +21,7 @@ Personnalité marquante / Contributeur clé
 
 Akira Toriyama - Créateur de Dragon Ball (inspiration artistique et narrative)
 
-Dragon Ball Z Dokkan Battle est basé sur l'univers culte de Dragon Ball. Bien que Toriyama n'ait pas directement travaillé sur le jeu mobile, ses designs et l'histoire de Dragon Ball constituent la fondation de l'expérience proposée. Le jeu a été développé par le studio japonais Akatsuki et édité par Bandai Namco Entertainment, devenant rapidement l'un des plus gros succès mobiles liés à Dragon Ball. aa**Qu'il repose en paix.**
+Dragon Ball Z Dokkan Battle est basé sur l'univers culte de Dragon Ball. Bien que Toriyama n'ait pas directement travaillé sur le jeu mobile, ses designs et l'histoire de Dragon Ball constituent la fondation de l'expérience proposée. Le jeu a été développé par le studio japonais Akatsuki et édité par Bandai Namco Entertainment, devenant rapidement l'un des plus gros succès mobiles liés à Dragon Ball. **Qu'il repose en paix.**
 
 
 Histoire
@@ -36,13 +36,13 @@ Gameplay
 Le gameplay repose sur un système de combat hybride entre puzzle et RPG.
 Le joueur forme une équipe de 6 combattants et affronte des vagues d’ennemis. Pendant le combat, il doit relier des sphères de Ki de différentes couleurs. Le choix des sphères influence les attaques, les combos, et le déclenchement des attaques ultimes.
 
-Le jeu nous propose :
+Le jeu propose :
 
--Une forte dimension stratégique (composition d’équipe, gestion des catégories ,liens des personnages, objets utilitaires).
+- Une forte dimension stratégique (composition d’équipe, gestion des catégories , liens des personnages, objets utilitaires).
 
--Des événements limités, invocations (gacha), et un contenu évolutif.
+- Des événements limités, invocations (gacha), et un contenu évolutif.
 
--Des animations fidèles à l’anime et parfois même **inédites** lors des attaques spéciales.
+- Des animations fidèles à l’anime et parfois même **inédites** lors des attaques spéciales.
 
 
 Critique personnelle
