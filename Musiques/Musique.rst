@@ -9,11 +9,18 @@ Musiques
    :caption: Contents
 
    Genres/Pop/one_more_time
+
    Genres/MusiqueAlgerienne/Kabyle/kabyle
    Genres/MusiqueAlgerienne/Rai/rai
+
    Genres/Rock/HighwayToHell
    Genres/Rock/DanceOfMaya
+
    Genres/Jazz/GodBlessTheChild
-   Genres/R&B/ill-take-care-of-you
-   Evènements/exemple
    Genres/Jazz/Nardis
+
+   Genres/R&B/ill-take-care-of-you
+
+   Genres/Punk/MortAuxCons.rst
+
+   Evènements/exemple
