@@ -1,7 +1,5 @@
-Présentation
+Mauvais Payeur
 ===================================
-
-**Titre** :  Mauvais Payeur
 
 **Artiste** :  Lafeve
 
