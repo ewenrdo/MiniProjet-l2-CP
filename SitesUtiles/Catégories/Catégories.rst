@@ -8,13 +8,16 @@
    IA/ChatGPT.rst
    IA/DALL-E.rst
    IA/ScriptMe
+   Design/Canva
+   Design/CorelDRAW
+   Design/Excalidraw
+   Design/Figma
+   Design/Lucidchart
 
-   Productivité/Coolors
-   Productivité/GoogleFonts
-   Productivité/Lucidchart
-   Productivité/UIColors
-   Productivité/Undraw
-   Productivité/Excalidraw
+   Interface-Utilisateur/Coolors
+   Interface-Utilisateur/GoogleFonts
+   Interface-Utilisateur/UIColors
+   Interface-Utilisateur/Undraw
 
    Informatique/Bitwarden
    Informatique/Haveibeenpwned
