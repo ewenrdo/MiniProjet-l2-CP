@@ -14,4 +14,7 @@ Applications
    Personnel/Shopping/Tymo
    Utilité-Générale/Voyage-Transports/Bustrackr
    Professionel/Productivité/Trello
+   Personnel/Education/ChatGPT
+   Personnel/Education/TurboAi
+   Personnel/Education/Moodle
    
