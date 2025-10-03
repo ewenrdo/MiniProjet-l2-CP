@@ -1,4 +1,4 @@
-GENTLE MATES
+Gentle Mates
 ============
 
 Présentation
