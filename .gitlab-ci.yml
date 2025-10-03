@@ -1,21 +1,22 @@
-image: python:3.7-alpine
+image: sphinxdoc/sphinx-latexpdf
 
-test:
+test-html:
   stage: test
   script:
-  - pip install -U sphinx
   - sphinx-build -W -b html . public
-  rules:
-    - if: $CI_COMMIT_REF_NAME != $CI_DEFAULT_BRANCH
-    
-compile_pdf:
+
+test-pdf:
+  stage: test
   script:
-    - pip install -U sphinx
-    - apk add --no-cache make texlive-full
+    - make latexpdf
+
+compile_pdf_and_store_pdf:
+  script:
     - make latexpdf
     - mv _build/latex/notre-petit-guide.pdf notre-petit-guide.pdf
   artifacts:
     paths:
     - notre-petit-guide.pdf
+    expire_in: 12 hours
   only:
     - main
