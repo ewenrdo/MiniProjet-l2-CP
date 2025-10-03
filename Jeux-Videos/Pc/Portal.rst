@@ -34,8 +34,8 @@ Portal est un jeu original et mémorable. Son concept de portails est amusant, e
 Images
 ------
 
-.. image:: https://upload.wikimedia.org/wikipedia/en/0/08/Portal_standalonebox.jpg
-   :alt: Jaquette du jeu Portal
+.. image:: https://upload.wikimedia.org/wikipedia/fr/thumb/c/ce/Portal_%28jeu_vid%C3%A9o%29_Logo.svg/langfr-500px-Portal_%28jeu_vid%C3%A9o%29_Logo.svg.png
+   :alt: logo du jeu Portal
    :align: center
 
 Auteur
