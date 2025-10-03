@@ -10,7 +10,7 @@ Bienvenue dans l'index des recettes
 
 
    exempleRecette
-   Apéros/Canneles
+   Desserts/Canneles
    Boissons/chocolat-chaud
    Plats/Américains/MarinadeDeBoeuf
    Plats/Asiatiques/PouletFritJaponais
