@@ -61,5 +61,5 @@ Références
 ----------
 
 - Site officiel -> https://dbz-dokkan.bn-ent.net/en
-- Page du jeu sur Google Play ->https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww&pcampaignid=web_share
-- Page du jeu sur App Store ->https://apps.apple.com/fr/app/dragon-ball-z-dokkan-battle/id951627425
+- Page du jeu sur Google Play -> https://play.google.com/store/apps/details?id=com.bandainamcogames.dbzdokkanww&pcampaignid=web_share
+- Page du jeu sur App Store -> https://apps.apple.com/fr/app/dragon-ball-z-dokkan-battle/id951627425
