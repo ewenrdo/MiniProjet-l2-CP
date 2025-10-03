@@ -14,5 +14,4 @@ Séries
    Policier/index
    Science-Fiction/index
    Thriller/index
-   Comédie/RedDwarf
 
