@@ -27,3 +27,7 @@ Musiques
    Genres/Punk/PertesEtFracas.rst
 
    Evènements/exemple
+   Morceaux/Jazz/Nardis
+   Morceaux/Pop/delete-that
+   Morceaux/Rap/mauvais-payeur
+   Artistes/exemple
