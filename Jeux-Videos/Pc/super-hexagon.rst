@@ -35,7 +35,7 @@ Images
 ------
 
 .. image:: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221640/header.jpg?t=1653925774
-   :alt: Super Hexagon
+   :alt: Super Hexagon front page image
    :align: center
 
 Auteur
