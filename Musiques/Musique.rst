@@ -22,5 +22,6 @@ Musiques
    Genres/R&B/ill-take-care-of-you
 
    Genres/Metal/PrimoVictoria.rst
+   Genres/Metal/Bismark.rst
 
    Evènements/exemple
