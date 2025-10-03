@@ -13,7 +13,7 @@ L’objectif est de partager nos **recettes** préférées, astuces et découver
 
 ## Comment contribuer ?
 
-Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/contribuer-anime-manga.md?ref_type=heads)
+Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/contribuer-cuisine.md?ref_type=heads)
 
 ---
 
@@ -30,7 +30,7 @@ Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https
 
 ## Format de contribution
 
-**regarder l'exemple.str sur le projet 
+**regarder l'exempleRecette.rst sur le projet**
 
 
 
@@ -41,13 +41,13 @@ Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https
 
 Lorsqu'une nouvelle contribution est ajoutée, respectez les règles suivantes :
 
-### Si vous ajoutez un Anime/Manga dans une catégorie existante
-Placez votre fiche dans le fichier `.rst` correspondant à cette catégorie. Exemple : pour un shonen, insérez votre contenu dans `Shonen.rst`.
+### Si vous ajoutez une recette dans une catégorie existante
+Placez votre fiche dans le fichier `Cuisine.rst` correspondant. Exemple : pour une recette dans la categorie Boissons/ le fichier Cookie, insérez dans Cuisine.rst **Boissons/Cookie**  .
 
 ### Si vous créez une nouvelle catégorie
 1. Créez un fichier `.rst` avec le nom de la nouvelle catégorie.  
 2. Mettez à jour de façon récursive les fichiers `.rst` parents pour référencer cette nouvelle catégorie.  
 3. Inspirez-vous des fichiers `.rst` déjà existants pour suivre la structure et le format attendus.
 
-(Merci Anime/manga pour l'explication)
+(Credit : Merci Anime/manga pour l'explication)
 
