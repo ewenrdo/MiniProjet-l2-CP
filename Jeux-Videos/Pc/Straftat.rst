@@ -37,7 +37,7 @@ Straftat réussit très bien son pari, la direction artistique mêlant architect
 Images
 ------
 
-#.. image:: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386720/header.jpg?t=1753532985
+.. image:: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2386720/header.jpg?t=1753532985
    :alt: Bannière de straftat (source: steam)
 
 Auteur

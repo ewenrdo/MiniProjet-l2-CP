@@ -4,7 +4,7 @@
 
 1. Tout d'abord, lisez `CONTRIBUTING.md`.
 2. Pour soumettre un jeu, créez un ticket dans la section `Tickets` et ajoutez-y le label `Proposition De Jeu Vidéo` (attention, vérifiez que votre jeu n'a pas déjà été pris par quelqu'un d'autre).
-3. Si votre ticket concerne un jeu qui n'a pas encore été fait, et qu'il a été approuvé par un `Maintainer`, forkez le Fork 'Jeux-Videos'.
+3. Si votre ticket concerne un jeu qui n'a pas encore été fait, et qu'il a été approuvé par un `Maintainer`, [forkez le Fork 'Jeux-Videos'](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/-/forks/new).
 4. Vous pourrez ensuite pousser le code sur votre fork, et soumettre une MR pour fusionner votre branche de votre fork à la branche `main` du fork Jeux-Videos.
 
 > [!WARNING]
