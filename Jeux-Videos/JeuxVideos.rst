@@ -49,6 +49,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/roblox
    Pc/Rocket-League
    Pc/Straftat
+   Pc/Disco-Elysium
    Pc/DELTARUNE
    Pc/Wizard101
    Pc/animal-well.rst
