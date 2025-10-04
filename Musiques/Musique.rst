@@ -16,7 +16,7 @@ Musiques
    Morceaux/Rock/DanceOfMaya
    Morceaux/Jazz/GodBlessTheChild
    Morceaux/R&B/ill-take-care-of-you
-   Evènements/exemple
+   Evenements/exemple
    Morceaux/Jazz/Nardis
    Morceaux/Pop/delete-that
    Morceaux/Rap/mauvais-payeur
