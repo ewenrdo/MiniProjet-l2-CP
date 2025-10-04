@@ -33,7 +33,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Zelda-Breath-of-the-wild
    Console/Professor-Layton
    Console/fifa-24
-   Console/Sonic-Racing-Crossworlds/sonic-racing-crossworlds
+   Console/sonic-racing-crossworlds
 
 
    Pc/hollow-knight
