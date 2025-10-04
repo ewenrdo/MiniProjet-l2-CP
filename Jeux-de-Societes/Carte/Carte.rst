@@ -7,3 +7,4 @@ Carte
     :maxdepth: 2
 
     Dominion
+    exploding-kittens
