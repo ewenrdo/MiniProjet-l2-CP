@@ -42,7 +42,7 @@ Appareils & systèmes compatibles
 
 Images
 ------
-.. image:: https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg.png  
+.. image:: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Netflix_Logomark.png/640px-Netflix_Logomark.png  
    :alt: Logo Netflix  
    :width: 150px  
    :align: right  
