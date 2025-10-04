@@ -4,7 +4,7 @@ Sites Utiles
 ====================
 
 .. toctree::
-   :caption: Catégories:
+   :caption: Categories:
    :numbered:
    :maxdepth: 2
 
