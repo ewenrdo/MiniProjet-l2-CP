@@ -11,5 +11,6 @@ Musées & Expos
    Musees/Musee-de-la-Magie-et-des-Automates
    Musees/musee-de-l-orangerie
    Musees/musee-de-l-immigration
+   Musees/musee-national-histoire-moldavie
    Musees/hm-museum
    Musees/Cite-des-Sciences
