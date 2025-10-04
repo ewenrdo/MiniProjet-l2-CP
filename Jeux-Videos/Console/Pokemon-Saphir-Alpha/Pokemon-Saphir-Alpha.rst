@@ -34,7 +34,7 @@ Poussifeu : type Feu
 
 Gobou: type Eau    
 
-.. image:: https://www.pokemontrash.com/images/rubis-omega-saphir-alpha/solution-complete/choix-starter.png   
+.. image:: https://www.pokemontrash.com/images/rubis-omega-saphir-alpha/starters/arcko-poussifeu-gobou.png   
 
 Critique personnelle
 ----------------------------
