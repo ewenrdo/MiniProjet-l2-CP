@@ -17,4 +17,4 @@ Bienvenue dans l'index des recettes
    Desserts/Tiramisu
    Desserts/Cheesecake
    Entrées/FoccaciaAuSaumonFumé
-
+   Plats/Asiatiques/PhoAuBoeuf
