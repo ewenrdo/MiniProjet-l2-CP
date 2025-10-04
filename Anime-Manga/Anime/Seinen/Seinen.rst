@@ -7,3 +7,4 @@ Seinen
 
    TerrorInResonance
    86
+   K-on
