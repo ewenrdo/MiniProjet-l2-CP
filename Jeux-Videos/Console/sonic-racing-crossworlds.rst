@@ -35,7 +35,7 @@ J'adore quasiment tous les aspects du jeu : les musiques sont excellentes, le fe
 Images
 ------
 
-.. image:: Sonic-Racing-Crossworlds.jpg
+.. image:: https://upload.wikimedia.org/wikipedia/en/4/48/Sonic_Racing_-_CrossWorlds_key_art.jpg
 
 
 
