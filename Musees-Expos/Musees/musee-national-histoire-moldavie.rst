@@ -4,7 +4,7 @@ Musée National d'Histoire de la Moldavie
 :Ville: Chişinău
 :Thème(s): Archéologie, Histoire médiévale, Histoire contemporaine, Trésors du patrimoine moldave
 :Site officiel: https://www.nationalmuseum.md/en/
-:Ajouté par: @moscardi
+:Ajouté par: @cornet
 
 Présentation
 ------------
