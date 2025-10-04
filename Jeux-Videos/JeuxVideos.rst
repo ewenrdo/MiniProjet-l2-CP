@@ -34,6 +34,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Professor-Layton
    Console/fifa-24
    Console/super-mario-galaxy
+   Console/sonic-racing-crossworlds
 
 
    Pc/hollow-knight
