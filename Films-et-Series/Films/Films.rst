@@ -12,3 +12,4 @@ Films
    Horreur/index
    Thriller/index
    Romance/index
+   Drame/index
