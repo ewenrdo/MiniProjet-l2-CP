@@ -12,7 +12,7 @@ Bienvenue dans l'index des recettes
    exempleRecette
    Aperos/Canneles
    Boissons/chocolat-chaud
-   Plats/Ame   ricains/MarinadeDeBoeuf
+   Plats/Americains/MarinadeDeBoeuf
    Plats/Asiatiques/PouletFritJaponais
    Desserts/Tiramisu
    Desserts/Cheesecake
