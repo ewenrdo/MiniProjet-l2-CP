@@ -55,7 +55,7 @@
    Voyages/Seatguru
    Voyages/Skyscanner
 
-<<<<<<< HEAD
+
    Mode/Zalando
    Mode/Wrangler
    Mode/Bexley
@@ -68,11 +68,11 @@
    Mode/MountainHardwear
    Mode/OurLegacy
    Mode/Fjällräven
-=======
+
    Cosmetique/Fragrantica
    Cosmetique/Marionnaud
    Cosmetique/Notino
    Cosmetique/Nose
    Cosmetique/MyOrigines
    Cosmetique/Parfumdo
->>>>>>> 570200f57097cacc40dedc4d24f549d0f12fbe52
+
