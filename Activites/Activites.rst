@@ -24,3 +24,4 @@ Cette section présente des suggestions d'activités, classées par genre.
    Sport-et-plein-air/barques-lac-daumesnil
    Loisirs-et-Divertissements/paintball
    Culture-et-Arts/fondation_louis_vuitton
+   Insolite-et-original/picme
