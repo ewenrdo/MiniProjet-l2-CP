@@ -13,6 +13,10 @@ L’objectif est de partager nos **recettes** préférées, astuces et découver
 
 ## Comment contribuer ?
 
+Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-mini-projet-guide/-/blob/main/Organisation/contribuer-cuisine.md?ref_type=heads)
+
+---
+
 1. **Créer un ticket**  
    Proposez votre recette préférée en suivant le format ci-dessous.
 
@@ -26,24 +30,25 @@ L’objectif est de partager nos **recettes** préférées, astuces et découver
 
 ## Format de contribution
 
-**regarder l'exemple.str sur le projet 
 
-* **Titre de la recette :** Nom de la recette  
-* **Type :** Entrée, Plat, Dessert, Boisson  
-* **Difficulté :** Facile / Moyenne / Difficile  
-* **Temps de préparation :** XX min  
+**regarder l'exempleRecette.rst sur le projet**
 
-**Ingrédients :**  
-Liste des ingrédients nécessaires.
 
-**Préparation :**  
-Étapes claires et détaillées.
 
-**Astuce (facultatif):**  
-Conseil personnel pour améliorer la recette.
+## Organisation des fichiers .rst  
 
-**Références :**  
-Lien du site où se trouve la recette.
+> ⚠️ <span style="background-color:#f8d7da; color:#721c24; padding:4px 8px; border-radius:4px; display:inline-block;">Attention : Respectez impérativement ces règles d’organisation pour éviter les erreurs et incohérences dans le projet.</span>
 
-**Signé :** Votre prénom/nom
+
+Lorsqu'une nouvelle contribution est ajoutée, respectez les règles suivantes :
+
+### Si vous ajoutez une recette dans une catégorie existante
+Placez votre fiche dans le fichier `Cuisine.rst` correspondant. Exemple : pour une recette dans la categorie Boissons/ le fichier Cookie, insérez dans Cuisine.rst **Boissons/Cookie**  .
+
+### Si vous créez une nouvelle catégorie
+1. Créez un fichier `.rst` avec le nom de la nouvelle catégorie.  
+2. Mettez à jour de façon récursive les fichiers `.rst` parents pour référencer cette nouvelle catégorie.  
+3. Inspirez-vous des fichiers `.rst` déjà existants pour suivre la structure et le format attendus.
+
+(Credit : Merci Anime/manga pour l'explication)
 
