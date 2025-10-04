@@ -1,0 +1,3 @@
+SSS-Class Suicide Hunter
+========================
+
