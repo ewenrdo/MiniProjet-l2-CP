@@ -38,6 +38,9 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/super-mario-galaxy
    Console/sonic-racing-crossworlds
    Console/dying-light
+   Console/zelda-totk
+   Console/god-of-war-ragnarok
+   Console/animal-crossing-new-horizons
 
 
 
