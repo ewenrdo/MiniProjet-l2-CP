@@ -14,25 +14,25 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    exemple
 
    Console/expedition-33
-   Console/Resident-Evil-Village/resident-evil-village
+   Console/resident-evil-village
    Console/paper-mario-ttyd
-   Console/Spider-Man-Miles-Morales/spiderman-miles-morales
+   Console/spiderman-miles-morales
    Console/tetris
    Console/heavy-rain
    Console/mario-kart
-   Console/F1-25/f1-25
-   Console/God-Of-War-2005/god-of-war
+   Console/f1-25
+   Console/god-of-war-2005
    Console/forza-motorsport
-   Console/Shadow-of-the-Colossus/shadow-of-the-colossus
-   Console/Brawlhalla/brawlhalla
+   Console/shadow-of-the-colossus
+   Console/brawlhalla
    Console/detroit-become-human
-   Console/Street-Fighter-2/street-fighter-2
-   Console/The-Last-Of-Us/the-last-of-us-1
-   Console/The-Last-Of-Us/the-last-of-us-2
+   Console/street-fighter-2
+   Console/the-last-of-us-1
+   Console/the-last-of-us-2
    Console/demons-souls
    Console/Zelda-Breath-of-the-wild
    Console/Professor-Layton
-   Console/Fifa-24/fifa-24
+   Console/fifa-24
 
 
    Pc/hollow-knight
