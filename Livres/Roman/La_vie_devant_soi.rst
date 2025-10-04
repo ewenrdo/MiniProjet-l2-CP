@@ -1,6 +1,6 @@
 
 La vie devant soi
-===========
+=================
 
 Présentation
 ------------
