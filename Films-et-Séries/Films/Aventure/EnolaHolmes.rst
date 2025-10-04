@@ -45,7 +45,7 @@ Je recommande ce film à ceux qui aiment les enquêtes, mais aussi les récits d
 Image
 -----
 
-.. image:: https://upload.wikimedia.org/wikipedia/fr/c/c7/Enola_Holmes_%28film%2C_logo%29.png
+.. image:: https://media.senscritique.com/media/000020999210/300/enola_holmes.png
    :alt: Affiche du film Enola Holmes
    :width: 300px
    :align: right  
