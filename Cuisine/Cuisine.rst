@@ -18,4 +18,3 @@ Pour indexer une recette, Modifier le fichier NomCategorie.rst
    Plats/Plats
    Desserts/Desserts
    Entrees/Entrees
-

@@ -11,4 +11,7 @@ Boissons
    :maxdepth: 2
    :numbered:
 
-   chocolat-chaud
+   Chaudes/chocolat-chaud
+   Froides/Citronade
+   Alcoolisees/Mojito
+   Smoothies/Smoothie_fraises
