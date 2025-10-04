@@ -1,4 +1,4 @@
-Ailes de Poulet au Saté 
+Ailes de Poulet au Satay 
 ========================
 
 
