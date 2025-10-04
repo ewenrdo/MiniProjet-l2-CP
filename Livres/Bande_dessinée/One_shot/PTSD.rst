@@ -30,16 +30,6 @@ PTSD est un livre touchant, qui aborde des sujets durs avec un style de dessin t
 
 C'est une BD qui s'illustre surtout par l'ambiance donnée par le dessin et la composition, ce qui la rend tout aussi intéressante lors d'une seconde lecture !
 
-
-Images
-------
-
-.. image:: https://www.bdfugue.com/media/catalog/product/cache/0d950bd4d3aaddc02a824ea154d9c41e/9/7/9791033509530_1_75.webp
-   :alt: Exemple image 1
-   :width: 300px
-   :align: right
-
-
 Proposé par
 -----------
 
