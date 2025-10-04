@@ -48,8 +48,7 @@ Ce qui est je trouve très sympa à lire. J'ai personnellement un faible pour l'
 **Critique sur les éditeurs :** Il y a plusieurs changements qui ont été fait lors entre autre des traductions qui ne me plaisent pas.
  - Premièrement, le titre original "SSS-Class Suicide Hunter" a été changé en "SSS-Class Revival Hunter" pour sans doute pouvoir
 vendre l'oeuvre à plus de monde, mais ça traduit mal l'esprit de l'oeuvre.
- - Deuxièmement, le nom "Gong-Ja" a été traduit, ça ne se fait jamais. C'est sans doute pour expliquer un flashback dans un des premiers
-chapitres, mais les notes de bas de page, ça existe.
+ - Deuxièmement, le nom "Gong-Ja" a été traduit, ça ne se fait jamais. C'est sans doute pour expliquer un flashback dans un des premiers chapitres, mais les notes de bas de page, ça existe.
 
 **Publique conseillé :** C'est pour tous ceux qui n'ont aucun mal à voir le protag mourrir plusieurs fois et qui aiment
 les personnages principaux assez malins pour trouver des failles dans le système, sans rapport avec leur connaissance de l'avenir.
