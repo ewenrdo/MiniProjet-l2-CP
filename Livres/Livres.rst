@@ -49,5 +49,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/un-chapeau-de-paille-d-italie
    Théâtre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
-   Bande_dessinée/Série/PTSD
+   Bande_dessinée/One_shot/PTSD
 
