@@ -12,7 +12,7 @@ Musiques
 
    Morceaux/MusiqueAlgerienne/Kabyle/kabyle
    Morceaux/MusiqueAlgerienne/Rai/rai
-
+   Morceaux/exemple
    Morceaux/Rock/HighwayToHell
    Morceaux/Rock/DanceOfMaya
    Morceaux/Rock/Mon-pere-etait-tellement-de-gauche.rst
@@ -39,8 +39,11 @@ Musiques
    Morceaux/Punk/MortAuxCons.rst
    Morceaux/Punk/PertesEtFracas.rst
 
-   Evènements/exemple
+   Evenements/exemple
    Morceaux/Pop/delete-that
    Morceaux/exemple.rst
    Morceaux/Rap/mauvais-payeur
    Artistes/exemple
+   Morceaux/J-pop/Ai-Scream
+   Morceaux/Pop/Blinding-lights
+   Morceaux/Pop/Shape-of-you.rst
