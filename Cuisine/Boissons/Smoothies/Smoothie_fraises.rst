@@ -41,4 +41,4 @@ Astuces (facultatif)
 Références
 ----------
 
-- `Recette Marmiton < https://www.marmiton.org/recettes/recette_smoothie-fraises_72189.aspx>`_
+- `Recette Marmiton <https://www.marmiton.org/recettes/recette_smoothie-fraises_72189.aspx>`_
