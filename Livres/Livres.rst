@@ -34,6 +34,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/Levenement
    Roman/mon-bel-oranger
    Roman/l-apprenti-epouvanteur
+   Roman/Hygiene-de-l-assassin
    Romance/je-te-retrouverai
    Romance/la-femme-de-menage
    Romance/Valentina
@@ -48,5 +49,4 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/un-chapeau-de-paille-d-italie
    Théâtre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
-
 
