@@ -11,7 +11,7 @@ Cette section présente des suggestions de livres, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Exemple/exemple
+   exemple
    Drame/le-soleil-des-scorta
    Drame/les-miserables
    Dystopie/farenheit-451
