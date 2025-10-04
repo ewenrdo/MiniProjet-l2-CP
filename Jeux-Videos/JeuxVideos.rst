@@ -36,6 +36,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/fifa-24
    Console/super-mario-galaxy
    Console/sonic-racing-crossworlds
+   Console/dying-light
 
 
    Pc/hollow-knight
