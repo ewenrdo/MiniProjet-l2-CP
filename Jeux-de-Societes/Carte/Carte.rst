@@ -8,3 +8,4 @@ Carte
 
     Dominion
     exploding-kittens
+    bang
