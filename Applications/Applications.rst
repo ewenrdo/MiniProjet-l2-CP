@@ -42,3 +42,4 @@ Applications
    Professionel/Productivite/Trello
 
    Professionel/Communication/Discord
+   Professionel/Communication/LinkedIn
