@@ -18,7 +18,6 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    Cafes/Cafes
    Cuisine/Cuisine
    EtudesBoost/EtudesBoost
-   EtudesBoost/Methodes_de_revision/index
    Films-et-Series/Films-Series
    FuturesEmplois/FutursEmplois
    Jeux-de-Societes/Jeux-de-Societes
@@ -29,8 +28,5 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    Restaurants/Restaurants
    SitesUtiles/SitesUtiles
    Structures-E-Sport/Structures
-   FuturesEmplois/FutursEmplois  
-   Cafes/Cafes
-   Jeux-de-Societes/Jeux-de-Societes
    Voyages/Voyages
 
