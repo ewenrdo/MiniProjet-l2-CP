@@ -8,6 +8,6 @@ Films
    Action/index
    Aventure/index
    Biopic/index
-   Comédie/index
+   Comedie/index
    Horreur/index
    Thriller/index
