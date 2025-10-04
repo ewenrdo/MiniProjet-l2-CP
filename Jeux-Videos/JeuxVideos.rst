@@ -33,6 +33,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/Zelda-Breath-of-the-wild
    Console/Professor-Layton
    Console/fifa-24
+   Console/super-mario-galaxy
    Console/sonic-racing-crossworlds
 
 
@@ -63,6 +64,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Balatro	
    Pc/Portal
    Pc/Portal2
+   Pc/stellaris
    Pc/super-hexagon
    Pc/Satisfactory
    Pc/Factorio
