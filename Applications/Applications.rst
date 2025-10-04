@@ -22,6 +22,7 @@ Applications
    Personnel/Divertissement/Plateforme_Streaming/Netflix 
    Personnel/Divertissement/Plateforme_Streaming/Canal_plus
    Personnel/Divertissement/Jeux/ClashRoyale
+   Personnel/Divertissement/Jeux/Plato
 
    Personnel/Sante/Alimentation/Yuka 
    Personnel/Finance/Revolut
@@ -42,4 +43,7 @@ Applications
    Professionel/Productivite/Trello
 
    Professionel/Communication/Discord
-   Personnel/Divertissement/Jeux/Plato
+   Professionel/Communication/LinkedIn
+
+   
+
