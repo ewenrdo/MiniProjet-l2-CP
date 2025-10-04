@@ -8,4 +8,4 @@ Bienvenue dans la section Films et Séries !
    :caption: Catégories:
 
    Films/Films
-   Séries/Séries
+   Series/Series
