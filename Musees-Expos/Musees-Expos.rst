@@ -12,3 +12,4 @@ Musées & Expos
    Musees/musee-de-l-orangerie
    Musees/musee-de-l-immigration
    Musees/hm-museum
+   Musees/Cite-des-Sciences
