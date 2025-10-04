@@ -1,5 +1,15 @@
+stages:
+  - validate
+  - test
+  - build
+
 image: sphinxdoc/sphinx-latexpdf
 
+check_paths:
+  stage: validate
+  script:
+  - ./check_paths.sh
+      
 test-html:
   stage: test
   script:
