@@ -11,6 +11,8 @@ Applications
 
    Personnel/Shopping/Unidays
    Personnel/Shopping/Tymo
+   Personnel/Shopping/Amazon
+   Personnel/Shopping/Cdiscount
 
    Personnel/Voyage-Transport/Bustrackr
    Personnel/Voyage-Transport/BonjourRATP
