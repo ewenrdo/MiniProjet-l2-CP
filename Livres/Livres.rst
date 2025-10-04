@@ -28,6 +28,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/les-etranger
    Roman/crime-et-chatiment
    Roman/hunger-games
+   Roman/La_vie_devant_soi
    Roman/le-chant-d-achille
    Roman/l-anomalie
    Roman/frigiel-et-fluffy
@@ -48,5 +49,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/un-chapeau-de-paille-d-italie
    Théâtre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
-   Roman/La_vie_devant_soi
+   
 
