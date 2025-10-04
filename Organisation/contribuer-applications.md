@@ -23,7 +23,7 @@ Avant de commencer à coder ou à écrire un fichier :
 
   ##### Ensuite
 - Ajoutez ou modifiez les fichiers .rst nécessaires (par ex. une nouvelle application dans `Applications/`).
-- Respectez la structure proposée (voir dossier `Applications` pour un exemple).
+- Respectez la structure proposée (voir dossier `Applications` pour un exemple), ne pas utiliser les accents, les espaces pour les nom du fichier/dossier qui doivent aussi commencer par une majuscule.
 - Commitez avec un message clair:
      ```bash
      git add Applications/ma-super-appli.rst
