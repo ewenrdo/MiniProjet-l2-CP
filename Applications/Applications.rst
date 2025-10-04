@@ -9,11 +9,11 @@ Applications
    :maxdepth: 4
 
    Personnel/Divertissement/LifeStyle/Memorizer
-   Personnel/Santé/Développement_Personnel/MyFitnessPal
+   Personnel/Sante/Developpement_Personnel/MyFitnessPal
    Personnel/Shopping/Unidays
    Personnel/Shopping/Tymo
    Personnel/Voyage-Transport/Bustrackr
-   Professionel/Productivité/Trello
+   Professionel/Productivite/Trello
    Personnel/Divertissement/Musique/Spotify
    Personnel/Divertissement/Plateforme_Streaming/Netflix  
-   Personnel/Santé/Alimentation/Yuka 
+   Personnel/Sante/Alimentation/Yuka 
