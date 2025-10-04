@@ -17,4 +17,7 @@ Cette section présente les pages de mangas, classées par genre.
     
     Seinen/vagabond.rst
     Seinen/Berserk.rst
-    Shojo/LoveBeLovedLeaveBeLeft
+    
+    Shonen/ChainsawMan.rst
+    
+    Shojo/LoveBeLovedLeaveBeLeft.rst
