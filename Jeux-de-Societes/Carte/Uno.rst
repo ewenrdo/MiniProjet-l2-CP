@@ -1,32 +1,18 @@
-Dominion
-===========
+UNO
+===
 
-Fiche technique
----------------
 
-**Titre Du Jeu :** *Dominion*
-**Type :** Jeu de Cartes / Deck Building
-**Difficulté des règles :** Moyenne
-**Catégorie :** Eurogame / Familial compétitif
-**Temps de jeu :** 30-45 min
-**Public conseillé :** Tout le monde 
+* **Type :** jeu de cartes
+* **Catégorie :** Famille / Party (2–10 joueurs)
+* **Difficulté des règles :** Facile  
+* **Temps de jeu :** 15–30 min
 
-Description
-------------
-Dans Dominion, chaque joueur incarne un monarque qui cherche à bâtir son royaume. 
-Chacun commence avec un petit paquet de cartes identiques et, au fil de la partie, doit acquérir de nouvelles cartes — 
-actions, trésors et provinces — pour améliorer son jeu et accumuler des points de victoire. 
-La stratégie repose sur l'optimisation de son deck, l'équilibre entre économie, 
-puissance et objectifs à long terme.
+Avis
+____
 
-Avis personnel
---------------
+UNO est un classique accessible à tous : règles simples, parties rapides et mélange de stratégie légère et de chance. Idéal pour réunir la famille ou animer une soirée entre ami·e·s. Les cartes spéciales (inversion, +2, +4, changement de couleur) apportent du suspense et des retournements de situation — parfait pour des parties dynamiques et souvent très compétitives.
 
-**Note :** 5/5
+Contributeur
+___________
 
-**Critique :**
-C'est un jeu très rafraichissant et amusant meme après un nombre important de parties.
-Un classique moderne qui a popularisé le principe du deckbuilding. 
-Accessible mais riche, il offre une grande rejouabilité grâce aux combinaisons variées de cartes.
-
-Signé : Sirius Lemaitre
+Cornet Ethys
