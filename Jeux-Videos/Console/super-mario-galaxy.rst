@@ -32,7 +32,7 @@ Images
 ------
 
 .. image:: https://m.media-amazon.com/images/I/71gOWJnWXaL._UF1000,1000_QL80_.jpg
-   :alt: Jacquette du jeu su Wii
+   :alt: Jaquette du jeu su Wii
    :align: center
 
 Auteur
