@@ -90,3 +90,4 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/brawl-stars
    Mobile/MobileLegends
    Mobile/dbz-dokkanbattle
+   Mobile/cookie-run-kingdom
