@@ -32,8 +32,14 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Console/demons-souls
    Console/Zelda-Breath-of-the-wild
    Console/Professor-Layton
+   Console/Pokemon-Saphir-Alpha/Pokemon-Saphir-Alpha
+   Console/ghost-of-tsushima
    Console/fifa-24
    Console/super-mario-galaxy
+   Console/sonic-racing-crossworlds
+   Console/dying-light
+
+
 
 
    Pc/hollow-knight
@@ -57,6 +63,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/DELTARUNE
    Pc/Wizard101
    Pc/animal-well.rst
+   Pc/the-messenger.rst
    Pc/Undertale
    Pc/Silksong
    Pc/Sons-Of-The-Forest
