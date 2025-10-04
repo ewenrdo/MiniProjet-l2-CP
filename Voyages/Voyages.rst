@@ -10,4 +10,6 @@ Chaque voyage est accompagné d'une brève description.
    :caption: Contenu:
    :numbered:
    :maxdepth: 2
+
+   Exemple/exemple
    
