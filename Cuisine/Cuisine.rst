@@ -26,4 +26,9 @@ Pour indexer une recette, Modifier le fichier NomCategorie.rst
 
    
    Plats/Asiatiques/Ailes-Poulet-Saté
-   (création de la recette Poulet Saté)
+   Cuisine/Apéros/Canneles
+   Cuisine/Boissons/chocolat-chaud
+   Cuisine/Plats/Américains/MarinadeDeBoeuf
+   Cuisine/Plats/Asiatiques/Ailes-Poulet-Saté
+   Cuisine/(création de la recette Poulet Saté)
+
