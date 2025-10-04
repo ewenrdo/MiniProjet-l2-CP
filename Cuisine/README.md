@@ -43,7 +43,7 @@ Je vous invite à aller voir les méthodes de contribution : [cliquez ici](https
 Lorsqu'une nouvelle contribution est ajoutée, respectez les règles suivantes :
 
 ### Si vous ajoutez une recette dans une catégorie existante
-Placez votre fiche dans le fichier `Cuisine.rst` correspondant. Exemple : pour une recette dans la categorie Boissons/ le fichier Cookie, insérez dans Cuisine.rst **Boissons/Cookie**  .
+Placez votre fiche dans le fichier `NomCategorie.rst` correspondant. Exemple : pour une recette de Cookie dans la categorie Desserts/ , ajouter dans Desserts.rst la ligne **Cookie**  .
 
 ### Si vous créez une nouvelle catégorie
 1. Créez un fichier `.rst` avec le nom de la nouvelle catégorie.  
