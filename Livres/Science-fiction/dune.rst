@@ -1,9 +1,6 @@
 Dune
 ====
 
-Présentation
-------------
-
 **Auteur :** Frank Herbert  
 
 **Date de publication :** 1965  

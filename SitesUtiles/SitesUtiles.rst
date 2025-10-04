@@ -8,5 +8,5 @@ Sites Utiles
    :numbered:
    :maxdepth: 2
 
-   Catégories/Catégories
+   Categories/Categories
    Exemple

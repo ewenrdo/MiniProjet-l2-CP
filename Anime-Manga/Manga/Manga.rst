@@ -19,3 +19,4 @@ Cette section présente les pages de mangas, classées par genre.
     Seinen/Berserk.rst
     
     Shonen/ChainsawMan.rst
+

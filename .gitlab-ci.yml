@@ -1,5 +1,15 @@
+stages:
+  - validate
+  - test
+  - build
+
 image: sphinxdoc/sphinx-latexpdf
 
+check_paths:
+  stage: validate
+  script:
+  - ./check_paths.sh
+      
 test-html:
   stage: test
   script:
@@ -18,5 +28,3 @@ compile_pdf_and_store_pdf:
     paths:
     - notre-petit-guide.pdf
     expire_in: 12 hours
-  only:
-    - main
