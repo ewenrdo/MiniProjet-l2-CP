@@ -34,7 +34,7 @@ C'est une BD qui s'illustre surtout par l'ambiance donnée par le dessin et la c
 Images
 ------
 
-#.. image:: https://www.bdfugue.com/media/catalog/product/cache/0d950bd4d3aaddc02a824ea154d9c41e/9/7/9791033509530_1_75.webp
+.. image:: https://www.bdfugue.com/media/catalog/product/cache/0d950bd4d3aaddc02a824ea154d9c41e/9/7/9791033509530_1_75.webp
    :alt: Exemple image 1
    :width: 300px
    :align: right
