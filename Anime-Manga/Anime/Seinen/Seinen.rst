@@ -8,4 +8,4 @@ Seinen
    TerrorInResonance
    86
    K-on
-   Fate/Zero
+   Fate_Zero
