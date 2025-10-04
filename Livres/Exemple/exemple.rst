@@ -11,10 +11,10 @@ Présentation
 **Date de publication :** 1 janvier 2020
 
 
-**Prix :** 9,99 €
-
-
 **Éditeur :** Éditeur du livre
+
+
+**Prix :** 9,99 €
 
 
 .. Une introduction à l'histoire du livre
