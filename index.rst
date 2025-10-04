@@ -15,13 +15,13 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    Activites/Activites
    Anime-Manga/Anime-Manga
    Applications/Applications
-   Cafés/Cafes
+   Cafes/Cafes
    Cuisine/Cuisine
    EtudesBoost/EtudesBoost
-   EtudesBoost/Méthodes_de_révision/index
-   Films-et-Séries/Films-Séries
-   FuturesEmplois/FutursEmplois  
-   Jeux-de-Sociétés/Jeux-de-Sociétés
+   EtudesBoost/Methodes_de_revision/index
+   Films-et-Series/Films-Series
+   FuturesEmplois/FutursEmplois
+   Jeux-de-Societes/Jeux-de-Societes
    Jeux-Videos/JeuxVideos
    Livres/Livres
    Musees-Expos/Musees-Expos
