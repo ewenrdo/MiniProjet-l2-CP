@@ -50,7 +50,10 @@ Applications
    Professionel/Communication/Discord
    Professionel/Communication/LinkedIn
 
-   
+   Personnel/Divertissement/Lecture/Kindle
+   Professionel/Application_dev/Vscode
+   Professionel/Finance_professionel/Quickbooks
+
 
 
 
