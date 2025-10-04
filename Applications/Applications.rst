@@ -45,6 +45,8 @@ Applications
    Personnel/Navigateur/Opera
    Personnel/Navigateur/Safari
 
+   Personnel/Distribution/F-Droid
+
    Professionel/Productivite/Trello
 
    Professionel/Communication/Discord
