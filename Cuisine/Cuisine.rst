@@ -13,8 +13,9 @@ Pour indexer une recette, Modifier le fichier NomCategorie.rst
 
    exempleRecette
    Accompagnements/Accompagnements
-   Apéros/Aperos
+   Aperos/Aperos
    Boissons/Boissons
    Plats/Plats
    Desserts/Desserts
-   Entrées/Entrees
+   Entrees/Entrees
+
