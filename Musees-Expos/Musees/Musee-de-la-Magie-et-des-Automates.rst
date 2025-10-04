@@ -1,4 +1,4 @@
-Musée de la Magie et des Automates
+Musee de la Magie et des Automates
 ==================================
 :Adresse: 11 Rue Saint-Paul, 75004 Paris, France
 :Ville:  Paris

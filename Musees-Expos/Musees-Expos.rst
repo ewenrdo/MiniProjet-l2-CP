@@ -8,5 +8,5 @@ Musées & Expos
    Expos/template
    
    Musees/template
-   Musees/Musée-de-la-Magie-et-des-Automates
+   Musees/Musee-de-la-Magie-et-des-Automates
    Musees/musee-de-l-orangerie
