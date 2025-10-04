@@ -11,7 +11,6 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    :numbered:
    :maxdepth: 2
    
-   exemple
    IA/developpeur-ia
    Data/data-engineer
    Data/data-scientist

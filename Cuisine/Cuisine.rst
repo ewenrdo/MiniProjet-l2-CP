@@ -8,8 +8,6 @@ Bienvenue dans l'index des recettes
    :maxdepth: 2
    :numbered:
 
-
-   exempleRecette
    Aperos/Canneles
    Boissons/chocolat-chaud
    Plats/Americains/MarinadeDeBoeuf

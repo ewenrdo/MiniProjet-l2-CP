@@ -17,9 +17,7 @@ release = '0.1'
 extensions = []
 
 templates_path = ['_templates']
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '**/exemple.rst', '**/exemples.rst']
-
-suppress_warnings = ['toc.excluded']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '**/*exemple*']
 
 
 language = 'fr'
