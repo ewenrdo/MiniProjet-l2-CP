@@ -8,27 +8,38 @@ Applications
    :numbered:
    :maxdepth: 4
 
-   Personnel/Divertissement/LifeStyle/Memorizer
-   Personnel/Santé/Développement_Personnel/MyFitnessPal
+   Personnel/Sante/Developpement_Personnel/MyFitnessPal
+
    Personnel/Shopping/Unidays
    Personnel/Shopping/Tymo
+
    Personnel/Voyage-Transport/Bustrackr
    Personnel/Voyage-Transport/BonjourRATP
    Personnel/Voyage-Transport/IleDeFranceMobilites
    Personnel/Voyage-Transport/SncfConnect
-   Professionel/Productivité/Trello
+
+   Personnel/Divertissement/LifeStyle/Memorizer
    Personnel/Divertissement/Musique/Spotify
-   Personnel/Divertissement/Plateforme_Streaming/Netflix  
-   Personnel/Santé/Alimentation/Yuka 
+   Personnel/Divertissement/Plateforme_Streaming/Netflix 
+   Personnel/Divertissement/Plateforme_Streaming/Canal_plus
+   Personnel/Divertissement/Jeux/ClashRoyale.rst
+
+   Personnel/Sante/Alimentation/Yuka 
    Personnel/Finance/Revolut
-   Professionel/Communication/Discord
    Personnel/Fitness/Jefit
-   Personnel/Divertissement/Réseaux_sociaux/Snapchat
-   Personnel/Divertissement/Réseaux_sociaux/Instagram
+
+   Personnel/Divertissement/Reseaux_sociaux/Snapchat
+   Personnel/Divertissement/Reseaux_sociaux/Instagram
+   
    Personnel/Education/Code_de_la_route/EnVoitureSimone
    Personnel/Education/ChatGPT
    Personnel/Education/TurboAi
-   Personnel/Divertissement/Plateforme_Streaming/Canal_plus
    Personnel/Education/Moodle
-   Personnel/Divertissement/Jeux/ClashRoyale.rst
+
    Personnel/Navigateur/Chrome.rst
+
+   Personnel/Sante/Alimentation/Yuka 
+
+   Professionel/Productivite/Trello
+
+   Professionel/Communication/Discord
