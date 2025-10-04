@@ -18,3 +18,4 @@ Bienvenue dans l'index des recettes
    Desserts/Cheesecake
    Entrées/FoccaciaAuSaumonFumé
    Plats/Asiatiques/PhoAuBoeuf
+   Plats/Européens/fausse-carbonara
