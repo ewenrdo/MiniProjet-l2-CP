@@ -25,6 +25,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Structures E-Sport](https://moule.informatique.univ-paris-diderot.fr/nesi/l-2-conduite-projet-mini-projet-guide-structure-e-sport)
 - [Futurs Emplois](https://moule.informatique.univ-paris-diderot.fr/gadouche/l-2-conduite-projet-mini-projet-guide-futurs-emplois)
 - [Jeux de Sociétés](https://moule.informatique.univ-paris-diderot.fr/xul/l2-conduite-projet-mini-projet-guide)
+- [Voyages](https://moule.informatique.univ-paris-diderot.fr/fischerm/l-2-conduite-projet-mini-projet-guide-voyages)
 - à compléter !
 
 

@@ -1,7 +1,7 @@
 Titre de la recette 
 ===================
 
-
+**ATTENTION** le nombre de '=' doit être de la même longueur que le titre
 
 **Auteur**: Nom Prénom
 **Temps de préparation :** XX min
