@@ -9,7 +9,7 @@ Séries
    Documentaire/index
    Horreur/index
    Romance/index
-   Comédie/index
+   Comedie/index
    Drame/index
    Policier/index
    Science-Fiction/index
