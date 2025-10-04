@@ -6,4 +6,4 @@ public/
 
 #IGNORER DES FICHIERS
 .vscode/settings.json
-
+.DS_Store 
