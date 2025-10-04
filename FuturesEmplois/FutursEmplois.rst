@@ -12,7 +12,7 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    :maxdepth: 2
    
    exemple
-   IA/développeur-ia
+   IA/developpeur-ia
    IA/ingenieur-systemes-embarques
    Data/data-engineer
    Data/data-scientist
