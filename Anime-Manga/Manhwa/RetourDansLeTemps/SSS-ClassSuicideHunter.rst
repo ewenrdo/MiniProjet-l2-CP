@@ -54,3 +54,11 @@ chapitres, mais les notes de bas de page, ça existe.
 **Publique conseillé :** C'est pour tous ceux qui n'ont aucun mal à voir le protag mourrir plusieurs fois et qui aiment
 les personnages principaux assez malins pour trouver des failles dans le système, sans rapport avec leur connaissance de l'avenir.
 
+Références
+-----------
+
+ - `Traduction française officielle`_
+ - `Fandom (wiki)`_
+
+.. _Traduction française officielle: https://www.lezhinfr.com/detail/daf_1000836
+.. _Fandom (wiki): https://sss-class-suicide-hunter.fandom.com/wiki/SSS-Class_Suicide_Hunter_Wiki
