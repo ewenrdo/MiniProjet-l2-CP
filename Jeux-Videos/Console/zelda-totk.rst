@@ -17,7 +17,7 @@ Contributeurs Clés
   Shigeru Miyamoto est l’un des designers de jeux vidéo les plus influents au monde. Il est derrière la franchise Zelda depuis ses débuts en 1986. Sa vision unique du jeu d'aventure et d'exploration a façonné l'industrie.
 
 - **Eiji Aonuma** - Producteur et directeur de la série Zelda  
- Eiji Aonuma a pris la relève de Miyamoto sur les titres Zelda après *Ocarina of Time* et est maintenant la figure centrale de la direction de la série. Il a supervisé le développement de *Tears of the Kingdom*.
+  Eiji Aonuma a pris la relève de Miyamoto sur les titres Zelda après *Ocarina of Time* et est maintenant la figure centrale de la direction de la série. Il a supervisé le développement de *Tears of the Kingdom*.
 
 Histoire
 --------
