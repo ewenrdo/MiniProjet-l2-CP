@@ -68,6 +68,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/super-hexagon
    Pc/Satisfactory
    Pc/Factorio
+   Pc/Babbdi
 
    Mobile/candy-crush
    Mobile/clash-of-clans
