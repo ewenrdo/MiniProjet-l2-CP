@@ -29,3 +29,4 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    FuturesEmplois/FutursEmplois  
    Cafes/Cafes
    Jeux-de-Societes/Jeux-de-Societes
+   Voyages/Voyages
