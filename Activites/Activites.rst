@@ -21,4 +21,5 @@ Cette section présente des suggestions d'activités, classées par genre.
    Loisirs-et-Divertissements/foire-du-trone
 
    Sport-et-plein-air/barques-lac-daumesnil
+   Loisirs-et-Divertissements/paintball
    Culture-et-Arts/fondation_louis_vuitton
