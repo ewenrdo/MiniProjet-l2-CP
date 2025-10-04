@@ -31,7 +31,7 @@ Gameplay
 - Ces objets débloquent des mouvements et outils (ex. : pioche, batte, moto, souffleur à feuilles), permettant d'accéder à des zones inaccessibles autrement.
 - Plateforme légère et exploration non linéaire.
 
-**Durée estimée :** La trame principale est assez courte (≈ 1 heure). La recherche complète des secrets et succès augmente la durée de vie.
+**Durée estimée :** La trame principale est assez courte (1 heure). La recherche complète des secrets et succès augmente la durée de vie.
 
 Critique personnelle
 ---------------------
