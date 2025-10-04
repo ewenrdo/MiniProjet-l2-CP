@@ -26,7 +26,9 @@ Ancienne tireuse d’élite dans une guerre fictive passée, Jun se retrouve mai
 Critique personnelle
 --------------------
 
-PTSD est un livre touchant, dont le style de dessin plutôt doux contraste avec la duretée de l'histoire.
+PTSD est un livre touchant, qui aborde des sujets durs avec un style de dessin très expressif et coloré. Les personnages sont attachants, on a de envie les voir sortir de leur misère, même s'ils prennent parfois de mauvaises décisions.
+
+C'est une BD qui s'illustre surtout par l'ambiance donnée par le dessin et la composition, ce qui la rend tout aussi intéressante lors d'une seconde lecture !
 
 
 Images
