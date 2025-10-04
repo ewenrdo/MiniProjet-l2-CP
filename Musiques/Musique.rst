@@ -12,7 +12,6 @@ Musiques
 
    Morceaux/MusiqueAlgerienne/Kabyle/kabyle
    Morceaux/MusiqueAlgerienne/Rai/rai
-   Morceaux/exemple
    Morceaux/Rock/HighwayToHell
    Morceaux/Rock/DanceOfMaya
    Morceaux/Rock/Mon-pere-etait-tellement-de-gauche.rst
