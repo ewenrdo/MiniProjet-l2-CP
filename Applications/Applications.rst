@@ -8,7 +8,6 @@ Applications
    :numbered:
    :maxdepth: 4
 
-   Personnel/Sante/Developpement_Personnel/MyFitnessPal
 
    Personnel/Shopping/Unidays
    Personnel/Shopping/Tymo
@@ -22,10 +21,12 @@ Applications
    Personnel/Divertissement/Musique/Spotify
    Personnel/Divertissement/Plateforme_Streaming/Netflix 
    Personnel/Divertissement/Plateforme_Streaming/Canal_plus
-   Personnel/Divertissement/Jeux/ClashRoyale.rst
+   Personnel/Divertissement/Jeux/ClashRoyale
 
    Personnel/Sante/Alimentation/Yuka 
    Personnel/Finance/Revolut
+
+   Personnel/Fitness/MyFitnessPal
    Personnel/Fitness/Jefit
 
    Personnel/Divertissement/Reseaux_sociaux/Snapchat
@@ -36,9 +37,7 @@ Applications
    Personnel/Education/TurboAi
    Personnel/Education/Moodle
 
-   Personnel/Navigateur/Chrome.rst
-
-   Personnel/Sante/Alimentation/Yuka 
+   Personnel/Navigateur/Chrome
 
    Professionel/Productivite/Trello
 
