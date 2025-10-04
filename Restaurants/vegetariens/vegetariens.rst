@@ -6,4 +6,4 @@ végétariens
    :caption: Catégories:
 
    vege
-   Le Potager du Marais
+   Le-Potager-du-Marais

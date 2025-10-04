@@ -11,5 +11,5 @@ Bienvenue dans la section Jeux de Sociétés !
    Carte/Carte
    Connaissance/Connaissance
    Logique/Logique
-   Mémoire/Mémoire
+   Memoire/Memoire
    Plateau/Plateau

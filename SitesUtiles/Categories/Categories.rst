@@ -9,12 +9,12 @@
    IA/DALL-E.rst
    IA/ScriptMe
 
-   Productivité/Coolors
-   Productivité/GoogleFonts
-   Productivité/Lucidchart
-   Productivité/UIColors
-   Productivité/Undraw
-   Productivité/Excalidraw
+   Productivite/Coolors
+   Productivite/GoogleFonts
+   Productivite/Lucidchart
+   Productivite/UIColors
+   Productivite/Undraw
+   Productivite/Excalidraw
 
    Informatique/Bitwarden
    Informatique/Haveibeenpwned
