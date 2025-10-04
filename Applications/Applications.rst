@@ -30,6 +30,7 @@ Applications
    Personnel/Finance/Revolut
 
    Personnel/Fitness/MyFitnessPal
+   Personnel/Divertissement/Plateforme_Streaming/Twitch
    Personnel/Fitness/Jefit
 
    Personnel/Divertissement/Reseaux_sociaux/Snapchat
