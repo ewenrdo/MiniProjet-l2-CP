@@ -26,7 +26,9 @@ Applications
 
    Personnel/Sante/Alimentation/Yuka 
    Personnel/Finance/Revolut
-   Professionel/Communication/Discord
+
+   Personnel/Fitness/MyFitnessPal
+   Personnel/Divertissement/Plateforme_Streaming/Twitch
    Personnel/Fitness/Jefit
 
    Personnel/Divertissement/Reseaux_sociaux/Snapchat
