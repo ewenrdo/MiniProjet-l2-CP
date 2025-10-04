@@ -39,6 +39,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Romance/la-femme-de-menage
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
+   Science-fiction/damasio-la-zone-du-dehors
    Science-fiction/dune
    Science-fiction/ready-player-two
    Spiritualité/confident_woman
