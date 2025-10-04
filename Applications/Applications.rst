@@ -38,6 +38,8 @@ Applications
    Personnel/Education/Moodle
 
    Personnel/Navigateur/Chrome
+   Personnel/Navigateur/Opera
+   Personnel/Navigateur/Safari
 
    Professionel/Productivite/Trello
 
