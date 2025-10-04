@@ -9,7 +9,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 
 ## Listes de forks thématiques (par ordre alphabétique):
 
-
+- [Activités](https://moule.informatique.univ-paris-diderot.fr/vervisch/l-2-conduite-projet-mini-projet-guide-activites/)
 - [Animes/Mangas](https://moule.informatique.u-paris.fr/djatouf/l-2-conduite-projet-mini-projet-guide-anime-manga)
 - [Applications](https://moule.informatique.univ-paris-diderot.fr/cojocaru/l-2-conduite-projet-mini-projet-guide-applications)
 - [Cafés](https://moule.informatique.univ-paris-diderot.fr/hajji/l-2-conduite-projet-mini-projet-guide-cafe)
@@ -23,8 +23,9 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Restaurants](https://moule.informatique.univ-paris-diderot.fr/naitmoul/l-2-conduite-projet-mini-projet-guide-restaurants)
 - [Sites Utiles](https://gitlab.informatique.univ-paris-diderot.fr/logan/l2-conduite-projet-mini-projet-guide)
 - [Structures E-Sport](https://moule.informatique.univ-paris-diderot.fr/nesi/l-2-conduite-projet-mini-projet-guide-structure-e-sport)
-- [Activites](https://moule.informatique.univ-paris-diderot.fr/vervisch/l-2-conduite-projet-mini-projet-guide-activites/)
 - [Futurs Emplois](https://moule.informatique.univ-paris-diderot.fr/gadouche/l-2-conduite-projet-mini-projet-guide-futurs-emplois)
+- [Jeux de Sociétés](https://moule.informatique.univ-paris-diderot.fr/xul/l2-conduite-projet-mini-projet-guide)
+- [Voyages](https://moule.informatique.univ-paris-diderot.fr/fischerm/l-2-conduite-projet-mini-projet-guide-voyages)
 - à compléter !
 
 

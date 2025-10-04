@@ -4,12 +4,9 @@ Sites Utiles
 ====================
 
 .. toctree::
-   :caption: Contenu:
+   :caption: Catégories:
    :numbered:
    :maxdepth: 2
 
-   Catégories/SecuriteInformatique
-   Catégories/Transports
-   Catégories/Productivite
-   Catégories/3D
-   Catégories/Voyages
+   Categories/Categories
+   Exemple
