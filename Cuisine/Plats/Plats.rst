@@ -12,4 +12,4 @@ Plats
    Asiatiques/PhoAuBoeuf
    Americains/MarinadeDeBoeuf
    Europeens/fausse-carbonara
-   Asiatiques/Ailes-Poulet-Saté
+   Asiatiques/Ailes-Poulet-Satay
