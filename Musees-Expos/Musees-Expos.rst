@@ -11,4 +11,5 @@ Musées & Expos
    Musees/Musee-de-la-Magie-et-des-Automates
    Musees/musee-de-l-orangerie
    Musees/musee-de-l-immigration
+   Musees/Cite-des-Sciences
 
