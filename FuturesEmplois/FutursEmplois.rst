@@ -13,6 +13,8 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    
    exemple
    IA/developpeur-ia
+   IA/ingenieur-systemes-embarques
    Data/data-engineer
    Data/data-scientist
+   Cyber/Pentester
    Cyber/ingenieur-en-cybersecurite
