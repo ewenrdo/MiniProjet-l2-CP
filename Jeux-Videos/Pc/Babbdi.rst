@@ -5,8 +5,11 @@ Petite présentation
 -------------------
 
 - **Studio :** Lemaitre Bros (Sirius Lemaitre & Léonard Lemaitre)
+
 - **Date de sortie :** 22 décembre 2022
+
 - **Langage / moteur :** Jeu indépendant — probable usage d'un moteur type Unity (non confirmé)
+
 - **Plateformes :** PC, Mac, Linux
 
 Personnalité marquante
@@ -46,7 +49,7 @@ Critique personnelle
 Auteur
 ------
 
-Rédigé par : **Stefan Zvonkovski** (remplace par ton nom si tu veux)
+Rédigé par : **Aissa Bouajaj**
 
 Références
 ----------
