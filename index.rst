@@ -18,6 +18,7 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    Livres/Livres
    Musees-Expos/Musees-Expos
    Jeux-Videos/JeuxVideos
+   Jeux-de-bar/Jeux-de-bar
    SitesUtiles/SitesUtiles
    Applications/Applications
    Restaurants/Restaurants
