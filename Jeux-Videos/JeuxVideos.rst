@@ -36,19 +36,19 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
 
 
    Pc/hollow-knight
-   Pc/Minecraft/minecraft
+   Pc/minecraft
    Pc/the-finals
    Pc/doom-eternal
-   Pc/Elden-Ring/elden-ring
+   Pc/elden-ring
    Pc/league-of-legends
    Pc/geometry-dash
-   Pc/Valorant/valorant
-   Pc/Dead-by-Daylight/dead-by-daylight.rst
+   Pc/valorant
+   Pc/dead-by-daylight
    Pc/Stardew-Valley
-   Pc/Subnautica/Subnautica
-   Pc/Subnautica/Subnautica-Below-Zero
-   Pc/counter-strike/counter-strike-2
-   Pc/counter-strike/counter-strike-global-offensive
+   Pc/Subnautica
+   Pc/Subnautica-Below-Zero
+   Pc/counter-strike-2
+   Pc/counter-strike-global-offensive
    Pc/roblox
    Pc/Rocket-League
    Pc/Straftat
@@ -72,8 +72,8 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Mobile/altos-adventure
    Mobile/subway-surfers
    Mobile/block-craft
-   Mobile/GenshinImpact.rst
+   Mobile/GenshinImpact
    Mobile/afk-arena
    Mobile/brawl-stars
-   Mobile/MobileLegends.rst
+   Mobile/MobileLegends
    Mobile/dbz-dokkanbattle
