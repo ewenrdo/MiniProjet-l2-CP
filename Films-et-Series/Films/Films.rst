@@ -11,4 +11,5 @@ Films
    Comedie/index
    Horreur/index
    Thriller/index
+   Romance/index
    Drame/index
