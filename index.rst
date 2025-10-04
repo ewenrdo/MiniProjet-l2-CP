@@ -25,7 +25,7 @@ Les petites suggestions des étudiants en Informatique de l'UFR d'Informatique d
    Structures-E-Sport/Structures
    Musiques/Musique
    EtudesBoost/EtudesBoost
-   EtudesBoost/Methodes_de_revision/index
    FuturesEmplois/FutursEmplois  
    Cafes/Cafes
    Jeux-de-Societes/Jeux-de-Societes
+   Voyages/Voyages
