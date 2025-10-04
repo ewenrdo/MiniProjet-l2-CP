@@ -10,11 +10,10 @@ Bienvenue dans l'index des recettes
 
 
    exempleRecette
-   Apéros/Canneles
+   Aperos/Canneles
    Boissons/chocolat-chaud
-   Plats/Américains/MarinadeDeBoeuf
+   Plats/Americains/MarinadeDeBoeuf
    Plats/Asiatiques/PouletFritJaponais
    Desserts/Tiramisu
    Desserts/Cheesecake
-   Entrées/FoccaciaAuSaumonFumé
-
+   Entrees/FoccaciaAuSaumonFume
