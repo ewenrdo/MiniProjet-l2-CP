@@ -1,7 +1,6 @@
-Présentation
-===================================
 
-**Titre** : < Titre du contenu >
+< Titre de la Musique>
+===================================
 
 **Artiste** : < Artiste / Groupe >
 

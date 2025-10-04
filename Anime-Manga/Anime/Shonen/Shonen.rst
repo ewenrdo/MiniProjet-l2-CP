@@ -10,3 +10,4 @@ Shonen
    Naruto
    Bleach
    Baki
+   TokyoRevengers

@@ -1,8 +1,6 @@
 
-Présentation
+< Titre de l'événement >
 ===================================
-
-**Nom de l'événement** : < Nom du concert / festival >
 
 **Lieu** : < Ville / Salle / Parc >
 

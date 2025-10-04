@@ -2,8 +2,6 @@
 God Bless the Child
 ===================================
 
-**Titre** :  God Bless the Child
-
 **Artiste** : Billie Holiday 
 
 **Type** :  Single
