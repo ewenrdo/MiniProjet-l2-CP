@@ -30,3 +30,5 @@ Applications
    Personnel/Education/TurboAi
    Personnel/Divertissement/Plateforme_Streaming/Canal_plus
    Personnel/Education/Moodle
+   Personnel/Divertissement/Jeux/ClashRoyale.rst
+   Personnel/Navigateur/Chrome.rst
