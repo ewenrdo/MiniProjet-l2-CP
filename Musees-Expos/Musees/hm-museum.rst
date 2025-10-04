@@ -20,7 +20,7 @@ Collections permanentes
 
 Expositions temporaires notables
 --------------------------------
-- *Cannabis Japonica: Shinto & the Spirit of 麻* — exposition qui explore comment le chanvre est intégré dans la culture japonaise traditionnelle.
+- *Cannabis Japonica: Shinto & the Spirit* — exposition qui explore comment le chanvre est intégré dans la culture japonaise traditionnelle.
 - *Cannabis (r)Evolution* (Barcelone) — sur l’évolution des variétés et la contre-culture.
 
 Conseils pratiques
