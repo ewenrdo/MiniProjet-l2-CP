@@ -39,7 +39,7 @@ Appareils & systèmes compatibles
 
 Images
 ------
-.. image:: https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg
+.. image:: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnoirCtiJhhN8Tvo0FJRRd4CInsOXkRX9EbA&s
    :alt: Logo VSCode
    :width: 150px
    :align: right
