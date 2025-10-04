@@ -29,6 +29,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/crime-et-chatiment
    Roman/hunger-games
    Roman/La_vie_devant_soi
+   Roman/Mille_soleils_splendides
    Roman/le-chant-d-achille
    Roman/l-anomalie
    Roman/frigiel-et-fluffy
