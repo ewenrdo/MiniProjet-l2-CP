@@ -1,0 +1,14 @@
+Plats
+=====
+
+**ATTENTION:** Modifier ce fuchier si vous voulez indexer une categorie ou une recette dans **Plats/.**
+
+.. toctree::
+   :caption: Plats
+   :maxdepth: 2
+   :numbered:
+
+   Asiatiques/PouletFritJaponais
+   Asiatiques/PhoAuBoeuf
+   Américains/MarinadeDeBoeuf
+
