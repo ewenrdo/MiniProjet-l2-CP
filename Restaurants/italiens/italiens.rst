@@ -6,5 +6,5 @@ italiens
    :caption: Catégories:
 
    Passerini
-   IL GRANO
+   IL-GRANO
    convivium
