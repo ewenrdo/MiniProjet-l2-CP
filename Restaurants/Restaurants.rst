@@ -22,7 +22,7 @@ Bienvenue dans la section Réstaurant !
    marocains/marocains
    thailandais/thailandais
    turcs/turcs
-   vegetariens/végétariens
+   vegetariens/vegetariens
    vietnamiens/vietnamiens
    mexicains/mexicains
    restaurants-a-volonte/restaurants_a_volonte
