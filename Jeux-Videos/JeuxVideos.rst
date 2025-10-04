@@ -67,12 +67,12 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Factorio
 
    Mobile/candy-crush
-   Mobile/Clash-of-clans/clash-of-clans
+   Mobile/clash-of-clans
    Mobile/clash-royale
    Mobile/altos-adventure
    Mobile/subway-surfers
    Mobile/block-craft
-   Mobile/GenshinImpact/GenshinImpact.rst
+   Mobile/GenshinImpact.rst
    Mobile/afk-arena
    Mobile/brawl-stars
    Mobile/MobileLegends.rst
