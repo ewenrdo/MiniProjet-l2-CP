@@ -63,6 +63,7 @@ Cette section présente des suggestions de jeux vidéo, classées par genre.
    Pc/Portal
    Pc/Portal2
    Pc/super-hexagon
+   Pc/Satisfactory
    Pc/Factorio
 
    Mobile/candy-crush
