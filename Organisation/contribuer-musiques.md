@@ -1,17 +1,15 @@
 # Contribution Musiques
 
-## Comment ajouter une musique, un album ou un evenement ? 🤔
+## Comment ajouter une musique, un artiste ou un evenement ?
 
 
 1. Tout d'abord, lisez `CONTRIBUTING.md`
-2. Pour soumettre un contenu qui n'a pas encore été ajouté, créez un ticket dans la section `Tickets` et ajoutez y le lien de votre fork avec les changements qui vous voulez apporter
-3. Attendez l'approbation d'un `maintainer` puis faire une merge request (requete de fusion)
 
-> [!WARNING]
-> Il faut créer le ticket et la MR sur le fork [Musiques](https://moule.informatique.univ-paris-diderot.fr/mazri/l-2-conduite-projet-mini-projet-guide-musiques), n'envoyez pas votre TICKET/MR directement sur le dépôt upstream s'il vous plaît !!!
+2. Ensuite, créez un ticket dans la section `Tickets` pour expliquer ce que vous voulez ajouter.
 
+3. Attendez l'approbation d'un `maintainer` puis faites un fork ajoutant le contenu que vous voulez ajouter et faites une requête de fusion :)
 
-Pensez à bien respecter la strcucture des fichiers musiques. Le format doit être `.rst` ! Et n'utilisez pas d'émojis car ils provoqueront des erreurs dans la pipeline pdf !
+☝️ Les fichiers `Musiques/Morceaux/exemple.rst` & `Musiques/Evenements/exemple.rst` & `Musiques/Artistes/exemple.rst` vous permettent de voir la structure autorisée des fichiers musiques)
 
-> [!TIP]
-> Des fichiers `exemple.rst` existent pour en savoir d'avantages sur la structure demandée
+> [!WARNING] IL FAUT RENSEIGNER LE CHEMIN  DE VOTRE FICHIER DANS `Musiques/Musiques.rst`
+> exemple : Ajout de `blabla.rst` dans `Disco/`, il faut modifier Musiques.rst pour ajouter la ligne `Morceaux/Discord/blabla`
