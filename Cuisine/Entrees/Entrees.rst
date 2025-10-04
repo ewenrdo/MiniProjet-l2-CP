@@ -11,7 +11,7 @@ Entrees
    :numbered:
 
 
-   FoccaciaAuSaumonFumé.rst
+   FoccaciaAuSaumonFume.rst
 
 
 
