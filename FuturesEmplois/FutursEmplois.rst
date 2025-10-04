@@ -19,3 +19,4 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    Cyber/Pentester
    Cyber/ingenieur-en-cybersecurite
    Cyber/architecte-reseaux-et-cybersecurite
+   Developpement-Logiciel-et-Application/Developpeur-Jeux-Videos
