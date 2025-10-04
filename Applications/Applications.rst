@@ -44,6 +44,7 @@ Applications
    Personnel/Navigateur/Chrome
    Personnel/Navigateur/Opera
    Personnel/Navigateur/Safari
+   Personnel/Navigateur/Firefox
 
    Professionel/Productivite/Trello
 
