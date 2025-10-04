@@ -44,6 +44,7 @@ Applications
    Personnel/Navigateur/Chrome
    Personnel/Navigateur/Opera
    Personnel/Navigateur/Safari
+   Personnel/Navigateur/Firefox
 
    Personnel/Distribution/F-Droid
 
