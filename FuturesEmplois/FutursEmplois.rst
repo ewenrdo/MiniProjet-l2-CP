@@ -18,4 +18,4 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    Data/data-scientist
    Cyber/Pentester
    Cyber/ingenieur-en-cybersecurite
-   Cyber/architecte-réseaux-et-cybersécurité
+   Cyber/architecte-reseaux-et-cybersecurite
