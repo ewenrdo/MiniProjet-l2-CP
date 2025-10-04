@@ -8,5 +8,14 @@ EtudesBoost
    Outils_numeriques/outils_numeriques
    travail_en_groupe/travail_en_groupe
    Ressources_Externes/sites_plateformes
-   Méthodes_de_révision/Flashcards
-   Méthodes_de_révision/Feynman
+   Methodes_de_revision/Flashcards
+   Methodes_de_revision/Feynman
+   Chaines_Youtube/informatique
+   Chaines_Youtube/maths
+   Conseils/conseils_etudiants
+   Methodes_de_revision/Pomodoro
+   Motivation/Motivation
+   Methodes_de_revision/SQ3R
+   Methodes_de_revision/ActiveRecall
+   Bien_etre_Gestion_du_stress/Bien_etre_Gestion_du_stress
+
