@@ -20,6 +20,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Fantaisie/le-seigneur-des-anneaux
    Fantaisie/Terremer
    Fantaisie/RedQueen
+   Fantaisie/Numero-4
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
@@ -52,3 +53,4 @@ Cette section présente des suggestions de livres, classées par genre.
    TrueCrime/tremblez-crimes-froid
    Roman/Frerekaza
 
+   Non-fiction/pourquoi-nous-dormons
