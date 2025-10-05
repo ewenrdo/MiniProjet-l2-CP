@@ -5,6 +5,7 @@ Informatique
    :maxdepth: 2
    :caption: Informatique
 
+   ComfyGuide
    Bitwarden
    HackerNews
    Haveibeenpwned
