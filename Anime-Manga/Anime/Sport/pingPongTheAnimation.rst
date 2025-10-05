@@ -1,5 +1,5 @@
 Ping Pong The Animation
-================
+=======================
 
 © 1996 Taiyou Matsumoto / Tatsunoko Production
 
@@ -16,8 +16,6 @@ Peco et Smile sont deux amis d'enfances qui ont pratiqué dans le même dojo de 
 Les deux se distinguent par leurs attitudes : Peco est avide de victoire et arrogant, tandis
 que Smile s'en fiche de gagner. Ils débutent leur première année dans le club de ping pong du lycée,
 où d'autres reconnaisent leurs talents.
-
-
 
 Mon avis
 --------
