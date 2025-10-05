@@ -26,6 +26,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Futurs Emplois](https://moule.informatique.univ-paris-diderot.fr/gadouche/l-2-conduite-projet-mini-projet-guide-futurs-emplois)
 - [Jeux de Sociétés](https://moule.informatique.univ-paris-diderot.fr/xul/l2-conduite-projet-mini-projet-guide)
 - [Voyages](https://moule.informatique.univ-paris-diderot.fr/fischerm/l-2-conduite-projet-mini-projet-guide-voyages)
+- [Memes](https://moule.informatique.univ-paris-diderot.fr/daimi/l-2-conduite-projet-memes)
 - à compléter !
 
 
