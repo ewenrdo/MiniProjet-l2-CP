@@ -61,3 +61,5 @@ Références
 
 .. _Traduction française officielle: https://www.lezhinfr.com/detail/daf_1000836
 .. _Fandom (wiki): https://sss-class-suicide-hunter.fandom.com/wiki/SSS-Class_Suicide_Hunter_Wiki
+
+Ecrit par Kiu Wai ABEMONTY
