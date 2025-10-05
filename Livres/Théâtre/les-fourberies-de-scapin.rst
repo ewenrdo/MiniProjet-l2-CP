@@ -12,7 +12,7 @@ Présentation
 Histoire
 --------
 
-_**Les Fourberies de Scapin**_ raconte les aventures de Scapin, valet rusé et ingénieux, 
+**Les Fourberies de Scapin** raconte les aventures de Scapin, valet rusé et ingénieux, 
 qui utilise sa ruse pour aider les jeunes amoureux à surmonter les obstacles posés par leurs pères autoritaires. Entre quiproquos, 
 tromperies et intrigues hilarantes, Scapin manipule chaque situation à son avantage, provoquant rire et étonnement à chaque scène.  
 
