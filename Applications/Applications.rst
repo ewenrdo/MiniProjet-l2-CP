@@ -11,6 +11,8 @@ Applications
 
    Personnel/Shopping/Unidays
    Personnel/Shopping/Tymo
+   Personnel/Shopping/Amazon
+   Personnel/Shopping/Cdiscount
 
    Personnel/Voyage-Transport/Bustrackr
    Personnel/Voyage-Transport/BonjourRATP
@@ -22,11 +24,13 @@ Applications
    Personnel/Divertissement/Plateforme_Streaming/Netflix 
    Personnel/Divertissement/Plateforme_Streaming/Canal_plus
    Personnel/Divertissement/Jeux/ClashRoyale
+   Personnel/Divertissement/Jeux/Plato
 
    Personnel/Sante/Alimentation/Yuka 
    Personnel/Finance/Revolut
 
    Personnel/Fitness/MyFitnessPal
+   Personnel/Divertissement/Plateforme_Streaming/Twitch
    Personnel/Fitness/Jefit
 
    Personnel/Divertissement/Reseaux_sociaux/Snapchat
@@ -38,7 +42,26 @@ Applications
    Personnel/Education/Moodle
 
    Personnel/Navigateur/Chrome
+   Personnel/Navigateur/Opera
+   Personnel/Navigateur/Safari
+   Personnel/Navigateur/Firefox
+
+   Personnel/Distribution/F-Droid
 
    Professionel/Productivite/Trello
 
    Professionel/Communication/Discord
+   Professionel/Communication/LinkedIn
+
+   Personnel/Divertissement/Lecture/Kindle
+   Professionel/Application_dev/Vscode
+   Professionel/Finance_professionel/Quickbooks
+
+
+
+
+
+
+
+   Professionel/Organisation/Notion   
+
