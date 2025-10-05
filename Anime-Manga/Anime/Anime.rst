@@ -9,3 +9,4 @@ Anime
    Shonen/Shonen
    Isekai/Isekai
    Shojo/Shojo
+   Seinen/Seinen

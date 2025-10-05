@@ -1,3 +1,5 @@
+:orphan:
+
 Exemple de format de Travail
 =============================
 

@@ -16,3 +16,9 @@ Musiques
    Morceaux/Jazz/GodBlessTheChild
    Morceaux/R&B/ill-take-care-of-you
    Morceaux/Jazz/Nardis
+   Morceaux/Pop/delete-that
+   Morceaux/Rap/mauvais-payeur
+   Artistes/exemple
+   Morceaux/J-pop/Ai-Scream
+   Morceaux/Pop/Blinding-lights
+   Morceaux/Pop/Shape-of-you.rst

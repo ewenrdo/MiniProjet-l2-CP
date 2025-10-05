@@ -5,3 +5,7 @@ Carte
     :caption: Contenu
     :numbered:
     :maxdepth: 2
+
+    Dominion
+    exploding-kittens
+    bang

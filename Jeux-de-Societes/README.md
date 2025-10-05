@@ -32,7 +32,7 @@ Si vous voulez rajouter une catégorie faite un ticket et une merge request
 ## Format de contribution
 
 * **Titre du jeu :** Nom du jeu
-* ** Type :** jeu de Plateau/ Carte/ Adresse/ Connaissance/ Mémoire/ Logique
+* **Type :** jeu de Plateau/ Carte/ Adresse/ Connaissance/ Mémoire/ Logique
 * **Catégorie :** duo, coopératifs, Eurogames ou familiaux
 * **Difficulté des règles :** Facile / Moyenne / Difficile  
 * **Temps de jeu :** XX H/min  
