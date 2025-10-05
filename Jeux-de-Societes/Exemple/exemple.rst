@@ -6,6 +6,7 @@ Titre du jeu
 * **Catégorie :** duo
 * **Difficulté des règles :** Difficile  
 * **Temps de jeu :** 2H
+* **Nombre de joueurs :** 4
 
 Avis
 ____
