@@ -12,4 +12,5 @@ Musées
    musee-national-histoire-moldavie
    hm-museum
    Cite-des-Sciences
+   Fabre
 
