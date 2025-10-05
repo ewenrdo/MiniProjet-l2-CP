@@ -45,6 +45,7 @@ Images
 
 .. image:: https://upload.wikimedia.org/wikipedia/fr/d/dd/Brawlstars.png
    :alt: image-brawl-stars-logo
+   :align: center
 
 Auteur
 ------

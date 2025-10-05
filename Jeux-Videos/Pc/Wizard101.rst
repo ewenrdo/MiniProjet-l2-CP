@@ -13,7 +13,7 @@ Présentation
 **Moteur graphique:** Gamebryo
 
 
-**Plateformes :** PC, Console (Récemment en Beta sur Xbox, bientôt dispinible sur Playstation)
+**Plateformes :** PC, Console (Récemment en Beta sur Xbox, bientôt disponible sur Playstation)
 
 **Prix :** Installation gratuite. Cependant, après une courte période d'essai un abonnement est nécessaire pour accéder à toutes les zones du jeu (Ou bien acheter définitivement chaque zone avec la monnaie du jeu)
 
@@ -36,9 +36,9 @@ Les combats (PVE ou PVP) sont le centre du gameplay du jeu. Ils reposent sur un 
 Les combats prennent la forme d'une partie de cartes. Il est possible d'attaquer, de se soigner, de renforcer un autre sort ou bien de passer son tour.
 Chaque entité possède une jauge de vie. Les sorciers quant à eux possèdent une jauge de vie et de mana.
 Chaque entité possède une école principale (Feu, Glace, Tempêtes, Harmonie, Vie, Mythes, Mort) et possède donc des sorts spécifiques à son école. 
-Le choix de l'école principale lors de la création du personnage aura un impact sur vos statistiques de base et sur votre rôle dans l'équipe. 
+Le choix de l'école principale lors de la création du personnage aura un impact sur vos statistiques de base et sur votre rôle dans l'équipe. (DPS, Tank/Soutien etc...)
 
-Il est possible d'obtenir de l'équipement en combattant des ennemis ou bien via l'artisanat. Les différents équipements influencent vos statistiques en jeu.
+Il est possible d'obtenir de l'équipement en récompense de combat ou bien via l'artisanat. Les différents équipements influencent vos statistiques en jeu.
 
 
 
@@ -50,7 +50,7 @@ Le système de combat, bien qu'il soit simple, reste très plaisant et intuitif.
 J'apprécie particulièrement le fait qu'en progressant dans le jeu, la coopération avec d'autres joueurs devient essentielle. Certains donjons ou combat de boss exigent une vraie stratégie pour réussis.
 Malgré que le moteur graphique commence à dater, le jeu reste agréable à jouer.
 On peut tout à fait obtenir gratuitement des équipements suffisemment bons pour vaincre tous les boss et réussir tous les donjons. 
-Cependant pour obtenir les objets les plus optimisés, il faut souvent passer par l'achat de lots (Des sortes de coffres avec un drop aléatoire). Chose qui peut être frustrante pour les joueurs qui ne veulent pas passer par des microtransactions.
+Cependant pour obtenir les objets les plus optimisés, il faut souvent passer par l'achat de lots (Des sortes de coffres avec un drop aléatoire). Ce qui peut être frustrant pour les joueurs qui ne veulent pas passer par des microtransactions.
 
 
 Auteur
