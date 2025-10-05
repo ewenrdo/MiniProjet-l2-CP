@@ -5,4 +5,7 @@ Expos
    :maxdepth: 2
    :caption: Contenu de la section Expos
    
+
    le-futur-du-vivant
+   mondes-flottants
+
