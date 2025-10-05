@@ -18,4 +18,8 @@ Pour indexer une recette, Modifier le fichier NomCategorie.rst
    Plats/Plats
    Desserts/Desserts
    Entrees/Entrees
+    PetitsDejeuners/Pancakes
+   PetitsDejeuners/Crepes
+   Sauces/Bechamel
+   Sauces/Pesto
 
