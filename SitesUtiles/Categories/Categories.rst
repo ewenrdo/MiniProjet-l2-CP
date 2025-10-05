@@ -1,5 +1,9 @@
+Categories
+===========
+
 .. toctree::
    :maxdepth: 2
+   :caption: Categories
 
    3D/3D
    BonsPlans/BonsPlans
@@ -10,3 +14,5 @@
    InterfaceUtilisateur/InterfaceUtilisateur
    Transports/Transports
    Voyages/Voyages
+   Mode/Mode
+
