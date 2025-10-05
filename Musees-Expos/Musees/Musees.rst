@@ -1,16 +1,15 @@
 Musées
-===========
+======
 
 .. toctree::
    :maxdepth: 2
    :caption: Contenu de la section Musées
 
-   Louvre
-   Musee-de-la-Magie-et-des-Automates
-   musee-de-l-orangerie
-   musee-de-l-immigration
-   musee-national-histoire-moldavie
+   cite-des-sciences
    hm-museum
-   Cite-des-Sciences
-   Fabre
-
+   louvre
+   musee-de-l-immigration
+   musee-de-l-orangerie
+   musee-de-la-magie-et-des-automates
+   musee-fabre
+   musee-national-histoire-moldavie
