@@ -14,4 +14,4 @@ Desserts
    Cheesecake
    Canneles
    Cookie
-   Riz au lait
+   Riz_au_lait
