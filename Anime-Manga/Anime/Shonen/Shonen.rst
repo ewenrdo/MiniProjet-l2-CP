@@ -11,3 +11,4 @@ Shonen
    Bleach
    Baki
    TokyoRevengers
+   DemonSlayer

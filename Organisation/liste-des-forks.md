@@ -34,6 +34,7 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 ## Autres forks pour travailler sur l'organisation globale du projet:
 
 - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
+- [Carte de Paris](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-map)
 
 ## Comment contribuer à animer les forks thématiques ?
 
