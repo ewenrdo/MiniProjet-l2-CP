@@ -59,7 +59,7 @@ Image
 
 Proposé par 
 ---------------
-.. Mettez votre nom/prenom et si vous le souhaitez un lien vers votre profil Gitlab.
+.. Mettez votre nom/prenom.
 
 **NOM Prénom**
 
