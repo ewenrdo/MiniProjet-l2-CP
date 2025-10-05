@@ -50,8 +50,11 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/un-chapeau-de-paille-d-italie
    Théâtre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
-   Bande_dessinée/One_shot/PTSD
+   Roman/Frerekaza
+   Romance/Les_nuit_blanch
+   Roman/Mort_ivanilich
    Roman/Frerekaza
    Romance/Les_nuit_blanch
    Roman/Mort_ivanilich
    Non-fiction/pourquoi-nous-dormons
+   Bande_dessinée/One_shot/PTSD
