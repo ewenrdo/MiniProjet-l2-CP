@@ -12,3 +12,4 @@ Shonen
    Baki
    TokyoRevengers
    DemonSlayer
+   MyHeroAcademia
