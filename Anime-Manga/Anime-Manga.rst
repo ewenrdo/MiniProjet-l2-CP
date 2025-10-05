@@ -12,3 +12,5 @@ Bienvenue dans la section Anime, Manga, Manhwa et Manhua !
    Manga/Manga.rst
    Manhua/Manhua.rst
    Manhwa/Manhwa.rst
+
+   Film-d-animation/Film-d-animation
