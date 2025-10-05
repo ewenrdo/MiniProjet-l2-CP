@@ -9,6 +9,7 @@
    IA/ScriptMe
    IA/UndetectableAI
    IA/MidJourney
+   IA/Claude
 
    Design/Canva
    Design/CorelDRAW
