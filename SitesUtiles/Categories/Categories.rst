@@ -28,6 +28,7 @@
    InterfaceUtilisateur/UIColors
    InterfaceUtilisateur/Undraw
 
+   Informatique/LandChad
    Informatique/Bitwarden
    Informatique/Haveibeenpwned
    Informatique/ToSDR
