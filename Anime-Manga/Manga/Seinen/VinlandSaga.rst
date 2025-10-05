@@ -12,7 +12,7 @@ Vinland Saga
 Synopsis
 --------
 
-Au début du XIᵉ siècle, l’Europe est marquée par les guerres, les conquêtes et les ambitions des Vikings.  
+Au début du 6ème siècle, l’Europe est marquée par les guerres, les conquêtes et les ambitions des Vikings.  
 Thorfinn, fils d’un ancien guerrier légendaire, voit sa vie basculer lorsque son père est tué par Askeladd, un mercenaire rusé et charismatique. Animé par la haine, Thorfinn se joint au groupe d’Askeladd dans l’unique but de le défier un jour en duel et de venger son père.
 
 Mais son voyage prend une tournure bien plus profonde : entre batailles sanglantes, luttes politiques et questionnements sur la vengeance, l’honneur et la paix, *Vinland Saga* explore la transformation d’un jeune guerrier en quête de sens.
