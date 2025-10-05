@@ -1,3 +1,5 @@
+.. Supprimer ce :orphan: dans votre article
+
 :orphan:
 
 .. Ce fichier est un exemple de comment structurer un article pour votre jeu
@@ -73,11 +75,9 @@ Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapi
 Images
 ------
 
-#.. image:: https://jeu.exemple.com/image1.png
-   :alt: Exemple image 1
-   :width: 300px
-   :align: right
-
+.. image:: https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg
+   :alt: Exemple image
+   :align: center
 
 .. Fin de la section facultative
 

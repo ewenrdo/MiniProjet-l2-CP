@@ -32,8 +32,8 @@ Productivité
 
 Note moyenne (Stores)
 ---------------------
-- Google Play : ★★★☆☆ (3/5)  
-- App Store : ★★★★☆ (4/5)
+- Google Play : 3/5  
+- App Store : 4/5
 
 Appareils & systèmes compatibles
 --------------------------------

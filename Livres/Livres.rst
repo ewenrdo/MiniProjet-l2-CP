@@ -11,18 +11,43 @@ Cette section présente des suggestions de livres, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Romance/LaFemmeDeMénage
-   Romance/Valentina
-   Roman/1984-orwell
-   Roman/aslongasthelemontreesgrow-katouh-zoulfa
-   Roman/camus-etranger
-   Roman/gaude-soleil-scorta
-   Roman/Hunger-games
-   Roman/letellier-anomalie
+   exemple
+   Drame/le-soleil-des-scorta
+   Drame/les-miserables
+   Dystopie/farenheit-451
+   Dystopie/1984
+   Fantaisie/harry-potter-1
+   Fantaisie/le-seigneur-des-anneaux
+   Fantaisie/Terremer
+   Fantaisie/RedQueen
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
-   Drame/gaude-soleil-scorta
-   Science-fiction/letellier-anomalie
-   Science-fiction/1984-orwell
-   Fantasy/HarryPotter1
-   Policier/Letrangecasdu DocteurJekyllEtMisterHyde
+   Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
+   Policier/le-crime-de-l-orient-express
+   Roman/as-long-as-the-lemon-trees-grow
+   Roman/les-etranger
+   Roman/crime-et-chatiment
+   Roman/hunger-games
+   Roman/le-chant-d-achille
+   Roman/l-anomalie
+   Roman/frigiel-et-fluffy
+   Roman/Levenement
+   Roman/mon-bel-oranger
+   Roman/l-apprenti-epouvanteur
+   Roman/Hygiene-de-l-assassin
+   Romance/je-te-retrouverai
+   Romance/la-femme-de-menage
+   Romance/Valentina
+   Science-fiction/damasio-la-horde-du-contrevent
+   Science-fiction/dune
+   Science-fiction/ready-player-two
+   Spiritualité/confident_woman
+   Spiritualité/le-pouvoir-du-moment-present
+   Spiritualité/la-bible
+   Théâtre/antigone
+   Théâtre/incendies
+   Théâtre/un-chapeau-de-paille-d-italie
+   Théâtre/douze-hommes-en-colere
+   TrueCrime/tremblez-crimes-froid
+   Roman/Frerekaza
+
