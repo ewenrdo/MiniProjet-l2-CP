@@ -5,8 +5,8 @@ Tyrant of the Tower Defense Game
 
 **Genre/Thème :** Isekai
 **Date de publication :** 05/08/2022
-**Épisodes/Chapitres :** 147
-**Auteur/Réalisateur :** Ha Jung
+**Chapitres :** 147
+**Auteur :** Ha Jung
 **Ma note :** 4.5/5
 
 Synopsis
