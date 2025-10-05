@@ -28,7 +28,7 @@ Mini-golf proposant 2 pistes thématiques (californie et années 80-90). Le lieu
 Images
 ------
 
-.. image:: https://www.madgolf.fr/wp-content/uploads/sb-instagram-feed-images/465849956_534366519408131_8376560599659689108_nfull.webp
+.. image:: https://cdn.sortiraparis.com/images/80/99310/788204-mad-golf-le-premier-mini-golf-indoor-a-l-ambiance-retro-et-insolite-au-coeur-de-paris.jpg
    :alt: Mad Golf
    :align: center
 
