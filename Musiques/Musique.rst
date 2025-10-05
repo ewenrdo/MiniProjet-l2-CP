@@ -18,7 +18,6 @@ Musiques
    Morceaux/Rock/Securite-de-l-emploi.rst
 
    Morceaux/Jazz/GodBlessTheChild
-   Morceaux/R&B/ill-take-care-of-you
    Morceaux/Jazz/Nardis
 
    Morceaux/R&B/ill-take-care-of-you
@@ -40,9 +39,7 @@ Musiques
    Morceaux/Punk/MortAuxCons.rst
    Morceaux/Punk/PertesEtFracas.rst
 
-   Evenements/exemple
    Morceaux/Pop/delete-that
-   Morceaux/exemple.rst
    Morceaux/Rap/mauvais-payeur
    Morceaux/J-pop/Ai-Scream
    Morceaux/Pop/Blinding-lights
