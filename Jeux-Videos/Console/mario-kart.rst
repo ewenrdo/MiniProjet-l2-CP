@@ -44,8 +44,9 @@ Tout simplement un classique du Jeu Video
 Images
 ------
 
-..  image:: https://upload.wikimedia.org/wikipedia/fr/5/51/Super_Mario_Kart_Logo.png
+.. image:: https://upload.wikimedia.org/wikipedia/fr/5/51/Super_Mario_Kart_Logo.png?20140417142703
    :alt: Logo officiel Super Mario Kart
+   :align: center
 
 Auteur
 ------
