@@ -6,7 +6,7 @@
 2. Pour soumettre un musée ou une expo, créez un ticket dans la section `Tickets` et ajoutez y le label `Musée` ou `Expo` (attention, vérifiez que votre sujet n'a pas déjà été pris par quelqu'un d'autre).
 3. Créez un **fork** (bifurcation) du projet.
 4. Sur une **branche dédiée** sur votre fork, ajoutez une entrée selon le template (voir le fichier `template.rst` correspondant).
-5. **N'oubliez pas d'ajouter le chemin d'accès de votre fichier nouvellement créé dans `Musees-Expos.rst` sinon erreur Sphinx!**
+5. **N'oubliez pas d'ajouter le chemin d'accès de votre fichier nouvellement créé dans `Musees.rst` ou `Expos.rst` sinon erreur Sphinx!**
 6. Vous pourrez ensuite pousser le code sur votre branche, et soumettre une MR pour fusionner votre branche à la branche `main` du projet principal.
 
 > [!WARNING]
