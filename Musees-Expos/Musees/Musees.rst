@@ -6,4 +6,10 @@ Musées
    :caption: Contenu de la section Musées
 
    Louvre
-   template
+   Musee-de-la-Magie-et-des-Automates
+   musee-de-l-orangerie
+   musee-de-l-immigration
+   musee-national-histoire-moldavie
+   hm-museum
+   Cite-des-Sciences
+
