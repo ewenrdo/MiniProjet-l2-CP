@@ -9,3 +9,4 @@ Carte
     Dominion
     exploding-kittens
     bang
+    Uno
