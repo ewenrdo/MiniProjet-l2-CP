@@ -38,6 +38,7 @@
    Informatique/W3Schools
    Informatique/Redhat
    Informatique/MDN-WebDocs
+   Informatique/ComfyGuide
 
    Transports/Bustrackr
    Transports/SNCFConnect
