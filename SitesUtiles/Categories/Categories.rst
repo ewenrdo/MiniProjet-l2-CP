@@ -1,40 +1,18 @@
+Categories
+===========
+
 .. toctree::
    :maxdepth: 2
+   :caption: Categories
 
-   3D/Makercase
-   3D/Thingiverse
+   3D/3D
+   BonsPlans/BonsPlans
+   Cosmetique/Cosmetique
+   Design/Design
+   IA/IA
+   Informatique/Informatique
+   InterfaceUtilisateur/InterfaceUtilisateur
+   Transports/Transports
+   Voyages/Voyages
+   Mode/Mode
 
-   IA/Mistral_AI.rst
-   IA/ChatGPT.rst
-   IA/DALL-E.rst
-   IA/ScriptMe
-
-   Productivite/Coolors
-   Productivite/GoogleFonts
-   Productivite/Lucidchart
-   Productivite/UIColors
-   Productivite/Undraw
-   Productivite/Excalidraw
-
-   Informatique/Bitwarden
-   Informatique/Haveibeenpwned
-   Informatique/ToSDR
-   Informatique/Virustotal
-   Informatique/HackerNews
-   Informatique/TechCrunch
-   Informatique/Stackoverflow
-   Informatique/W3Schools
-   Informatique/Redhat
-   Informatique/MDN_WebDocs
-
-   Transports/Bustrackr
-
-   Voyages/Alltrails
-   Voyages/Countrycode
-   Voyages/Everytimezone
-   Voyages/Flightradar24
-   Voyages/Geoportail
-   Voyages/PassportIndex
-   Voyages/Puffinmaps
-   Voyages/Seatguru
-   Voyages/Skyscanner
