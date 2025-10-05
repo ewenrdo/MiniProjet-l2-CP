@@ -9,4 +9,3 @@ Sites Utiles
    :maxdepth: 2
 
    Categories/Categories
-   Exemple
