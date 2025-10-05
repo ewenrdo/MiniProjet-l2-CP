@@ -4,9 +4,8 @@ Sites Utiles
 ====================
 
 .. toctree::
-   :caption: Catégories:
+   :caption: Categories:
    :numbered:
    :maxdepth: 2
 
-   Catégories/Catégories
-   Exemple
+   Categories/Categories
