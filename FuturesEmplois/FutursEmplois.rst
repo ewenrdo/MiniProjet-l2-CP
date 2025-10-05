@@ -11,7 +11,6 @@ Cette section présente des suggestions de métiers pouvant etre exercés..
    :numbered:
    :maxdepth: 2
    
-
    IA/developpeur-ia
    IA/ingenieur-systemes-embarques
    Data/data-engineer
