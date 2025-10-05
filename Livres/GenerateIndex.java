@@ -12,13 +12,18 @@ public class GenerateIndex {
         File indexFile = new File("." + "/Livres.rst");
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(indexFile))) {
             writer.write("""
-                .. _livres_main:\n
-                Livres\n======\n
+                .. _livres_main:
+
+                Livres
+                ======
+
                 Cette section présente des suggestions de livres, classées par genre.
-                Chaque livre est accompagné d'une brève description.\n
+                Chaque livre est accompagné d'une brève description.
+                
                 .. toctree::
                    :caption: Contenu:
-                   :maxdepth: 2\n
+                   :maxdepth: 2
+
                 """);
 
             for (String genre : genres) {
