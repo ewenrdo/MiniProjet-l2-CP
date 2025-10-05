@@ -54,7 +54,6 @@ Si vous êtes fans de super-héros et d’action et que vous aimez les combats s
 Références
 ----------
 - Wikipedia : https://fr.wikipedia.org/wiki/My_Hero_Academia
-- `Fiche MyAnimeList : < https://myanimelist.net/anime/31964/Boku_no_Hero_Academia?q=boku%20no%20hero%20&cat=anime >`_
 
 Signé
 -----
