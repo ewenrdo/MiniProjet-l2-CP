@@ -47,7 +47,7 @@ légère rigidité dans les contrôles, il reste une référence.
 Image
 -----
 
-.. image:: https://upload.wikimedia.org/wikipedia/en/c/c1/Heavy_Rain_Cover_Art.jpg
+.. image:: https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaha-4siVSPmtdaqxnG-e8zHD8RR8DS9pMb4SqET0mzlM5QKqQ
    :alt: Jaquette Heavy Rain
    :width: 100%
    :align: center

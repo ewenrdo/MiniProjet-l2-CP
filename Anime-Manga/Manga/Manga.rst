@@ -14,3 +14,10 @@ Cette section présente les pages de mangas, classées par genre.
     Isekai/TheOneWithinTheVillainess.rst
 
     Shonen/RuriDragon.rst
+    
+    Seinen/vagabond.rst
+    Seinen/Berserk.rst
+    
+    Shonen/ChainsawMan.rst
+    
+    Shojo/LoveBeLovedLeaveBeLeft.rst

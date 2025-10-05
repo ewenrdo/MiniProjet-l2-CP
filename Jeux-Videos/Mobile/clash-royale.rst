@@ -40,7 +40,9 @@ Images
 ------
 
 .. image:: https://i.pinimg.com/736x/81/eb/58/81eb5805e05379a46d5d2a590e9e05c0.jpg
-   :alt: Exemple image 1
+   :alt: Clash Royal
+   :height: 350px
+   :align: center
 
 Auteur
 ------
