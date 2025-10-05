@@ -51,5 +51,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
    Roman/Frerekaza
+   Romance/Les_nuit_blanch
+   Roman/Mort_ivanilich
 
    Non-fiction/pourquoi-nous-dormons
