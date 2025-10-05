@@ -4,10 +4,15 @@ Your lie in April (Shigastu wa kimi no uso)
 Manga écrit/dessiné par Naoshi Arakawa (mangaka), adapté en animé en 2014.
 
 **Genre :** Romance, Tranche de vie, Drame
+
 **Thèmes :** Musique, Psychologie, Philosophie de vie, Deuil
-**Date de publication :** octobre-mars 2014
-**Épisodes :** 22
-**Auteur/Réalisateur :**  Naoshi Arakawa,  Kyōhei Ishiguro, Kensuke Tateishi 
+
+**Date de publication :** octobre-mars 2014  
+
+**Épisodes :** 22  
+
+**Auteur/Réalisateur :**  Naoshi Arakawa,  Kyōhei Ishiguro, Kensuke Tateishi  
+ 
 # **Ma note :** 4,7/5
 
 Synopsis
