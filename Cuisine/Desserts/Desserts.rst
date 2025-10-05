@@ -15,3 +15,4 @@ Desserts
    Canneles
    Cookie
    Riz_au_lait
+   Fondant_au_chocolat
