@@ -3,11 +3,11 @@ Hajime no Ippo
 
 © 1989 George Morikawa / Kodansha
 
-**Genre/Thème :** Sport, Boxe, Combats 
+**Genre/Thème :** Sport, Boxe, Combats  
 **Date de publication :** 27/09/1989  
 **Chapitres :** 1500+ (en cours)  
 **Auteur :** George Morikawa  
-**Ma note :** 5/5 
+**Ma note :** 5/5  
 
 Synopsis
 --------
@@ -25,26 +25,25 @@ Points forts :
 - Combats intenses, stratégiques et émotionnellement forts  
 - Personnages secondaires très travaillés et attachants  
 - Sens de l’effort, de la persévérance et de la motivation  
-- Mélange réussi d’humour, de drame et d’action
-- Les lecteurs peuvent assez facilement se reconnaître dans l'une des 4 figures principales, et même parmi les 
-personnages secondaires.
+- Mélange réussi d’humour, de drame et d’action  
+- Les lecteurs peuvent assez facilement se reconnaître dans l'une des 4 figures principales, et même parmi les personnages secondaires.
 
 Points faibles :
 
 - Rythme parfois lent dans certains arcs  
 - Style graphique des débuts un peu daté  
-- Quelques combats secondaires qui s’étirent trop longtemps.
-- Sortie pas assez régulière.
+- Quelques combats secondaires qui s’étirent trop longtemps  
+- Sortie pas assez régulière
 
-Public conseillé :
+Public conseillé
 ----------------
 
 Pour tous les amateurs de mangas de sport, de dépassement de soi et d’histoires centrées sur la persévérance.  
 Si vous aimez *Slam Dunk* ou *Ashita no Joe*, *Hajime no Ippo* est une œuvre incontournable.
 
-Références :
+Références
 ----------
- 
+
 - `Fiche Anime-Planet <https://www.anime-planet.com/manga/hajime-no-ippo>`_  
 - `Page Wikipédia <https://fr.wikipedia.org/wiki/Hajime_no_Ippo>`_
 
