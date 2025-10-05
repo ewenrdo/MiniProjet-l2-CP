@@ -1,10 +1,10 @@
-musée de l'histoire de l'immigration
+Musée de l'Histoire de l'Immigration
 ====================================
 :Adresse: Palais de la Porte Dorée, 293 Av. Daumesnil, 75012 Paris
 :Ville: Paris
 :Thème(s): histoire de l'immigration
 :Site officiel: https://www.histoire-immigration.fr/
-:Ajouté par: ambroise.hennebelle@etu.u-paris.fr
+:Ajouté par: @hennebea
 
 Présentation
 ------------
