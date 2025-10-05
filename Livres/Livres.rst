@@ -52,5 +52,7 @@ Chaque livre est accompagné d'une brève description.
    TrueCrime/tremblez-crimes-froid
    Théâtre/les-fourberies-de-scapin
    Roman/Frerekaza
+   Romance/Les_nuit_blanch
+   Roman/Mort_ivanilich
    Non-fiction/pourquoi-nous-dormons
 
