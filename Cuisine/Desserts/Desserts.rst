@@ -14,3 +14,4 @@ Desserts
    Cheesecake
    Canneles
    Cookie
+   Riz au lait
