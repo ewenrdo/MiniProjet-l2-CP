@@ -34,7 +34,7 @@ Distribution principale
 Avis personnel
 ------------------
 
-Un uppercut satirique porté par une performance glaçante de Christian Bale. La mise en scène de Mary Harron joue habilement du malaise et de l’humour noir pour critiquer le culte de l’apparence. Points forts : l’interprétation, la bande-son, la lecture sociale au vitriol. Point faible possible : l’ambiguïté volontaire peut dérouter. Recommandé si vous aimez les thrillers psychologiques mordants.
+Un uppercut satirique porté par une performance glaçante de Christian Bale. La mise en scène de Mary Harron joue habilement du malaise et de l’humour noir pour critiquer le culte de l’apparence. Points forts \: l’interprétation, la bande-son, la lecture sociale au vitriol. Point faible possible \: l’ambiguïté volontaire peut dérouter. Recommandé si vous aimez les thrillers psychologiques mordants.
 
 ---
 
@@ -44,8 +44,7 @@ Image
 
 .. image:: https://image.tmdb.org/t/p/original/oFDPh2ilXgJnTFgT3p8bycs1xds.jpg
    :alt: Affiche du film American Psycho
-   :width: 300px
-   :align: right
+   :align: center
 
 ---
 

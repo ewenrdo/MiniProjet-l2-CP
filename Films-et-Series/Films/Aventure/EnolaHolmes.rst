@@ -47,8 +47,7 @@ Image
 
 .. image:: https://media.senscritique.com/media/000020999210/300/enola_holmes.png
    :alt: Affiche du film Enola Holmes
-   :width: 300px
-   :align: right  
+   :align: center
 
 ---
 

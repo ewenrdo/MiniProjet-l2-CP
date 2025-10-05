@@ -1,4 +1,9 @@
 Comédie
-=======
+========
 
-.. Ce répertoire est vide. Ajoutez des documents .rst pour la toctree.
+.. toctree::
+    :maxdepth: 2
+    :glob:
+
+    *
+
