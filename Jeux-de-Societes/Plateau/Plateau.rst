@@ -4,4 +4,6 @@ Plateau
 .. toctree::
     :caption: Contenu
     :numbered:
-    :maxdepth: 2
+    :maxdepth: 2		
+ 
+    Catan
