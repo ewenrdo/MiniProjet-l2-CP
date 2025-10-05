@@ -11,7 +11,7 @@ Cette section présente des suggestions de livres, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Exemple/exemple
+   exemple
    Drame/le-soleil-des-scorta
    Drame/les-miserables
    Dystopie/farenheit-451
@@ -20,6 +20,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Fantaisie/le-seigneur-des-anneaux
    Fantaisie/Terremer
    Fantaisie/RedQueen
+   Fantaisie/Numero-4
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
@@ -50,4 +51,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
    Bande_dessinée/One_shot/PTSD
-
+   Roman/Frerekaza
+   Romance/Les_nuit_blanch
+   Roman/Mort_ivanilich
+   Non-fiction/pourquoi-nous-dormons
