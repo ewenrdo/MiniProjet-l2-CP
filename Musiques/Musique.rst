@@ -32,6 +32,7 @@ Musiques
    Morceaux/Metal/ToHellAndBack.rst
    Morceaux/Metal/TheLastStand.rst
    Morceaux/Metal/Sparta.rst
+   Morceaux/Metal/AnimalIHaveBecome.rst
 
    Morceaux/Punk/EnversEtContreTous.rst
    Morceaux/Punk/JeSuisDemocratieVer2017.rst
