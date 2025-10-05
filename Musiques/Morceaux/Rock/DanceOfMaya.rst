@@ -1,12 +1,9 @@
-
 Dance Of Maya
 ===================================
 
-**Titre** :  ..Dance Of Maya
-
 **Artiste** :  Mahavishnu Orchestra
 
-**Type** :  ..Extrait de l'album Inner Mounting Flame
+**Type** :  Extrait de l'album Inner Mounting Flame
 
 **Sortie** :  3 Novembre 1979
 
