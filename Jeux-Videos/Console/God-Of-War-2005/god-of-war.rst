@@ -30,8 +30,8 @@ Le Joueur incarne Kratos, un guerrier spartiate tourmenté par son passé et man
 Images
 ------
 
-..  god-of-war-ps2-cover.jpeg
-..  god-of-war-qte.jpg
+..  image:: god-of-war-ps2-cover.jpeg
+..  image:: god-of-war-qte.jpg
 
 Critique
 --------

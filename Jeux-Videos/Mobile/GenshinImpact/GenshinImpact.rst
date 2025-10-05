@@ -49,22 +49,20 @@ tl:dr Avant, même le contenu end-game de Genshin était F2P friendly, ce n'est 
 Images
 ------
 
-.. image: Jeux-Videos/Mobile/GenshinImpact/2560x1440.png
+.. image:: 2560x1440.png
+
+Cette image est l'un des premiers dessins officiels du jeu. Les personnages présent sont Aether et Lumine.`
+
+.. image:: v1.0.png
+
+Il s'agit de l'une des premières images du jeu ayant été diffusé massivement.  
+Elle illustre la quête principale du prologue.`  
+
+.. image:: DragonBoatFestival2025.png
 
 
-.. Cette image est l'un des premiers dessins officiels du jeu. Les personnages présent sont Aether et Lumine.`
-
-.. image: Jeux-Videos/Mobile/GenshinImpact/v1.0.png
-
-
-.. Il s'agit de l'une des premières images du jeu ayant été diffusé massivement.
-.. Elle illustre la quête principale du prologue.`
-
-.. image: Jeux-Videos/Mobile/GenshinImpact/DragonBoatFestival2025.png
-
-
-.. Image postée par le compte officiel de Genshin Impact à l'occasion du festival des
-.. bateaux-dragons de 2025. Le personnage sur l'image est un 5* nommé Xiao`
+Image postée par le compte officiel de Genshin Impact à l'occasion du festival des
+bateaux-dragons de 2025. Le personnage sur l'image est un 5* nommé Xiao`
 
 
 Auteur

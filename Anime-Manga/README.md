@@ -1,12 +1,12 @@
 # Thème : Anime & Manga
 
-Bienvenue dans l'univers des œuvres japonaises ! Ce fork est dédié à la découverte et au partage autour des animes et mangas qui nous passionnent.
+Bienvenue dans l'univers des œuvres japonaises, chinoises et coréennes ! Ce fork est dédié à la découverte et au partage autour des animes et mangas qui nous passionnent.
 
 ## Ce que vous trouverez ici
-- Critiques approfondies de séries et livres
+- Critiques approfondies
 - Recommandations coup de cœur 
 - Analyses thématiques par genre et style
-- Découvertes de œuvres méconnues
+- Découvertes d'œuvres méconnues
 
 ---
 

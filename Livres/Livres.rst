@@ -11,32 +11,47 @@ Cette section présente des suggestions de livres, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Exemple/exemple
-   Drame/gaude-soleil-scorta
+   exemple
+   Drame/le-soleil-des-scorta
    Drame/les-miserables
    Dystopie/farenheit-451
+   Dystopie/1984
    Fantaisie/harry-potter-1
    Fantaisie/le-seigneur-des-anneaux
+   Fantaisie/Terremer
+   Fantaisie/RedQueen
+   Fantaisie/Numero-4
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
-   Roman/1984-orwell
    Roman/as-long-as-the-lemon-trees-grow
-   Roman/camus-etranger
+   Roman/les-etranger
    Roman/crime-et-chatiment
-   Roman/gaude-soleil-scorta
-   Roman/Hunger-games
+   Roman/hunger-games
    Roman/le-chant-d-achille
-   Roman/letellier-anomalie
+   Roman/l-anomalie
    Roman/frigiel-et-fluffy
+   Roman/Levenement
+   Roman/mon-bel-oranger
+   Roman/l-apprenti-epouvanteur
+   Roman/Hygiene-de-l-assassin
    Romance/je-te-retrouverai
    Romance/la-femme-de-menage
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
+   Science-fiction/dune
+   Science-fiction/ready-player-two
+   Spiritualité/confident_woman
+   Spiritualité/le-pouvoir-du-moment-present
+   Spiritualité/la-bible
    Théâtre/antigone
    Théâtre/incendies
    Théâtre/un-chapeau-de-paille-d-italie
    Théâtre/douze-hommes-en-colere
-   Spiritualité/confident_woman
-   Spiritualité/Le-pouvoir-du-moment-présent
+   TrueCrime/tremblez-crimes-froid
+   Roman/Frerekaza
+   Romance/Les_nuit_blanch
+   Roman/Mort_ivanilich
+
+   Non-fiction/pourquoi-nous-dormons
