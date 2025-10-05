@@ -13,3 +13,4 @@ Plats
    Americains/MarinadeDeBoeuf
    Europeens/fausse-carbonara
    Asiatiques/Ailes-Poulet-Satay
+   Africains/Algeriens/tchakhchoukha
