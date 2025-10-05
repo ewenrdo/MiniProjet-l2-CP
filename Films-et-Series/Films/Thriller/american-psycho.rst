@@ -42,7 +42,7 @@ Image
 ---------
 ..
 
-.. image::  https://image.tmdb.org/t/p/original/oFDPh2ilXgJnTFgT3p8bycs1xds.jpg
+.. image:: https://image.tmdb.org/t/p/original/oFDPh2ilXgJnTFgT3p8bycs1xds.jpg
    :alt: Affiche du film American Psycho
    :align: center
 

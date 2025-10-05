@@ -1,7 +1,5 @@
-Présentation
+Nardis
 ===================================
-
-**Titre** : Nardis
 
 **Artiste** : Bill Evans
 
