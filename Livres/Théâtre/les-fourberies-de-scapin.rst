@@ -17,7 +17,7 @@ qui utilise sa ruse pour aider les jeunes amoureux à surmonter les obstacles po
 tromperies et intrigues hilarantes, Scapin manipule chaque situation à son avantage, provoquant rire et étonnement à chaque scène.  
 
 Critique personnelle
--------------------
+--------------------
 
 Cette pièce illustre parfaitement le talent de Molière pour combiner humour, critique sociale et personnage comique emblématique. 
 Scapin, avec sa malice et ses stratagèmes, captive le spectateur tout en dénonçant les absurdités des conventions sociales. 
@@ -26,7 +26,7 @@ La pièce reste actuelle grâce à ses dialogues vifs et ses situations universe
 Images
 ------
 
-.. image:: Théatre/les-fourb-de-scap.jpg
+.. image:: les-fourb-de-scap.jpg
    :alt: Les Fourberies de Scapin
    :width: 300px
    :align: right
