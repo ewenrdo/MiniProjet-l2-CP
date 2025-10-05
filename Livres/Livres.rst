@@ -40,6 +40,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
    Science-fiction/dune
+   Science-fiction/la-planete-des-singes
    Science-fiction/ready-player-two
    Spiritualité/confident_woman
    Spiritualité/le-pouvoir-du-moment-present
