@@ -9,3 +9,5 @@ Shonen
    DragonBall
    Naruto
    Bleach
+   Baki
+   TokyoRevengers

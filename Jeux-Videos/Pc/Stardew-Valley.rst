@@ -42,6 +42,7 @@ Images
 
 .. image:: https://upload.wikimedia.org/wikipedia/en/f/fd/Logo_of_Stardew_Valley.png
    :alt: Image
+   :align: center
 
 
 Auteur

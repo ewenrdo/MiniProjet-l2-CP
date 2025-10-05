@@ -1,7 +1,5 @@
-Présentation
+I'll Take Care of You
 ===================================
-
-**Titre** : I'll Take Care of You
 
 **Artiste** : Tyler, The Creator
 
