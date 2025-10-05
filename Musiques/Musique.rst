@@ -46,3 +46,11 @@ Musiques
    Morceaux/J-pop/Ai-Scream
    Morceaux/Pop/Blinding-lights
    Morceaux/Pop/Shape-of-you.rst
+   Morceaux/J-pop/op1BlackClover
+   Morceaux/J-pop/op2BlackClover
+   Morceaux/J-pop/op3BlackClover
+   Morceaux/J-pop/op4BlackClover
+   Morceaux/J-pop/op5BlackClover
+   Morceaux/J-pop/op6BlackClover
+   Morceaux/J-pop/op7BlackClover
+   Morceaux/C-pop/tonghua
