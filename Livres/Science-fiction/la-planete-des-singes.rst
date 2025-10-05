@@ -7,7 +7,7 @@ Présentation
 **Auteur :** Boulle Pierre
 
 
-**Date de publication :** 1 janvier 2017
+**Date de publication :** 17 août 2017
 
 
 **Éditeur :** Pocket
@@ -21,7 +21,7 @@ Présentation
 Histoire
 --------
 
-Y a-t-il des êtres humains ailleurs que dans notre galaxie ? C'est la question que se posent le professeur Antelle, Arthur Levain, son second, et le journaliste Ulysse Mérou, lorsque, de leur vaisseau spatial, ils observent le paysage d'une planète proche de Bételgeuse : on aperçoit des villes, des routes curieusement semblables à celles de notre Terre. Après s'y être posés, les trois hommes découvrent que la planète est habitée par des singes.... 
+Y a-t-il des êtres humains ailleurs que dans notre galaxie ? C'est la question que se posent le professeur Antelle, Arthur Levain, son second, et le journaliste Ulysse Mérou, lorsque, de leur vaisseau spatial, ils observent le paysage d'une planète proche de Bételgeuse : on aperçoit des villes, des routes curieusement semblables à celles de notre Terre. Après s'y être posés, les trois hommes découvrent que la planète est habitée par des singes...
 
 
 .. Votre critique personnelle (personnages/scènes marquants, ressenti, etc.)
