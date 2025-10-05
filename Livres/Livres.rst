@@ -48,4 +48,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/l-apprenti-epouvanteur
    Spiritualité/la-bible
    Fantaisie/RedQueen
+   Théâtre/les-fourberies-de-scapin
 
