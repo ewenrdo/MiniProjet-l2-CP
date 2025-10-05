@@ -28,7 +28,7 @@ public class GenerateIndex {
 
             for (String genre : genres) {
                 File genreDir = new File(".", genre);
-                String[] books = genreDir.list((dir, name) -> name.endsWith(".rst") && !name.equals("index.rst"));
+                String[] books = genreDir.list((dir, name) -> name.endsWith(".rst") && !name.equals("Livres.rst"));
                 if (books == null) continue;
                 Arrays.sort(books, String.CASE_INSENSITIVE_ORDER);
 
