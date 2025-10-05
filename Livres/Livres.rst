@@ -21,6 +21,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Fantaisie/Terremer
    Fantaisie/RedQueen
    Fantaisie/Numero-4
+   Fantaisie/Mortimer
    Philosophie/dowek-prejuges
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
