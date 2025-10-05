@@ -20,6 +20,7 @@ Cette section présente des suggestions d'activités, classées par genre.
 
    Loisirs-et-Divertissements/ocean-12
    Loisirs-et-Divertissements/foire-du-trone
+   Loisirs-et-Divertissements/madgolf
    Loisirs-et-Divertissements/antichambre-menace-sovietique
 
    Sport-et-plein-air/barques-lac-daumesnil
