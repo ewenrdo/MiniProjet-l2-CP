@@ -72,25 +72,6 @@ Heidegger montre que toutes les structures du Dasein s'enracinent dans la tempor
   · L'être authentique consiste à assumer cette temporalité dans ce qu'Heidegger appelle la résolution ( Entschlossenheit ) : vivre en se projetant lucidement vers sa mort,
   en assumant son être-jeté et en agissant dans le présent de manière décisive.
 
-7. Pourquoi est-ce un livre si important et difficile ?
-
-· Importance : 
-· Difficulté :
-  · Langage technique : 
-  · Style obscur : 
-  · Rupture radicale : 
-
-8. Conseils pour une Première Lecture
-
-· Ne vous attendez pas à tout comprendre. C'est normal.
-· Lisez lentement, paragraphe par paragraphe.
-· 
-· Concentrez-vous d'abord sur les concepts clés : Dasein, Être-au-monde, Être-pour-la-mort, le On.
-· Essayez de voir comment ces concepts décrivent votre propre expérience de l'existence.
-
-
-
-
 
 Critique personnelle
 --------------------
