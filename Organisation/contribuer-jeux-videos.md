@@ -13,4 +13,4 @@
 Pensez bien à écrire la documentation de votre jeu dans le dossier approprié (`Pc`, `Console` ou `Mobile`). Si votre jeu est disponible sur plusieurs plateformes, choisissez le dossier qui vous plaît. Le format de l'article doit être `.rst` ! Et n'utilisez pas d'émojis car ils provoqueront des erreurs dans la pipeline pdf !
 
 > [!TIP]
-> Un fichier `Jeux-Videos/Exemple/exemple.rst` existe et peut vous aider si vous avez des doutes sur comment procéder à l'écriture de votre article
+> Un fichier `Jeux-Videos/exemple.rst` existe et peut vous aider si vous avez des doutes sur comment procéder à l'écriture de votre article

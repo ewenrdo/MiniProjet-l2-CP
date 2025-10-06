@@ -1,8 +1,5 @@
-
-Présentation
+..Baby One More Time 
 ===================================
-
-**Titre** :  ..Baby One More Time 
 
 **Artiste** :  Britney Spears 
 

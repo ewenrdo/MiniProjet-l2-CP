@@ -1,3 +1,5 @@
+:orphan:
+
 Nom du musée
 ============
 :Adresse: _

@@ -1,4 +1,4 @@
-.. _livres_main:
+grow.. _livres_main:
 
 Livres
 ======
@@ -11,7 +11,6 @@ Chaque livre est accompagné d'une brève description.
    :numbered:
    :maxdepth: 2
 
-   exemple
    Drame/le-soleil-des-scorta
    Drame/les-miserables
    Dystopie/farenheit-451
@@ -22,12 +21,15 @@ Chaque livre est accompagné d'une brève description.
    Fantaisie/RedQueen
    Fantaisie/Numero-4
    Fantaisie/Mortimer
+   Historique/gigi-riva-le-dernier-penalty
    Philosophie/dowek-prejuges
    Philosophie/psychanalyse-des-contes-de-fees
+   Philosophie/Etre-et-Temps
    Philosophie/theories-du-langage-theories-de-l-apprentissage
-   Poésie/baudelaire-fleurs-du-mal
+   Poesie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
+   Policier/les-hommes-qui-n-aimaient-pas-les-femmes
    Roman/as-long-as-the-lemon-trees-grow
    Roman/les-etranger
    Roman/crime-et-chatiment
@@ -46,20 +48,22 @@ Chaque livre est accompagné d'une brève description.
    Romance/la-femme-de-menage
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
+   Science-fiction/damasio-la-zone-du-dehors
    Science-fiction/dune
    Science-fiction/la-planete-des-singes
    Science-fiction/ready-player-two
-   Spiritualité/confident_woman
-   Spiritualité/le-pouvoir-du-moment-present
-   Spiritualité/la-bible
-   Théâtre/antigone
-   Théâtre/incendies
-   Théâtre/un-chapeau-de-paille-d-italie
-   Théâtre/douze-hommes-en-colere
+   Spiritualite/confident_woman
+   Spiritualite/le-pouvoir-du-moment-present
+   Spiritualite/la-bible
+   Theatre/antigone
+   Theatre/incendies
+   Theatre/un-chapeau-de-paille-d-italie
+   Theatre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
-   Théâtre/les-fourberies-de-scapin
+   Theatre/les-fourberies-de-scapin
    Roman/Frerekaza
    Romance/Les_nuit_blanch
    Roman/Mort_ivanilich
    Non-fiction/pourquoi-nous-dormons
+   
 

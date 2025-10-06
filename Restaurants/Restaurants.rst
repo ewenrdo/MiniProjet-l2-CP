@@ -7,7 +7,6 @@ Bienvenue dans la section Réstaurant !
    :maxdepth: 2
    :caption: Catégories:
 
-   Exemple/exemple
    algeriens/algeriens
    americains/americains
    chinois/chinois
@@ -22,7 +21,7 @@ Bienvenue dans la section Réstaurant !
    marocains/marocains
    thailandais/thailandais
    turcs/turcs
-   vegetariens/végétariens
+   vegetariens/vegetariens
    vietnamiens/vietnamiens
    mexicains/mexicains
    restaurants-a-volonte/restaurants_a_volonte

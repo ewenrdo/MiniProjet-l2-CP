@@ -12,6 +12,7 @@ Toute contribution ne respectant pas le format suivant sera rejetée.
 
 Chaque site doit être attribué à une catégorie. Si la catégorie n'existe pas, il faut créer un dossier pour cette dernière puis y ajouter le fichier au format `Nomdusite.rst`.
 
-Lors de l'ajout d'un site, il est important de le rajouter au toctree situé dans `SitesUtiles/SitesUtiles.rst`.
+Lors de l'ajout d'un site, il est important de le rajouter au toctree situé dans le même dossier de cette catégorie.
+Par exemple, lors de l'ajout d'un site dans la catégorie 3D, il faut rajouter le site au fichier `SitesUtiles/Categories/3D/3D.rst`
 
 La template d'un fichier peut-être trouvé dans [Exemple.rst](../SitesUtiles/Exemple.rst)
