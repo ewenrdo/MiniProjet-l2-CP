@@ -37,3 +37,10 @@ make html
 ```
 
 3. Ouvrir le fichier `_build/html/index.html` dans un navigateur
+
+> [!TIP]
+> Pour compiler en direct les fichiers `.rst` et observer vos changements en temps réel, vous pouvez utliliser la commande :
+> ```bash
+> make livehtml
+> ```
+> et accéder au serveur local dans un navigateur à l'adresse http://127.0.0.1:8000.
