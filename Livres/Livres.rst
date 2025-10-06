@@ -25,6 +25,7 @@ Chaque livre est accompagné d'une brève description.
    Historique/gigi-riva-le-dernier-penalty
    Philosophie/dowek-prejuges
    Philosophie/psychanalyse-des-contes-de-fees
+   Philosophie/Etre-et-Temps
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
@@ -64,4 +65,5 @@ Chaque livre est accompagné d'une brève description.
    Romance/Les_nuit_blanch
    Roman/Mort_ivanilich
    Non-fiction/pourquoi-nous-dormons
+   
 
