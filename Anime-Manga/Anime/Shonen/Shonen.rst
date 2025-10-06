@@ -13,3 +13,4 @@ Shonen
    TokyoRevengers
    DemonSlayer
    MyHeroAcademia
+   DeathNote
