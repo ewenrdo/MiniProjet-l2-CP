@@ -1,15 +1,13 @@
 Dune: Imperium
+==============
 
 
-Type : jeu de Plateau
+* **Type :** jeu de Plateau
+* **Catégorie :** Eurogames
+* **Difficulté des règles :** Difficile  
+* **Temps de jeu :** 4H
+* **Nombre de joueurs :** 2-4
 
-Catégorie : Eurogames
-
-Difficulté des règles : Difficile
-
-Nombre de joueur : 2-4 joueurs
-
-Temps de jeu : 4H
 
 
 Avis
