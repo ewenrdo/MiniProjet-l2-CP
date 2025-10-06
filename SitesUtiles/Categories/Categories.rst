@@ -12,7 +12,7 @@ Categories
    IA/IA
    Informatique/Informatique
    InterfaceUtilisateur/InterfaceUtilisateur
+   Streaming/Streaming
    Transports/Transports
    Voyages/Voyages
    Mode/Mode
-

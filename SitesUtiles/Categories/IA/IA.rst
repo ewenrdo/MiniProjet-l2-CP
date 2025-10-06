@@ -11,3 +11,5 @@ IA
    MistralAI
    ScriptMe
    UndetectableAI
+   Claude
+
