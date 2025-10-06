@@ -29,7 +29,7 @@ Architecture exceptionnelle signée Frank Gehry : le bâtiment vaut à lui seul 
 Images
 ------
 
-.. image:: https://upload.wikimedia.org/wikipedia/commons/4/49/Fondation_Louis_Vuitton_2015.jpg
+.. image:: https://www.pagesjaunes.fr/media/newdam/preset-viewer-xl/0a/d2/a4/00/00/64/17/b9/b0/80/5d360ad2a400006417b9b080/5d360ad2a400006417b9b081.jpg
    :alt: Fondation Louis Vuitton à Paris
    :align: center
 
