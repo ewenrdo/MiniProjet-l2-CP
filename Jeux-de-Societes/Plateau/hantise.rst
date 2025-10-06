@@ -8,6 +8,8 @@ Hantise
 * **Temps de jeu :** 15-30min
 * **Nombre de joueurs :** 6-12 
 
+`Règle du jeu <hhttps://www.youtube.com/watch?v=LEiumxCe-aY>`_
+
 Avis
 ____
 
