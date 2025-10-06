@@ -21,9 +21,14 @@ def extraireISBN(dossier, f) :
     return isbn
 
 def extraireNomFichier(f) :
-    ficherSplit = str(f).split("\\")
-    ficherSplit = ficherSplit[-1].split('.')
-    return ficherSplit[0]
+    fichierSplit = str(f).split("\\")
+    fichierSplit = fichierSplit[-1].split('.')
+    return fichierSplit[0]
+
+def extraireNomLivre(dossier, f) :
+    with open(os.path.join(dossier, f), "r", encoding="utf-8") as f:
+        ligne = [i for i in f]
+        return ligne[0]
 
 
 for dossier, sous_dossiers, fichiers in os.walk(racine):
@@ -35,5 +40,6 @@ for dossier, sous_dossiers, fichiers in os.walk(racine):
                 print(f"\033[31mISBN inexistant dans {nomFichier}\033[0m")
             else :
                 print(f"\033[32mISBN existant dans {nomFichier}\033[0m")
+            print(extraireNomLivre(dossier,f))
 
 
