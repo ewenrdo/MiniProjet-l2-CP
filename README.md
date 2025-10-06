@@ -44,3 +44,6 @@ make html
 > make livehtml
 > ```
 > et accéder au serveur local dans un navigateur à l'adresse http://127.0.0.1:8000.
+>
+>> [!IMPORTANT]
+>> **Vous aurez besoin d'installer `sphinx-autobuild`.**
