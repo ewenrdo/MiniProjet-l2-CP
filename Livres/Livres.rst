@@ -38,6 +38,7 @@ Chaque livre est accompagné d'une brève description.
    Roman/mon-bel-oranger
    Roman/l-apprenti-epouvanteur
    Roman/Hygiene-de-l-assassin
+   Roman/la-mort-est-une-femme-comme-les-autres
    Romance/je-te-retrouverai
    Romance/la-femme-de-menage
    Romance/Valentina
