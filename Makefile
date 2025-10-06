@@ -8,7 +8,7 @@ SPHINXBUILD   ?= sphinx-build
 SOURCEDIR     = .
 BUILDDIR      = _build
 
-# Color definitions
+# Color definitions (use with `printf`, not `echo`)
 GREEN  := \033[1;32m
 RED    := \033[1;31m
 RESET  := \033[0m
