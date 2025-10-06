@@ -61,12 +61,12 @@ Ensuite, quand à L'Être-pour-la-Mort ( Sein-zum-Tode ): La mort n'est pas un �
 irrémédiable et indépassable du Dasein. Comprendre sa mortalité radicale arrache l'individu au "On" ("on meurt" est une formule impersonnelle) et 
 le confronte à sa propre existence comme sienne. Elle est ce qui rend possible une vie authentique en individualisant le Dasein.
 Enfin La Voix de la Conscience ; Elle n'est pas morale (bien/mal) mais existentielle. Elle appelle le Dasein à lui-même, à assumer son "pouvoir-être"
- propre en dépit de la tentation du "On".
+propre en dépit de la tentation du "On".
 
 Finalement à la fin de l'oeuvre d'Heidegger : Le Temps comme Horizon de l'Être est aborder,C'est le but final de l'ouvrage (qui est inachevé).
 Heidegger montre que toutes les structures du Dasein s'enracinent dans la temporalité.Le temps n'est pas une succession linéaire de "maintenants"
 (le temps de l'horloge). C'est une structure unifiée où :
-  · L'Avenir (le "devant-soi") est primordial : le Dasein existe toujours en se projetant vers ses possibilités.
+· L'Avenir (le "devant-soi") est primordial : le Dasein existe toujours en se projetant vers ses possibilités.
   · Le Passé (l'"avoir-été") : Le Dasein est toujours déjà "jeté" dans une facticité (son héritage, son histoire).
   · Le Présent (la "rencontre") : C'est dans le présent que le Dasein agit et rend présent les choses en se projetant à partir de son passé.
   · L'être authentique consiste à assumer cette temporalité dans ce qu'Heidegger appelle la résolution ( Entschlossenheit ) : vivre en se projetant lucidement vers sa mort,
