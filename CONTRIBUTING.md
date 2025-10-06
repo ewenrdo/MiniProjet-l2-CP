@@ -61,11 +61,6 @@ Avant d'écrire vos critiques et articles, merci de vous référer [aux règles 
 
   ```bash
   make html
-  ```
-   ou
-
-   ```bash
-   sphinx-build -b html . build/html
    ```
 Votre contribution ne doit pas produire d'erreur ni de Warning.
 
