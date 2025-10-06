@@ -24,6 +24,7 @@ Chaque livre est accompagné d'une brève description.
    Fantaisie/Mortimer
    Philosophie/dowek-prejuges
    Philosophie/psychanalyse-des-contes-de-fees
+   Philosophie/theories-du-langage-theories-de-l-apprentissage
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
