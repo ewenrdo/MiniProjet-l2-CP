@@ -22,6 +22,7 @@ Chaque livre est accompagné d'une brève description.
    Fantaisie/RedQueen
    Fantaisie/Numero-4
    Fantaisie/Mortimer
+   Historique/gigi-riva-le-dernier-penalty
    Philosophie/dowek-prejuges
    Philosophie/psychanalyse-des-contes-de-fees
    Poésie/baudelaire-fleurs-du-mal
@@ -46,6 +47,7 @@ Chaque livre est accompagné d'une brève description.
    Romance/la-femme-de-menage
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
+   Science-fiction/damasio-la-zone-du-dehors
    Science-fiction/dune
    Science-fiction/la-planete-des-singes
    Science-fiction/ready-player-two
