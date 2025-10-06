@@ -21,6 +21,7 @@ Chaque livre est accompagné d'une brève description.
    Fantaisie/Terremer
    Fantaisie/RedQueen
    Fantaisie/Numero-4
+   Fantaisie/Mortimer
    Philosophie/dowek-prejuges
    Philosophie/psychanalyse-des-contes-de-fees
    Poésie/baudelaire-fleurs-du-mal
