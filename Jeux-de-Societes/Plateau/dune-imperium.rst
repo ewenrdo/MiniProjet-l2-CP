@@ -8,6 +8,8 @@ Dune: Imperium
 * **Temps de jeu :** 4H
 * **Nombre de joueurs :** 2-4
 
+`Règle du jeu <https://www.youtube.com/watch?v=LDGrtWRgDe0>`_
+
 
 
 Avis
