@@ -15,3 +15,5 @@ Plats
    Europeens/fausse-carbonara
    Asiatiques/Ailes-Poulet-Satay
    Africains/Algeriens/tchakhchoukha
+   Europeens/QuicheLorraine
+
