@@ -32,3 +32,19 @@ Apple Music : <https://music.apple.com/fr/album/ay-ul-ighil/123456789>
 Deezer : <https://www.deezer.com/fr/track/98765432>
 Spotify : <https://open.spotify.com/track/3nU3h1V4aP7kLJp0H5f9bC>
 SoundCloud : <https://soundcloud.com/user-234567890/ay-ul-ighil>
+
+Exemple 3
+---------
+
+Présentation  
+Titre : Tawriqt Tacebhant  
+Artiste : Idir  
+Type : Album  
+Sortie : 1976  
+Genre : Kabyle, Folk  
+
+Liens d'écoute  
+Apple Music : <https://music.apple.com/fr/album/tawriqt-tacebhant/987654321>  
+Deezer : <https://www.deezer.com/fr/track/12345678>  
+Spotify : <https://open.spotify.com/track/5rZPq2Wf2hJG7c8b1h9TtK>  
+SoundCloud : <https://soundcloud.com/user-123456789/tawriqt-tacebhant> 
