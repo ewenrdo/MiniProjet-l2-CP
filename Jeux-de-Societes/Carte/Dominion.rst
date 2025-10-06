@@ -11,6 +11,9 @@ Fiche technique
 **Temps de jeu :** 30-45 min
 **Public conseillé :** Tout le monde 
 
+`Règle du jeu <https://regles2jeux.fr/la-regle-de-dominion/>`_
+
+
 Description
 ------------
 Dans Dominion, chaque joueur incarne un monarque qui cherche à bâtir son royaume. 

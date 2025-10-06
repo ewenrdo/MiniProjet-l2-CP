@@ -7,6 +7,9 @@ UNO
 * **Difficulté des règles :** Facile  
 * **Temps de jeu :** 15–30 min
 
+`Règle du jeu <https://www.jeuxuno.com/regles-officielles>`_
+
+
 Avis
 ____
 

@@ -7,10 +7,8 @@ Les Echecs
 **Difficulté des règles :** Facile
 **Temps de jeu :** 3min-10min-1h
 
-Règle du jeu:
--------------
+`Règle du jeu <https://www.echecs.club/regles/>`_
 
-Mettre le roi adverse en échec et mat, c’est-à-dire l’attaquer de manière à ce qu’il ne puisse plus échapper à la capture au coup suivant.
 
 
 Avis

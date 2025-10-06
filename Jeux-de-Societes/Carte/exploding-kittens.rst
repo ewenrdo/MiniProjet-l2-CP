@@ -7,6 +7,9 @@ Exploding Kittens
 * **Difficulté des règles :** Facile  
 * **Temps de jeu :** 15 minutes
 
+`Règle du jeu <https://regles2jeux.fr/regle-bang/>`_
+
+
 Avis
 ____
 
