@@ -7,6 +7,9 @@ Catan
 * **Difficulté des règles :** Facile-Moyen
 * **Temps de jeu :** 60min
 
+`Règle du jeu <https://regles2jeux.fr/la-regle-du-catan/>`_
+
+
 Avis
 ____
 
