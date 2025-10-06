@@ -67,10 +67,10 @@ Finalement à la fin de l'oeuvre d'Heidegger : Le Temps comme Horizon de l'Être
 Heidegger montre que toutes les structures du Dasein s'enracinent dans la temporalité.Le temps n'est pas une succession linéaire de "maintenants"
 (le temps de l'horloge). C'est une structure unifiée où :
 · L'Avenir (le "devant-soi") est primordial : le Dasein existe toujours en se projetant vers ses possibilités.
-  · Le Passé (l'"avoir-été") : Le Dasein est toujours déjà "jeté" dans une facticité (son héritage, son histoire).
-  · Le Présent (la "rencontre") : C'est dans le présent que le Dasein agit et rend présent les choses en se projetant à partir de son passé.
-  · L'être authentique consiste à assumer cette temporalité dans ce qu'Heidegger appelle la résolution ( Entschlossenheit ) : vivre en se projetant lucidement vers sa mort,
-  en assumant son être-jeté et en agissant dans le présent de manière décisive.
+· Le Passé (l'"avoir-été") : Le Dasein est toujours déjà "jeté" dans une facticité (son héritage, son histoire).
+· Le Présent (la "rencontre") : C'est dans le présent que le Dasein agit et rend présent les choses en se projetant à partir de son passé.
+· L'être authentique consiste à assumer cette temporalité dans ce qu'Heidegger appelle la résolution ( Entschlossenheit ) : vivre en se projetant lucidement vers sa mort,
+en assumant son être-jeté et en agissant dans le présent de manière décisive.
 
 
 Critique personnelle
