@@ -21,6 +21,11 @@ for dossier, sous_dossiers, fichiers in os.walk(racine):
                             if (i.isdigit()) :
                                 isbn += i
 
-                print(isbnValide(isbn))
+                ficherSplit = str(f).split("\\")
+                ficherSplit = ficherSplit[-1].split('.')
+                if not isbnValide(isbn) :
+                    print(f"\033[31mISBN inexistant dans {ficherSplit[0]}\033[0m")
+                else :
+                    print(f"\033[32mISBN existant dans {ficherSplit[0]}\033[0m")
 
 
