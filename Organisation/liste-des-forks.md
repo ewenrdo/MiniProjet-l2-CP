@@ -16,6 +16,8 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Cuisine](https://moule.informatique.univ-paris-diderot.fr/bilieserban/cuisine)
 - [EtudesBoost](https://moule.informatique.univ-paris-diderot.fr/boulaich/l2-conduite-projet-mini-projet-guide-etudesboost)
 - [Films et Séries](https://moule.informatique.univ-paris-diderot.fr/bouajaj/l-2-conduite-projet-mini-projet-guide-series)
+- [Jeux de bar](https://moule.informatique.univ-paris-diderot.fr/nedelec/l2-conduite-projet-mini-projet-guide)
+- [Jeux de Sociétés](https://moule.informatique.univ-paris-diderot.fr/xul/l2-conduite-projet-mini-projet-guide)
 - [Jeux Vidéos](https://moule.informatique.univ-paris-diderot.fr/mesnildr/l2-conduite-projet-mini-projet-guide-jeux-videos/)
 - [Livres](https://moule.informatique.univ-paris-diderot.fr/rodrigew/l2-conduite-projet-mini-projet-guide)
 - [Musées & Expos](https://moule.informatique.univ-paris-diderot.fr/loriot/l2-conduite-projet-mini-projet-guide-musees-expos)
@@ -24,13 +26,15 @@ https://moule.informatique.univ-paris-diderot.fr/jnarboux/l2-conduite-projet-min
 - [Sites Utiles](https://gitlab.informatique.univ-paris-diderot.fr/logan/l2-conduite-projet-mini-projet-guide)
 - [Structures E-Sport](https://moule.informatique.univ-paris-diderot.fr/nesi/l-2-conduite-projet-mini-projet-guide-structure-e-sport)
 - [Futurs Emplois](https://moule.informatique.univ-paris-diderot.fr/gadouche/l-2-conduite-projet-mini-projet-guide-futurs-emplois)
-- [Jeux de Sociétés](https://moule.informatique.univ-paris-diderot.fr/xul/l2-conduite-projet-mini-projet-guide)
+- [Voyages](https://moule.informatique.univ-paris-diderot.fr/fischerm/l-2-conduite-projet-mini-projet-guide-voyages)
+- [Memes](https://moule.informatique.univ-paris-diderot.fr/daimi/l-2-conduite-projet-memes)
 - à compléter !
 
 
 ## Autres forks pour travailler sur l'organisation globale du projet:
 
 - [Contributing](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-contributing)
+- [Carte de Paris](https://moule.informatique.univ-paris-diderot.fr/gras/l-2-conduite-projet-mini-projet-guide-map)
 
 ## Comment contribuer à animer les forks thématiques ?
 
@@ -55,3 +59,4 @@ Vous pouvez soit aider le responsable d'un fork, soit créer un fork sur un thè
   Example: Livres, Musiques, ...
 - l'ajout d'un premier exemple, si l'exemple est fictif, il ne doit pas apparaitre dans le document final, utiliser :oprhan: pour qu'il n'y ait pas de Warning
 - l'ajout d'un fichier contribuer-theme.md dans le répertoire Organisation, ce fichier aura vocation à préciser les régles de contribution à ce thème, par exemple pour les livres on peut décider qu'il est obligatoire de faire figurer le numéro ISBN, pour la musique définir une norme pour les champs Album, etc.
+

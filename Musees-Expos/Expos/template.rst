@@ -1,3 +1,5 @@
+:orphan:
+
 Nom de l'exposition
 ===================
 :Lieu: (musée ou galerie...)

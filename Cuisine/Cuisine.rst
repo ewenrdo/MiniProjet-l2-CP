@@ -1,13 +1,21 @@
 Recettes de cuisine
 ===================
 
-Bienvenue dans l'index des recettes
+Bienvenue dans l'index des recettes !
+
+**ATTENTION:** Modifier ce fuchier si vous voulez indexer une categorie(et rajouter le fichier NomCategorie.rst qui va avec),
+Pour indexer une recette, Modifier le fichier NomCategorie.rst
 
 .. toctree::
-   :caption: Contenu:
-   :maxdepth: 1
-   :numbered:
+   :caption: Catégories
+   :maxdepth: 2
 
 
-   exempleRecette
+
+   Accompagnements/Accompagnements
+   Aperos/Aperos
+   Boissons/Boissons
+   Plats/Plats
+   Desserts/Desserts
+   Entrees/Entrees
 
