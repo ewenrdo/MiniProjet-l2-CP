@@ -4,7 +4,7 @@ Livres
 ======
 
 Cette section présente des suggestions de livres, classées par genre.
- Chaque livre est accompagné d'une brève description.
+Chaque livre est accompagné d'une brève description.
 
 .. toctree::
    :caption: Contenu:
@@ -52,8 +52,9 @@ Cette section présente des suggestions de livres, classées par genre.
    Théâtre/un-chapeau-de-paille-d-italie
    Théâtre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
+   Théâtre/les-fourberies-de-scapin
    Roman/Frerekaza
    Romance/Les_nuit_blanch
    Roman/Mort_ivanilich
-
    Non-fiction/pourquoi-nous-dormons
+

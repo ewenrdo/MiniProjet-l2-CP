@@ -7,3 +7,5 @@ public/
 #IGNORER DES FICHIERS
 .vscode/settings.json
 
+# Fichiers système macOS
+.DS_Store
