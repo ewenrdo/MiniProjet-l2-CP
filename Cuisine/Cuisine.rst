@@ -20,5 +20,4 @@ Pour indexer une recette, Modifier le fichier NomCategorie.rst
    Entrees/Entrees
    PetitsDejeuners/PetitDejeuner
    Sauces/Sauces
-   
 

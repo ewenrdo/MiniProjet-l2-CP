@@ -7,7 +7,6 @@ Bienvenue dans la section Réstaurant !
    :maxdepth: 2
    :caption: Catégories:
 
-   Exemple/exemple
    algeriens/algeriens
    americains/americains
    chinois/chinois
