@@ -10,3 +10,4 @@ Carte
     exploding-kittens
     bang
     Uno
+    President
