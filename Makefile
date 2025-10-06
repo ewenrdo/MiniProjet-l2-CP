@@ -21,7 +21,7 @@ help:
 
 livehtml:
 	@command -v sphinx-autobuild >/dev/null 2>&1 || { printf "$(RED)'sphinx-autobuild' n'est pas installé.$(RESET)\n"; exit 1; }
-	sphinx-autobuild "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS) $(O)
+	sphinx-autobuild --ignore "_build/*" "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS) $(O)
 
 # Catch-all target: route all unknown targets to Sphinx using the new
 # "make mode" option.  $(O) is meant as a shortcut for $(SPHINXOPTS).
