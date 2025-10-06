@@ -1,7 +1,7 @@
 import requests
 import os
 
-racine = r"C:\Users\asus\OneDrive\Documents\code\CPTP2\l2-conduite-projet-mini-projet-guide\Livres"
+racine = r"."
 
 def isbnValide(isbn) :
     if isbn == "" :
@@ -32,8 +32,6 @@ def extraireLignes(dossier,f) :
         ligne = [i for i in f]
         return ligne
 
-
-
 for dossier, sous_dossiers, fichiers in os.walk(racine):
     for f in fichiers:
         if os.path.join(dossier, f)[-4:] == ".rst":
@@ -44,6 +42,7 @@ for dossier, sous_dossiers, fichiers in os.walk(racine):
                 print(f"\033[31mISBN inexistant dans {nomFichier}\033[0m")
             else :
                 print(f"\033[32mISBN existant dans {nomFichier}\033[0m")
-            print(extraireNomLivre(lignes))
+
+
 
 
