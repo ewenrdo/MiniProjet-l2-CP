@@ -5,4 +5,4 @@ francais
    :maxdepth: 2
    :caption: Catégories:
 
-   patata smash potatoes
+   patata-smash-potatoes

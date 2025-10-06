@@ -8,10 +8,10 @@ Boissons
 
 .. toctree::
    :caption: Boissons
-   :maxdepth: 2
+   :maxdepth: 3
    :numbered:
 
-   Chaudes/chocolat-chaud
+   Chaudes/chocolat-chaud.rst
    Froides/Citronade
    Alcoolisees/Mojito
    Smoothies/Smoothie_fraises
