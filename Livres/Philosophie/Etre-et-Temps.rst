@@ -1,6 +1,6 @@
 
 Etre et Temps (Sein und Zeit)
-===========
+=============================
 
 Présentation
 ------------
