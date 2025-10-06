@@ -106,25 +106,10 @@ Mais si je devait résumer le livre je dirais que Être et Temps est une tentati
 concrète, jetée, finie et temporelle, pour répondre à la question la plus simple et la plus profonde : Qu'est-ce que cela signifie "d'être" ?
 
 
-Images
-------
-.. Supprimez le "#" ci-dessous pour afficher l'image correctement.. Des images du livre
-
-#.. image:: https://livre.exemple.com/image1.png
-   :alt: Exemple image 1
-   :width: 300px
-   :align: right
-
-
 Proposé par
 -----------
 
 Rédigé par ABDOROHMANG Xavier
 
 
-Références
-----------
 
-- Site officiel -> https://livre.exemple.com
-
-.. Éventuellement ajouter la source de vos images.
