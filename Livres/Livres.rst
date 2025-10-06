@@ -23,8 +23,10 @@ Chaque livre est accompagné d'une brève description.
    Fantaisie/RedQueen
    Fantaisie/Numero-4
    Fantaisie/Mortimer
+   Historique/gigi-riva-le-dernier-penalty
    Philosophie/dowek-prejuges
    Philosophie/psychanalyse-des-contes-de-fees
+   Philosophie/Etre-et-Temps
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
@@ -47,6 +49,7 @@ Chaque livre est accompagné d'une brève description.
    Romance/la-femme-de-menage
    Romance/Valentina
    Science-fiction/damasio-la-horde-du-contrevent
+   Science-fiction/damasio-la-zone-du-dehors
    Science-fiction/dune
    Science-fiction/la-planete-des-singes
    Science-fiction/ready-player-two
@@ -63,4 +66,5 @@ Chaque livre est accompagné d'une brève description.
    Romance/Les_nuit_blanch
    Roman/Mort_ivanilich
    Non-fiction/pourquoi-nous-dormons
+   
 
