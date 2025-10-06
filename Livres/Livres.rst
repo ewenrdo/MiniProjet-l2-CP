@@ -27,7 +27,7 @@ Chaque livre est accompagné d'une brève description.
    Philosophie/dowek-prejuges
    Philosophie/psychanalyse-des-contes-de-fees
    Philosophie/Etre-et-Temps
-   Poésie/baudelaire-fleurs-du-mal
+   Poesie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
    Policier/les-hommes-qui-n-aimaient-pas-les-femmes
@@ -53,15 +53,15 @@ Chaque livre est accompagné d'une brève description.
    Science-fiction/dune
    Science-fiction/la-planete-des-singes
    Science-fiction/ready-player-two
-   Spiritualité/confident_woman
-   Spiritualité/le-pouvoir-du-moment-present
-   Spiritualité/la-bible
-   Théâtre/antigone
-   Théâtre/incendies
-   Théâtre/un-chapeau-de-paille-d-italie
-   Théâtre/douze-hommes-en-colere
+   Spiritualite/confident_woman
+   Spiritualite/le-pouvoir-du-moment-present
+   Spiritualite/la-bible
+   Theatre/antigone
+   Theatre/incendies
+   Theatre/un-chapeau-de-paille-d-italie
+   Theatre/douze-hommes-en-colere
    TrueCrime/tremblez-crimes-froid
-   Théâtre/les-fourberies-de-scapin
+   Theatre/les-fourberies-de-scapin
    Roman/Frerekaza
    Romance/Les_nuit_blanch
    Roman/Mort_ivanilich
