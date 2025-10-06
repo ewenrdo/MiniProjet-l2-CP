@@ -11,7 +11,6 @@ Chaque livre est accompagné d'une brève description.
    :numbered:
    :maxdepth: 2
 
-   exemple
    Bande-Dessinee/One-Shot/PTSD
    Drame/le-soleil-des-scorta
    Drame/les-miserables
