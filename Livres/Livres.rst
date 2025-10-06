@@ -27,6 +27,7 @@ Chaque livre est accompagné d'une brève description.
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
+   Policier/les-hommes-qui-n-aimaient-pas-les-femmes
    Roman/as-long-as-the-lemon-trees-grow
    Roman/les-etranger
    Roman/crime-et-chatiment
