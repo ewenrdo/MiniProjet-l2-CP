@@ -17,4 +17,6 @@ Un jeu complet avec beaucoup de mécanisme différent pour pouvoir faire ses pro
 Cependant les règles sont difficile pour toutes les assimilés et si vous ne mettez pas de minuteur la partie risque de devenir une session d'attente pour votre tour.
 
 Contributeur
+____________
+
 Xu Luc
