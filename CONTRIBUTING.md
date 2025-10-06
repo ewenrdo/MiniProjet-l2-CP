@@ -4,13 +4,15 @@ Avant de commencer, veuillez lire attentivement les consignes ci-dessous et cons
 
 
 ## Table des matières
-- [Types de contributions](#types-de-contributions)
-- [Comment contribuer ?](#comment-contribuer)
-- [Rédaction](#rédaction)
-- [Contraintes techniques](#contraintes-techniques)
-- [Droits d'auteur et copyright](#droits-dauteur-et-copyright)
-- [Processus de relecture et validation](#processus-de-relecture-et-validation)
-- [J'ai une question](#jai-une-question)
+- [Guide de contribution au projet « Mini-guide »](#guide-de-contribution-au-projet--mini-guide-)
+  - [Table des matières](#table-des-matières)
+  - [Types de contributions](#types-de-contributions)
+  - [Comment contribuer ?](#comment-contribuer-)
+    - [Fork et Merge Request](#fork-et-merge-request)
+  - [Rédaction](#rédaction)
+  - [Droits d'auteur et copyright](#droits-dauteur-et-copyright)
+  - [Processus de relecture et validation](#processus-de-relecture-et-validation)
+  - [J'ai une question](#jai-une-question)
 
 
 ## Types de contributions
@@ -61,6 +63,11 @@ Avant d'écrire vos critiques et articles, merci de vous référer [aux règles 
 
   ```bash
   make html
+  ```
+   ou
+
+   ```bash
+   sphinx-build -b html . _build/html
    ```
 Votre contribution ne doit pas produire d'erreur ni de Warning.
 
