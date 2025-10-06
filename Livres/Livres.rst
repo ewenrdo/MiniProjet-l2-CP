@@ -22,6 +22,7 @@ Cette section présente des suggestions de livres, classées par genre.
    Fantaisie/RedQueen
    Fantaisie/Numero-4
    Philosophie/dowek-prejuges
+   Philosophie/psychanalyse-des-contes-de-fees
    Poésie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
