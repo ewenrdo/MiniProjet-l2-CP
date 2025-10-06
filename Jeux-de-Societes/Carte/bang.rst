@@ -8,6 +8,9 @@ Bang
 * **Nombre de joueurs :** 4-7
 * **Temps de jeu :** 30-60 minutes
 
+`Règle du jeu <https://regles2jeux.fr/regle-bang/>`_
+
+
 Avis
 ____
 
