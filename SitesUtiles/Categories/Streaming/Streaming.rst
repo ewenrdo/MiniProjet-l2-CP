@@ -5,4 +5,4 @@ Streaming
    :maxdepth: 2
    :caption: Streaming
 
-   Colbalt
+   Cobalt
