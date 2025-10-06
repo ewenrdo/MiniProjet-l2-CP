@@ -11,7 +11,7 @@ Pour indexer une recette, Modifier le fichier NomCategorie.rst
    :maxdepth: 2
 
 
-   exempleRecette
+
    Accompagnements/Accompagnements
    Aperos/Aperos
    Boissons/Boissons

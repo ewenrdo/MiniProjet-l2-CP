@@ -39,11 +39,8 @@ Musiques
    Morceaux/Punk/MortAuxCons.rst
    Morceaux/Punk/PertesEtFracas.rst
 
-   Evenements/exemple
    Morceaux/Pop/delete-that
-   Morceaux/exemple.rst
    Morceaux/Rap/mauvais-payeur
-   Artistes/exemple
    Morceaux/J-pop/Ai-Scream
    Morceaux/Pop/Blinding-lights
    Morceaux/Pop/Shape-of-you.rst
@@ -55,3 +52,5 @@ Musiques
    Morceaux/J-pop/op6BlackClover
    Morceaux/J-pop/op7BlackClover
    Morceaux/C-pop/tonghua
+   Artistes/Camillacabello
+   Artistes/Dualipa

@@ -11,7 +11,6 @@ Cette section présente des suggestions de livres, classées par genre.
    :numbered:
    :maxdepth: 2
 
-   Exemple/exemple
    Drame/le-soleil-des-scorta
    Drame/les-miserables
    Dystopie/farenheit-451
@@ -46,4 +45,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/l-apprenti-epouvanteur
    Spiritualite/la-bible
    Fantaisie/RedQueen
+   Roman/Mortivanilich
 
