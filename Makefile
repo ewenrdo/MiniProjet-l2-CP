@@ -8,6 +8,11 @@ SPHINXBUILD   ?= sphinx-build
 SOURCEDIR     = .
 BUILDDIR      = _build
 
+# Color definitions
+GREEN  := \033[1;32m
+RED    := \033[1;31m
+RESET  := \033[0m
+
 # Put it first so that "make" without argument is like "make help".
 help:
 	@$(SPHINXBUILD) -M help "$(SOURCEDIR)" "$(BUILDDIR)" $(SPHINXOPTS) $(O)
@@ -15,6 +20,7 @@ help:
 .PHONY: help Makefile
 
 livehtml:
+	@command -v sphinx-autobuild >/dev/null 2>&1 || { printf "$(RED)'sphinx-autobuild' n'est pas installé.$(RESET)\n"; exit 1; }
 	sphinx-autobuild "$(SOURCEDIR)" "$(BUILDDIR)/html" $(SPHINXOPTS) $(O)
 
 # Catch-all target: route all unknown targets to Sphinx using the new
