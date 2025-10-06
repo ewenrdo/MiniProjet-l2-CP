@@ -18,3 +18,4 @@ Cette section présente les pages de mangas, classées par genre.
    Sport/SlamDunk
    Sport/KurokoNoBasket
    Shonen/ChainsawMan
+   Shonen/ThePromisedNeverland
