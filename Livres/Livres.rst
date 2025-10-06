@@ -12,7 +12,7 @@ Chaque livre est accompagné d'une brève description.
    :maxdepth: 2
 
    exemple
-   Bande_dessinée/One_shot/PTSD
+   Bande-Dessinee/One-Shot/PTSD
    Drame/le-soleil-des-scorta
    Drame/les-miserables
    Dystopie/farenheit-451
