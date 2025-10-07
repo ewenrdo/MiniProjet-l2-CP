@@ -25,6 +25,7 @@ Chaque livre est accompagné d'une brève description.
    Philosophie/dowek-prejuges
    Philosophie/psychanalyse-des-contes-de-fees
    Philosophie/Etre-et-Temps
+   Philosophie/theories-du-langage-theories-de-l-apprentissage
    Poesie/baudelaire-fleurs-du-mal
    Policier/l-etrange-cas-du-docteur-jekyll-et-monsieur-hyde
    Policier/le-crime-de-l-orient-express
