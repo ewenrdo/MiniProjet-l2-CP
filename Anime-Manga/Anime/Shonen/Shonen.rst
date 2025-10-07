@@ -11,3 +11,6 @@ Shonen
    Bleach
    Baki
    TokyoRevengers
+   DemonSlayer
+   MyHeroAcademia
+   DeathNote

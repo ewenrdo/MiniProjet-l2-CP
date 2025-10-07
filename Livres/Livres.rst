@@ -45,4 +45,5 @@ Cette section présente des suggestions de livres, classées par genre.
    Roman/l-apprenti-epouvanteur
    Spiritualite/la-bible
    Fantaisie/RedQueen
+   Roman/Mortivanilich
 

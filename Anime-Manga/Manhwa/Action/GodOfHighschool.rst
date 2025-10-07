@@ -40,6 +40,6 @@ J'ai adoré les combats et les dessins, cependant l'histoire était assez popula
 
 Références
 ----------
- 
+ - `Site officiel (Webtoon)`_
 
 .. _Site officiel (Webtoon): https://www.webtoons.com/fr/action/the-god-of-high-school/list?title_no=1831

@@ -52,3 +52,5 @@ Musiques
    Morceaux/J-pop/op6BlackClover
    Morceaux/J-pop/op7BlackClover
    Morceaux/C-pop/tonghua
+   Artistes/Camillacabello
+   Artistes/Dualipa
