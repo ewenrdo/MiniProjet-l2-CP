@@ -10,3 +10,4 @@ Anime
    Isekai/Isekai
    Shojo/Shojo
    Seinen/Seinen
+   Sport/Sport
