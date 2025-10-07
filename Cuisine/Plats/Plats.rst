@@ -10,6 +10,10 @@ Plats
 
    Asiatiques/PouletFritJaponais
    Asiatiques/PhoAuBoeuf
+   Asiatiques/boeuf-loklak
    Americains/MarinadeDeBoeuf
    Europeens/fausse-carbonara
    Asiatiques/Ailes-Poulet-Satay
+   Africains/Algeriens/tchakhchoukha
+   Europeens/QuicheLorraine
+
