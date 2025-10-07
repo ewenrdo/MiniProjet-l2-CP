@@ -11,7 +11,7 @@ Fiche technique
  - 1er tome au Japon : 4 octobre 2022
  - 1er tome en France : 2 juillet 2025
 
-**Nombre de chapitres :** 38 (en cours de pré-publication à raison d'un chapitre
+**Nombre de chapitres :** 39 (en cours de pré-publication à raison d'un chapitre
 toutes les 2 semaines)
 
 **Auteur :** Shindou Masaoki
