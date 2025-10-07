@@ -31,4 +31,4 @@ Références
 
 page wikipédia du livre : https://fr.wikipedia.org/wiki/Quand_sort_la_recluse
 
-ISBN-13: 9788417308391
+ISBN-13: 9782290156063
